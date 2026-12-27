@@ -49,3 +49,11 @@ html[dir="rtl"] .homev2-slideshow__itemManifesto .content p{letter-spacing:0}
 .btn-sound{background-image:url(/sound_off.svg)!important}
 .btn-sound.is--disabled{background-image:url(/sound_off.svg)!important}
 .btn-sound:not(.is--disabled){background-image:url(/sound_on.svg)!important}
+
+/* contact drawer: hidden unless we open it, in our colours */
+.contact-header{background:#101010!important;color:#F0F0F0!important;border-radius:12px;padding:18px 20px}
+.contact-header .intro,.contact-header .btn .text{color:#F0F0F0!important}
+.contact-header .btn{background:#E32B2D!important;color:#fff!important;border-radius:8px}
+.contact-header .close svg path{stroke:#F0F0F0!important}
+/* stronger hero scrim for legibility */
+.homev2-slideshow__itemVideo::after{background:linear-gradient(180deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,.5) 45%,rgba(0,0,0,.6) 100%)!important}

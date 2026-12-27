@@ -1,0 +1,98 @@
+/* Seentrx identity layer — loaded after styles.css, never edits it */
+@font-face{font-family:"Champion-HTF-Heavyweight";src:url(anton-400-latin.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Moderat Regular";src:url(inter-400-latin.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Moderat Bold";src:url(inter-600-latin.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+.logo-mutt .logo-mark{display:block;width:54px;height:auto}
+.homev2-slideshow__itemFooter .composition .visual{width:120px;height:auto}
+/* interaction states the original JS used to set */
+.jsItem{opacity:0;pointer-events:none}
+.jsItem.is--active{opacity:1;pointer-events:auto;z-index:3}
+.jsItem.is--active .client,.jsItem.is--active .title,.jsItem.is--active .btn-link{opacity:1}
+.homev2-slideshow__collection{transform:translateY(0)}
+
+/* --- identity: logo sizing + palette --- */
+.logo-mutt .logo-mark{width:54px !important;height:auto !important;display:block}
+.main-loader .logo-mark,.jsLogo .logo-mark{width:96px !important;height:auto !important}
+.main-footerv2 .visual{width:120px !important;height:auto !important}
+body,#master{background-color:#101010}
+.homev2-slideshow__itemVideo .fill{background-color:#101010 !important}
+.homev2-slideshow-transition{background-color:#E32B2D !important}
+.homev2-slideshow__itemManifesto .fill{background-color:#101010 !important}
+.homev2-slideshow__itemManifesto .content p strong{color:#E32B2D}
+/* park the wipe panel off-screen at rest (JS animates it on transition) */
+.homev2-slideshow-transition{transform:translateY(-110%)}
+.homev2-slideshow__item{opacity:1}
+.homev2-slideshow__item.disabled{opacity:0;pointer-events:none}
+.homev2-slideshow__item.enabled{opacity:1;pointer-events:auto}
+/* header layer stays LTR so the logo and MENU keep their original sides */
+.ui{direction:ltr}
+.ui .primary-nav__menu,.main-nav{direction:rtl}
+.symbol{display:inline-flex;align-items:center;justify-content:center;font-family:inherit !important;font-size:0}
+.social .btn .symbol{width:18px;height:18px}
+.social .btn .symbol svg{width:18px;height:18px;fill:currentColor;display:block}
+/* contact drawer: closed until the CONTACT US button opens it */
+.contact-header{opacity:0;pointer-events:none;transform:translateY(105%);transition:opacity .45s ease,transform .45s cubic-bezier(.645,.045,.355,1)}
+.contact-header.is--open{opacity:1;pointer-events:auto;transform:translateY(0)}
+/* menu overlay: the original animated this with GSAP; we drive it with CSS transitions */
+.main-nav{opacity:0;visibility:hidden;pointer-events:none;transition:opacity .45s ease,visibility .45s ease}
+.main-nav.is--active,html.mainnav--isOpened .main-nav{opacity:1;visibility:visible;pointer-events:auto;background:#E32B2D}
+.main-nav__inner{transform:translateY(18px);transition:transform .6s cubic-bezier(.645,.045,.355,1)}
+html.mainnav--isOpened .main-nav__inner{transform:none}
+.primary-nav__menu li{opacity:0;transform:translateY(16px);transition:opacity .45s ease,transform .45s cubic-bezier(.645,.045,.355,1)}
+html.mainnav--isOpened .primary-nav__menu li{opacity:1;transform:none}
+html.mainnav--isOpened .primary-nav__menu li:nth-child(1){transition-delay:.05s}
+html.mainnav--isOpened .primary-nav__menu li:nth-child(2){transition-delay:.10s}
+html.mainnav--isOpened .primary-nav__menu li:nth-child(3){transition-delay:.15s}
+html.mainnav--isOpened .primary-nav__menu li:nth-child(4){transition-delay:.20s}
+.main-nav .secondary-nav{opacity:0;transition:opacity .5s ease .2s}
+html.mainnav--isOpened .main-nav .secondary-nav{opacity:1}
+/* menu overlay look */
+.main-nav.is--active,html.mainnav--isOpened .main-nav{background:#101010 !important}
+.primary-nav__menu li,.primary-nav__menu li.for--home{display:block !important;opacity:1}
+.primary-nav__menu li a,.primary-nav__menu li a span{color:#F0F0F0 !important;font-family:"Champion-HTF-Heavyweight",sans-serif !important;text-transform:uppercase;font-size:clamp(34px,5.4vw,84px) !important;line-height:1.06 !important}
+.primary-nav__menu{display:flex !important;flex-direction:column;gap:8px;justify-content:center;height:100%}
+.primary-nav__menu li a:hover span{color:#E32B2D !important}
+.main-nav .secondary-nav a,.main-nav .secondary-nav .btn{color:#F0F0F0}
+
+
+/* hero video + sound toggle */
+.homev2-slideshow__itemVideo .video-loop{display:block;position:absolute;inset:0;width:100%;height:100%;min-width:0;min-height:0;object-fit:cover;z-index:1;transform:none;left:0;top:0}
+.homev2-slideshow__itemVideo .fill{z-index:0}
+.homev2-slideshow__itemVideo .inner{z-index:2;position:relative}
+.video-sound{position:absolute;right:32px;bottom:32px;z-index:8;display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border:1px solid rgba(255,255,255,.5);border-radius:100px;background:rgba(16,16,16,.45);color:#F0F0F0;font-size:11px;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;backdrop-filter:blur(6px);transition:background .3s,border-color .3s}
+.video-sound:hover{background:rgba(16,16,16,.8);border-color:#F0F0F0}
+.video-sound.is--disabled::before{content:"";width:6px;height:6px;border-radius:50%;background:#E32B2D}
+@media (max-width:768px){.video-sound{right:16px;bottom:16px;padding:8px 12px;font-size:10px}}
+
+/* hero video: full-bleed + legibility scrim */
+.homev2-slideshow__itemVideo{overflow:hidden}
+.homev2-slideshow__itemVideo .video-loop{display:block!important;position:absolute!important;left:0!important;top:0!important;width:100%!important;height:100%!important;min-width:100%!important;min-height:100%!important;object-fit:cover!important;transform:none!important;z-index:1!important}
+.homev2-slideshow__itemVideo .fill{z-index:0!important}
+.homev2-slideshow__itemVideo::after{content:none}
+.homev2-slideshow__itemVideo .inner{z-index:3!important}
+
+/* hero: light stage, dark type over the light video plate */
+.homev2-slideshow__itemVideo{background:#F0F0F0}
+.homev2-slideshow__itemVideo .inner,.homev2-slideshow__itemVideo .inner h1,.homev2-slideshow__itemVideo .inner p,.homev2-slideshow__itemVideo .inner a{color:#101010!important}
+.homev2-slideshow__itemVideo .inner a{border-color:#101010!important}
+
+/* hero copy block: keep it inside the viewport */
+.homev2-slideshow__itemVideo .inner{left:auto!important;right:5vw!important;top:50%!important;transform:translateY(-50%)!important;width:min(42vw,520px)!important;max-width:520px!important;text-align:right}
+.homev2-slideshow__itemVideo .inner h1{font-size:clamp(28px,4.4vw,64px)!important;line-height:1.15!important}
+.homev2-slideshow__itemVideo .inner p{font-size:clamp(13px,1.05vw,17px)!important}
+@media (max-width:768px){.homev2-slideshow__itemVideo .inner{left:20px!important;right:20px!important;width:auto!important;max-width:none!important;bottom:24px!important;top:auto!important;transform:none!important}}
+/* manifesto copy: reveal + white type on the dark fill */
+.homev2-slideshow__itemManifesto .content{opacity:1!important;visibility:visible!important;transform:none!important}
+.homev2-slideshow__itemManifesto .content p,.homev2-slideshow__itemManifesto .content a,.homev2-slideshow__itemManifesto .content span{color:#F0F0F0!important}
+.homev2-slideshow__itemManifesto .content p{font-size:clamp(22px,3.2vw,52px)!important;line-height:1.2!important;font-weight:600}
+.homev2-slideshow__itemManifesto .btn-discover{border-color:rgba(240,240,240,.6)!important}
+/* project copy */
+.homev2-slideshow__itemProject .features{opacity:1!important;visibility:visible!important;transform:none!important}
+
+/* footer: Seentrx colours + always-legible content */
+.main-footerv2 .fill-a{background:#101010!important}
+.main-footerv2 .fill-b{background:#E32B2D!important}
+.main-footerv2 .composition,.main-footerv2 .infos{opacity:1!important;visibility:visible!important;transform:none!important}
+.main-footerv2 .creative span{color:#F0F0F0!important}
+.main-footerv2 .flair{color:#F0F0F0!important}
+.main-footerv2 .infos,.main-footerv2 .infos a{color:#F0F0F0!important}

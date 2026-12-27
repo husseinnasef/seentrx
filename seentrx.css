@@ -158,3 +158,6 @@ html.lang-ar .btn-menu{left:0!important;right:auto!important}
   .btn-menu{top:100px!important}
   .btn-menu .sx-burger{top:3px!important}
 }
+
+/* when the menu is open, the contact pill gets out of the way */
+body:has(.main-nav.is--active) .sx-cta{display:none!important}

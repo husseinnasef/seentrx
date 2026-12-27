@@ -19,6 +19,8 @@
     })();
   }
   document.addEventListener('click', function (e) {
+    var l = e.target && e.target.closest ? e.target.closest('a[data-lang]') : null;
+    if (l) { e.preventDefault(); e.stopPropagation(); window.location.href = l.getAttribute('href'); return; }
     var a = e.target && e.target.closest ? e.target.closest('a[href^="#panel-"]') : null;
     if (!a) return;
     var m = (a.getAttribute('href') || '').match(/#panel-(\d+)/);

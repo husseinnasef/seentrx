@@ -36,3 +36,25 @@
     goTo(parseInt(m[1], 10));
   }, true);
 })();
+
+/* ---- three-bar menu icon ---- */
+(function(){
+  function build(){
+    var btn=document.querySelector('.jsMenu');
+    if(!btn||btn.querySelector('.sx-burger'))return;
+    var b=document.createElement('span');
+    b.className='sx-burger';
+    b.innerHTML='<i></i><i></i><i></i>';
+    var inner=btn.querySelector('svg,span:not(.sx-burger)');
+    if(inner){inner.setAttribute('data-sx-burger','1');}
+    btn.appendChild(b);
+    var nav=document.querySelector('.main-nav')||document.querySelector('nav');
+    if(nav){
+      var sync=function(){b.classList.toggle('is-open',/(^|\s)is--active(\s|$)/.test(nav.className));};
+      new MutationObserver(sync).observe(nav,{attributes:true,attributeFilter:['class']});
+      sync();
+    }
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',build);else build();
+  setTimeout(build,1500);
+})();

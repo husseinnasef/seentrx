@@ -140,3 +140,11 @@ html.lang-ar .btn-menu{left:0!important;right:auto!important}
   html.lang-ar .sx-cta{right:64px!important;left:auto!important}
   html.lang-en .sx-cta{left:64px!important;right:auto!important}
 }
+
+/* mobile header row alignment inside the white strip */
+@media (max-width:768px){
+  .sx-burger i,.sx-burger.is-open i{background:#101010}
+  .logo-mutt{top:32px!important}
+  .sx-cta{top:35px!important}
+  .btn-menu{top:40px!important}
+}

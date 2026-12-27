@@ -164,3 +164,6 @@ body:has(.main-nav.is--active) .sx-cta{display:none!important}
 
 /* brand mark steps aside while the full-screen menu is open */
 body:has(.main-nav.is--active) .logo-mutt{opacity:0;pointer-events:none}
+
+/* social row: real accounts only, WhatsApp glyph sized like the icon font */
+.social .sx-wa{width:17px;height:17px;display:block}

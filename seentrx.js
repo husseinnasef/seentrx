@@ -61,3 +61,19 @@
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',build);else build();
   setTimeout(build,1200);
 })();
+
+/* ---- mobile contact pill ---- */
+(function(){
+  function build(){
+    if(document.querySelector('.sx-cta'))return;
+    var ui=document.querySelector('.ui'); if(!ui)return;
+    var a=document.createElement('a');
+    a.className='sx-cta';
+    a.href='https://wa.me/201023981766';
+    a.target='_blank'; a.rel='noopener';
+    a.textContent=document.documentElement.className.indexOf('lang-en')>-1?'Talk to us':'كلمنا';
+    ui.appendChild(a);
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',build);else build();
+  setTimeout(build,1200);
+})();

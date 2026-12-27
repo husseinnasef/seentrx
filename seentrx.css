@@ -1,0 +1,35 @@
+/* Seentrx identity layer — loaded after styles.css, never edits it */
+@font-face{font-family:"Champion-HTF-Heavyweight";src:url(anton-400-latin.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Moderat Regular";src:url(inter-400-latin.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Moderat Bold";src:url(inter-600-latin.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+.logo-mutt .logo-mark{display:block;width:54px;height:auto}
+.homev2-slideshow__itemFooter .composition .visual{width:120px;height:auto}
+/* interaction states the original JS used to set */
+.jsItem{opacity:0;pointer-events:none}
+.jsItem.is--active{opacity:1;pointer-events:auto;z-index:3}
+.jsItem.is--active .client,.jsItem.is--active .title,.jsItem.is--active .btn-link{opacity:1}
+.homev2-slideshow__collection{transform:translateY(0)}
+
+/* --- identity: logo sizing + palette --- */
+.logo-mutt .logo-mark{width:54px !important;height:auto !important;display:block}
+.main-loader .logo-mark,.jsLogo .logo-mark{width:96px !important;height:auto !important}
+.main-footerv2 .visual{width:120px !important;height:auto !important}
+body,#master{background-color:#101010}
+.homev2-slideshow__itemVideo .fill{background-color:#101010 !important}
+.homev2-slideshow-transition{background-color:#E32B2D !important}
+.homev2-slideshow__itemManifesto .fill{background-color:#101010 !important}
+.homev2-slideshow__itemManifesto .content p strong{color:#E32B2D}
+/* park the wipe panel off-screen at rest (JS animates it on transition) */
+.homev2-slideshow-transition{transform:translateY(-110%)}
+.homev2-slideshow__item{opacity:1}
+.homev2-slideshow__item.disabled{opacity:0;pointer-events:none}
+.homev2-slideshow__item.enabled{opacity:1;pointer-events:auto}
+/* header layer stays LTR so the logo and MENU keep their original sides */
+.ui{direction:ltr}
+.ui .primary-nav__menu,.main-nav{direction:rtl}
+.symbol{display:inline-flex;align-items:center;justify-content:center;font-family:inherit !important;font-size:0}
+.social .btn .symbol{width:18px;height:18px}
+.social .btn .symbol svg{width:18px;height:18px;fill:currentColor;display:block}
+/* contact drawer: closed until the CONTACT US button opens it */
+.contact-header{opacity:0;pointer-events:none;transform:translateY(105%);transition:opacity .45s ease,transform .45s cubic-bezier(.645,.045,.355,1)}
+.contact-header.is--open{opacity:1;pointer-events:auto;transform:translateY(0)}

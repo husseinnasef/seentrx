@@ -148,3 +148,13 @@ html.lang-ar .btn-menu{left:0!important;right:auto!important}
   .sx-cta{top:35px!important}
   .btn-menu{top:40px!important}
 }
+
+/* mobile header floats over the hero, not on the white strip */
+@media (max-width:768px){
+  .sx-burger i{background:#F0F0F0}
+  .sx-burger.is-open i{background:#101010}
+  .logo-mutt{top:92px!important}
+  .sx-cta{top:95px!important}
+  .btn-menu{top:100px!important}
+  .btn-menu .sx-burger{top:3px!important}
+}

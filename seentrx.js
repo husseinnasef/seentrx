@@ -7,18 +7,15 @@
     return 0;
   }
   function goTo(target) {
-    var steps = target - current();
-    if (!steps) return;
-    var dir = steps > 0 ? 1 : -1, n = Math.abs(steps), i = 0;
-    (function step() {
-      if (i++ >= n) return;
+    var tries = 0;
+    (function attempt() {
+      var now = current();
+      if (now === target || tries >= 12) return;
+      tries++;
+      var dir = target > now ? 1 : -1;
       var btn = document.querySelector(dir > 0 ? '.jsNext' : '.jsPrevious');
-      if (btn) { btn.click(); }
-      else {
-        var view = document.querySelector('.jsHomeSlideshowV2--view') || document;
-        view.dispatchEvent(new WheelEvent('wheel', { deltaY: 400 * dir, bubbles: true, cancelable: true }));
-      }
-      setTimeout(step, 820);
+      if (btn) btn.click();
+      setTimeout(attempt, 850);
     })();
   }
   document.addEventListener('click', function (e) {

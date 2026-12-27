@@ -82,7 +82,8 @@ html[dir="rtl"] .homev2-slideshow__itemManifesto .content p{letter-spacing:0}
 
 /* menu button: label + our three bars only, real spacing */
 .btn-menu .shape,.btn-menu .close{display:none!important}
-.sx-burger{margin-inline-start:14px!important;flex:0 0 auto}
+.sx-burger{position:absolute!important;top:0;right:0;margin:0!important;flex:0 0 auto}
+.btn-menu{padding-inline-end:40px}
 
 /* hero scrim: darker, centred vignette so copy always reads */
 .homev2-slideshow__itemVideo::after{

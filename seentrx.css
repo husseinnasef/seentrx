@@ -37,9 +37,9 @@ html[dir="rtl"] .homev2-slideshow__itemManifesto .content p{letter-spacing:0}
 
 
 /* local fonts (their originals, served from our root) */
-@font-face{font-family:"Champion-HTF-Heavyweight";src:url(/champion.woff2) format("woff2");font-weight:400;font-display:swap}
-@font-face{font-family:"Moderat-Regular";src:url(/moderat-regular.woff2) format("woff2");font-weight:400;font-display:swap}
-@font-face{font-family:"Moderat-Bold";src:url(/moderat-bold.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Champion-HTF-Heavyweight";src:url(/champion.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Moderat-Regular";src:url(/moderat-regular.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Moderat-Bold";src:url(/moderat-bold.woff2) format("woff2");font-weight:100 900;font-display:swap}
 @font-face{font-family:"icomoon";src:url(/icomoon.woff) format("woff");font-weight:400;font-display:swap}
 /* menu scale + close */
 .main-nav .primary-nav__menu a{font-size:clamp(34px,5vw,72px)!important;line-height:1.1}

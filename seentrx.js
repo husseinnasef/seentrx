@@ -12,7 +12,12 @@
     var dir = steps > 0 ? 1 : -1, n = Math.abs(steps), i = 0;
     (function step() {
       if (i++ >= n) return;
-      window.dispatchEvent(new WheelEvent('wheel', { deltaY: 400 * dir, bubbles: true, cancelable: true }));
+      var btn = document.querySelector(dir > 0 ? '.jsNext' : '.jsPrevious');
+      if (btn) { btn.click(); }
+      else {
+        var view = document.querySelector('.jsHomeSlideshowV2--view') || document;
+        view.dispatchEvent(new WheelEvent('wheel', { deltaY: 400 * dir, bubbles: true, cancelable: true }));
+      }
       setTimeout(step, 820);
     })();
   }

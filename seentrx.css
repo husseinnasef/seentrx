@@ -124,3 +124,19 @@ html.lang-ar .btn-menu{left:0!important;right:auto!important}
   html.lang-ar .sx-cta{right:64px;left:auto}
   html.lang-en .sx-cta{left:64px;right:auto}
 }
+
+/* burger bars: light on video, dark on the light menu */
+.sx-burger i{background:#F0F0F0}
+.sx-burger.is-open i{background:#101010}
+@media (max-width:768px){
+  .logo-mutt{position:fixed!important;top:18px!important;left:auto!important;right:16px!important;width:36px!important;height:38px!important;z-index:80!important}
+  html.lang-en .logo-mutt{left:16px!important;right:auto!important}
+  .btn-menu{position:fixed!important;top:20px!important;width:36px!important;height:26px!important;z-index:81!important;left:16px!important;right:auto!important}
+  html.lang-en .btn-menu{left:auto!important;right:16px!important}
+  .btn-menu .text{display:none!important}
+  .btn-menu .sx-burger{position:absolute!important;right:0!important;left:auto!important;top:3px!important}
+  html.lang-en .btn-menu .sx-burger{left:0!important;right:auto!important}
+  .sx-cta{position:fixed!important;top:18px!important;z-index:80!important}
+  html.lang-ar .sx-cta{right:64px!important;left:auto!important}
+  html.lang-en .sx-cta{left:64px!important;right:auto!important}
+}

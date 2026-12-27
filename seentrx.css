@@ -161,3 +161,6 @@ html.lang-ar .btn-menu{left:0!important;right:auto!important}
 
 /* when the menu is open, the contact pill gets out of the way */
 body:has(.main-nav.is--active) .sx-cta{display:none!important}
+
+/* brand mark steps aside while the full-screen menu is open */
+body:has(.main-nav.is--active) .logo-mutt{opacity:0;pointer-events:none}

@@ -40,21 +40,24 @@
 /* ---- three-bar menu icon ---- */
 (function(){
   function build(){
-    var btn=document.querySelector('.jsMenu');
+    var btn=document.querySelector('.jsMainnav--trigger')||document.querySelector('.btn-menu');
     if(!btn||btn.querySelector('.sx-burger'))return;
     var b=document.createElement('span');
     b.className='sx-burger';
     b.innerHTML='<i></i><i></i><i></i>';
-    var inner=btn.querySelector('svg,span:not(.sx-burger)');
-    if(inner){inner.setAttribute('data-sx-burger','1');}
+    var kids=[].slice.call(btn.children).filter(function(e){return !e.classList.contains('sx-burger');});
+    kids.forEach(function(k){k.setAttribute('data-sx-burger','1');});
     btn.appendChild(b);
-    var nav=document.querySelector('.main-nav')||document.querySelector('nav');
-    if(nav){
-      var sync=function(){b.classList.toggle('is-open',/(^|\s)is--active(\s|$)/.test(nav.className));};
-      new MutationObserver(sync).observe(nav,{attributes:true,attributeFilter:['class']});
-      sync();
-    }
+    var nav=document.querySelector('.primary-nav__menu')||document.querySelector('.main-nav')||document.querySelector('nav');
+    var sync=function(){
+      var open=nav?/(^|\s)is--active(\s|$)/.test(nav.className):btn.classList.contains('is--active');
+      b.classList.toggle('is-open',open);
+    };
+    if(nav){new MutationObserver(sync).observe(nav,{attributes:true,attributeFilter:['class']});}
+    else{btn.addEventListener('click',function(){setTimeout(sync,60);});}
+    document.addEventListener('click',function(){setTimeout(sync,120);},true);
+    sync();
   }
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',build);else build();
-  setTimeout(build,1500);
+  setTimeout(build,1200);
 })();

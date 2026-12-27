@@ -1,35 +1,51 @@
-/* Seentrx identity layer — loaded after styles.css, never edits it */
-@font-face{font-family:"Champion-HTF-Heavyweight";src:url(anton-400-latin.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
-@font-face{font-family:"Moderat Regular";src:url(inter-400-latin.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
-@font-face{font-family:"Moderat Bold";src:url(inter-600-latin.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
-.logo-mutt .logo-mark{display:block;width:54px;height:auto}
-.homev2-slideshow__itemFooter .composition .visual{width:120px;height:auto}
-/* interaction states the original JS used to set */
-.jsItem{opacity:0;pointer-events:none}
-.jsItem.is--active{opacity:1;pointer-events:auto;z-index:3}
-.jsItem.is--active .client,.jsItem.is--active .title,.jsItem.is--active .btn-link{opacity:1}
-.homev2-slideshow__collection{transform:translateY(0)}
+/* Seentrx identity layer — loaded after their styles.css, never edits it */
 
-/* --- identity: logo sizing + palette --- */
-.logo-mutt .logo-mark{width:54px !important;height:auto !important;display:block}
-.main-loader .logo-mark,.jsLogo .logo-mark{width:96px !important;height:auto !important}
-.main-footerv2 .visual{width:120px !important;height:auto !important}
-body,#master{background-color:#101010}
-.homev2-slideshow__itemVideo .fill{background-color:#101010 !important}
-.homev2-slideshow-transition{background-color:#E32B2D !important}
-.homev2-slideshow__itemManifesto .fill{background-color:#101010 !important}
-.homev2-slideshow__itemManifesto .content p strong{color:#E32B2D}
-/* park the wipe panel off-screen at rest (JS animates it on transition) */
-.homev2-slideshow-transition{transform:translateY(-110%)}
-.homev2-slideshow__item{opacity:1}
-.homev2-slideshow__item.disabled{opacity:0;pointer-events:none}
-.homev2-slideshow__item.enabled{opacity:1;pointer-events:auto}
-/* header layer stays LTR so the logo and MENU keep their original sides */
-.ui{direction:ltr}
-.ui .primary-nav__menu,.main-nav{direction:rtl}
-.symbol{display:inline-flex;align-items:center;justify-content:center;font-family:inherit !important;font-size:0}
-.social .btn .symbol{width:18px;height:18px}
-.social .btn .symbol svg{width:18px;height:18px;fill:currentColor;display:block}
-/* contact drawer: closed until the CONTACT US button opens it */
-.contact-header{opacity:0;pointer-events:none;transform:translateY(105%);transition:opacity .45s ease,transform .45s cubic-bezier(.645,.045,.355,1)}
-.contact-header.is--open{opacity:1;pointer-events:auto;transform:translateY(0)}
+/* logo */
+.logo-mutt .sx-mark{width:52px;height:auto;display:block}
+@media (max-width:768px){.logo-mutt .sx-mark{width:40px}}
+
+/* colour: black base, red accent only */
+.homev2-slideshow__itemPrez .fill{background-color:#101010!important}
+.homev2-slideshow__itemManifesto .fill{background-color:#101010!important}
+.main-footerv2 .fill-a{background:#101010!important}
+.main-footerv2 .fill-b{background:#E32B2D!important}
+.homev2-slideshow__itemManifesto .content strong{color:#E32B2D}
+.btn-discover{border-color:#E32B2D!important}
+.btn-discover .text{color:#E32B2D!important}
+
+/* project panels: type on colour, no client imagery */
+.sx-projbg{background-image:none!important}
+.homev2-slideshow__itemProject .sx-projnote{max-width:34em;margin:.8em 0 1.2em;font-size:15px;line-height:1.5;opacity:.85}
+.homev2-slideshow__itemProject .features:hover .title{color:#E32B2D!important}
+
+/* services cells: small mark instead of their icons */
+.sx-cellmark{width:34px;height:auto;display:block}
+
+/* arabic type */
+html[dir="rtl"] .homev2-slideshow__itemVideo .inner h1,
+html[dir="rtl"] .homev2-slideshow__itemManifesto .content p{letter-spacing:0}
+
+/* footer wordmark */
+.main-footerv2 .creative span{color:#F0F0F0}
+.main-footerv2 .flair{color:#F0F0F0}
+
+/* hero legibility over video */
+.homev2-slideshow__itemVideo .inner{text-shadow:0 2px 24px rgba(0,0,0,.55)}
+.homev2-slideshow__itemVideo::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
+  background:linear-gradient(180deg,rgba(0,0,0,.5) 0%,rgba(0,0,0,.42) 45%,rgba(0,0,0,.55) 100%)}
+.homev2-slideshow__itemVideo .inner{z-index:2}
+
+
+/* local fonts (their originals, served from our root) */
+@font-face{font-family:"Champion-HTF-Heavyweight";src:url(/champion.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Moderat-Regular";src:url(/moderat-regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Moderat-Bold";src:url(/moderat-bold.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"icomoon";src:url(/icomoon.woff) format("woff");font-weight:400;font-display:swap}
+/* menu scale + close */
+.main-nav .primary-nav__menu a{font-size:clamp(34px,5vw,72px)!important;line-height:1.1}
+.main-nav .jsCloseMainnav,.main-nav .close{opacity:1!important;visibility:visible!important}
+
+/* root svg + font overrides (their css asks for /svg and /fonts) */
+.btn-sound{background-image:url(/sound_off.svg)!important}
+.btn-sound.is--disabled{background-image:url(/sound_off.svg)!important}
+.btn-sound:not(.is--disabled){background-image:url(/sound_on.svg)!important}

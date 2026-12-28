@@ -58,3 +58,6 @@ window.SX = {
     "ft.pages": "صفحات", "ft.social": "سوشيال", "ft.direct": "مباشر", "ft.line": "شوف اللي جاي"
   }
 };
+
+window.SX.en["ft.line"] = "See'n What's Next";
+window.SX.ar["ft.line"] = "شوف اللي جاي";

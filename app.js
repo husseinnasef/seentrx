@@ -58,6 +58,8 @@
   function splitWords() {
     litWords = [];
     document.querySelectorAll('[data-split]').forEach(function (el) {
+      // Arabic is not split into word spans: bidi reorders separate inline-blocks and scrambles the line
+      if (current === 'ar') { el.classList.remove('is-split'); el.dataset.splitDone = ''; return; }
       if (el.dataset.splitDone === current) return;
       var accent = parseInt(el.getAttribute('data-accent') || '0', 10);
       var words = (el.textContent || '').trim().split(/\s+/);

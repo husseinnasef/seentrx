@@ -301,3 +301,9 @@ html[data-theme="dark"] .only-light { display: none !important; }
 .case__list li { position: relative; padding-inline-start: 26px; opacity: .86; }
 .case__list li::before { content: "→"; position: absolute; inset-inline-start: 0; color: var(--red); }
 [data-en][data-ar] { }
+
+/* case pages on phones: stack the two columns */
+@media (max-width: 860px) {
+  .section .svc[style] { grid-template-columns: 1fr !important; }
+  .case__list li { font-size: 15px; }
+}

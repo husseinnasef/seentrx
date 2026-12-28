@@ -311,3 +311,9 @@ html[data-theme="dark"] .only-light { display: none !important; }
 /* reveal works without JS */
 html:not(.js) .reveal{opacity:1 !important;transform:none !important;}
 @media (max-width:860px){.section .svc[style]{grid-template-columns:1fr !important;}}
+
+/* case pages: no horizontal overflow */
+.svc, .svc > div, .section .svc[style] { min-width: 0; }
+.section .svc[style] { grid-template-columns: 1fr !important; }
+.case__list li, .lede, .svc p { overflow-wrap: anywhere; }
+.device, .laptop, .laptop img { max-width: 100

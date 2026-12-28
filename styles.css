@@ -429,3 +429,6 @@ html[lang="en"] [data-lang="ar"], html[lang="ar"] [data-lang="en"] { display: no
 .case__list li { position: relative; padding-inline-start: 26px; color: var(--ink); opacity: .85; }
 .case__list li::before { content: "→"; position: absolute; inset-inline-start: 0; color: var(--red); }
 @media (max-width: 900px) { .case__meta, .case__two { grid-template-columns: 1fr; } }
+
+/* Arabic: never let the word-split entrance break the line. Inline keeps bidi order intact. */
+html[lang="ar"] .is-split .w { display: inline; opacity: 1; transform: none; animation: none; }

@@ -23,7 +23,7 @@
     var text = el.getAttribute('data-text') || el.textContent;
     el.setAttribute('data-text', text);
     if (document.documentElement.getAttribute('lang') === 'ar') {
-      el.innerHTML = text.replace(/(\S+)(\s*)$/, '<span class="w accent">$1</span>$2');
+      el.innerHTML = text.replace(/(\s*)(\S+)(\s*)$/, '$1<span class="w accent">$2</span>$3');
       return;
     }
     var words = text.trim().split(/\s+/);
@@ -52,6 +52,10 @@
         if (el.hasAttribute('data-split')) el.setAttribute('data-text', v);
         el.textContent = v;
       }
+    });
+    document.querySelectorAll('[data-en][data-ar]').forEach(function (el) {
+      var v = el.getAttribute('data-' + l);
+      if (v) el.textContent = v;
     });
     document.querySelectorAll('[data-split]').forEach(split);
     document.querySelectorAll('a[href="#work"][data-i18n="nav.work"]').forEach(function (a) { a.setAttribute('href', '#work'); });

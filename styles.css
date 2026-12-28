@@ -295,3 +295,9 @@ html[data-theme="dark"] .only-dark { display: inline-block !important; }
 html[data-theme="dark"] .only-light { display: none !important; }
 
 .brand__mark.only-dark { object-fit: contain; }
+
+/* case pages */
+.case__list { margin: 0; padding: 0; list-style: none; display: grid; gap: 12px; }
+.case__list li { position: relative; padding-inline-start: 26px; opacity: .86; }
+.case__list li::before { content: "→"; position: absolute; inset-inline-start: 0; color: var(--red); }
+[data-en][data-ar] { }

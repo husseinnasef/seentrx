@@ -1,72 +1,180 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr" data-theme="light">
+<html lang="en" data-theme="light" dir="ltr">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Work — Seentrx</title>
-<meta name="description" content="Seven live projects: stores, centres, studios, portfolios and clinics built by Seentrx.">
-<meta property="og:image" content="assets/brand/og.jpg">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Case notes — Seentrx</title>
+<meta name="description" content="Case notes for seven live projects built by Seentrx.">
+<meta name="theme-color" content="#101010">
 <link rel="icon" href="assets/brand/favicon-32.png" sizes="32x32">
-<link rel="preload" href="assets/fonts/anton-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="apple-touch-icon" href="assets/brand/favicon-180.png">
+<meta property="og:image" content="assets/brand/og.jpg">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<header class="header"><div class="header__bar">
-<a class="brand" href="index.html"><img class="brand__mark" src="assets/brand/mark-white.png" alt="" width="26" height="28"><span class="brand__word">Seentrx</span></a>
-<nav class="nav"><a href="work.html" aria-current="page">Work</a><a href="index.html#services">Services</a><a href="index.html#studio">Studio</a><a href="index.html#contact">Contact</a></nav>
-<div class="header__tools"><a class="cta" href="https://wa.me/201023981766" target="_blank" rel="noopener">Start a project<span class="cta__dot"></span></a><button class="tool burger" id="burger" type="button" aria-label="Menu" aria-expanded="false">☰</button></div>
-</div></header>
+<header class="header">
+  <div class="header__bar">
+    <a class="brand" href="index.html" aria-label="Seentrx">
+      <img class="brand__mark only-light" src="assets/brand/mark-white.png" alt="Seentrx" width="30" height="33">
+      <img class="brand__mark only-dark" src="assets/brand/mk-b.png" alt="" aria-hidden="true" width="30" height="33">
+      <img class="brand__word only-light" src="assets/brand/wm-w.png" alt="SEENTRX" height="15">
+      <img class="brand__word only-dark" src="assets/brand/wm-b.png" alt="" aria-hidden="true" height="15">
+    </a>
+    <nav class="nav">
+      <a href="index.html#work" data-i18n="nav.work">Work</a>
+      <a href="index.html#studio" data-i18n="nav.studio">Studio</a>
+      <a href="index.html#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+    <div class="header__tools">
+      <button class="tool" id="themeBtn" type="button" aria-label="Switch theme">&#9686;</button>
+      <button class="tool" id="langBtn" type="button" aria-label="Switch language">&#1593;</button>
+      <a class="cta" href="https://wa.me/201023981766" target="_blank" rel="noopener"><span class="cta__dot"></span><span data-i18n="nav.cta">WhatsApp</span></a>
+      <button class="tool burger" id="burger" type="button" aria-label="Menu">&#9776;</button>
+    </div>
+  </div>
+</header>
+
 <div class="drawer" id="drawer" data-open="false">
-  <div class="drawer__top"><a class="brand" href="index.html"><img class="brand__mark" src="assets/brand/mark-white.png" alt="" width="26" height="28"><span class="brand__word">Seentrx</span></a><button class="tool" id="drawerClose" type="button" aria-label="Close menu">✕</button></div>
-  <nav class="drawer__links"><a href="work.html"><span>01</span><b>Work</b></a><a href="index.html#services"><span>02</span><b>Services</b></a><a href="index.html#studio"><span>03</span><b>Studio</b></a><a href="index.html#contact"><span>04</span><b>Contact</b></a></nav>
-  <div class="drawer__foot"><a class="cta" href="https://wa.me/201023981766" target="_blank" rel="noopener">Start a project<span class="cta__dot"></span></a></div>
+  <div class="drawer__top">
+    <img src="assets/brand/wm-w.png" alt="Seentrx" height="16">
+    <button class="tool" id="closeDrawer" type="button" aria-label="Close" style="border-color:rgba(240,240,240,.4)">&#10005;</button>
+  </div>
+  <div class="drawer__links">
+    <a href="index.html#work" data-i18n="nav.work"><span>01</span>Work</a>
+    <a href="work.html" data-i18n="nav.allwork"><span>02</span>All work</a>
+    <a href="index.html#studio" data-i18n="nav.studio"><span>03</span>Studio</a>
+    <a href="index.html#contact" data-i18n="nav.contact"><span>04</span>Contact</a>
+  </div>
+  <div class="drawer__foot">
+    <a class="cta" href="https://wa.me/201023981766" target="_blank" rel="noopener"><span class="cta__dot"></span>01023981766</a>
+    <a class="ghost" style="border-color:rgba(240,240,240,.3)" href="mailto:seentrx@gmail.com">seentrx@gmail.com</a>
+  </div>
 </div>
 <main>
-  <section class="wrap" style="padding-top:clamp(110px,13vw,150px)">
-    <span class="kicker">01 / Selected work</span>
-    <h1 class="display h1" style="margin:14px 0 20px">Seven, all live</h1>
-    <p class="lede" style="margin-bottom:clamp(26px,4vw,52px)">Every project here is online and reachable. Open any of them.</p>
+  <section class="hero wrap" style="padding-top:clamp(104px,11vw,140px)">
+    <div class="hero__grid" style="grid-template-columns:1fr">
+      <div class="hero__copy">
+        <span class="kicker" data-i18n="work.kicker">02 / Selected work</span>
+        <h1 class="h1" style="max-width:22ch" data-en="Eight sites, all live." data-ar="ثمانية مواقع، كلها شغّالة.">Eight sites, all live.</h1>
+        <p class="lede" data-en="Case notes for seven of them: what the business needed, what the site had to do, and what was built. Every screen is a live site." data-ar="تفاصيل سبعة منهم: البيزنس كان محتاج إيه، والموقع لازم يعمل إيه، واللي اتبنى. كل شاشة هنا موقع شغّال.">Case notes for seven of them: what the business needed, what the site had to do, and what was built. Every screen is a live site.</p>
+      </div>
+    </div>
   </section>
-  <section class="wrap section--tight">
+  <section class="section wrap" style="padding-top:clamp(20px,3vw,40px)">
     <div class="work">
       <a class="card reveal" href="case/brillique.html">
-        <div class="card__frame"><img src="assets/shots/brillique-1280.jpg" alt="Brillique" loading="lazy" decoding="async" width="1280" height="800"><span class="card__badge">Live</span></div>
-        <div class="card__meta"><span class="card__name">Brillique</span><span class="card__desc"><span data-lang="en">Fashion store, synced from the shop&#x27;s Instagram</span><span data-lang="ar">متجر ملابس، بيتزامن من إنستجرام المحل</span></span><span class="card__tags"><span class="tag">Website</span><span class="tag">Store</span><span class="tag">Sync</span></span></div>
+    <div class="device reveal">
+      <div class="laptop"><img src="assets/shots/brillique-1280.jpg" alt="Brillique website on a laptop" loading="lazy"></div>
+      <div class="phone"><img src="assets/shots/brillique-390.jpg" alt="Brillique website on a phone" loading="lazy"></div>
+    </div>
+        <div class="card__meta"><span class="card__name">Brillique</span><span class="card__desc">brillique.mgotz.com</span><span class="card__tags"><span class="tag">Case</span></span></div>
       </a>
       <a class="card reveal" href="case/mokaabat.html">
-        <div class="card__frame"><img src="assets/shots/mokaabat-1280.jpg" alt="Mokaabat Center" loading="lazy" decoding="async" width="1280" height="800"><span class="card__badge">Live</span></div>
-        <div class="card__meta"><span class="card__name">Mokaabat Center</span><span class="card__desc"><span data-lang="en">Early intervention centre in Maadi — Arabic-first site</span><span data-lang="ar">مركز تدخل مبكر في المعادي — موقع عربي أولاً</span></span><span class="card__tags"><span class="tag">Website</span><span class="tag">Arabic</span><span class="tag">Identity</span></span></div>
+    <div class="device reveal">
+      <div class="laptop"><img src="assets/shots/mokaabat-1280.jpg" alt="Mokaabat Center website on a laptop" loading="lazy"></div>
+      <div class="phone"><img src="assets/shots/mokaabat-390.jpg" alt="Mokaabat Center website on a phone" loading="lazy"></div>
+    </div>
+        <div class="card__meta"><span class="card__name">Mokaabat Center</span><span class="card__desc">mokaabat.gleeze.com</span><span class="card__tags"><span class="tag">Case</span></span></div>
       </a>
       <a class="card reveal" href="case/nature.html">
-        <div class="card__frame"><img src="assets/shots/nature-1280.jpg" alt="Nature Decor" loading="lazy" decoding="async" width="1280" height="800"><span class="card__badge">Live</span></div>
-        <div class="card__meta"><span class="card__name">Nature Decor</span><span class="card__desc"><span data-lang="en">Green walls, turf and balcony decor in Alexandria</span><span data-lang="ar">جرين وول ونجيل صناعي وديكور بلكونات في الإسكندرية</span></span><span class="card__tags"><span class="tag">Website</span><span class="tag">Catalogue</span></span></div>
+    <div class="device reveal">
+      <div class="laptop"><img src="assets/shots/nature-1280.jpg" alt="Nature Decor website on a laptop" loading="lazy"></div>
+      <div class="phone"><img src="assets/shots/nature-390.jpg" alt="Nature Decor website on a phone" loading="lazy"></div>
+    </div>
+        <div class="card__meta"><span class="card__name">Nature Decor</span><span class="card__desc">nature.decor.spottt.com</span><span class="card__tags"><span class="tag">Case</span></span></div>
       </a>
       <a class="card reveal" href="case/startmind.html">
-        <div class="card__frame"><img src="assets/shots/startmind-1280.jpg" alt="Start Mind" loading="lazy" decoding="async" width="1280" height="800"><span class="card__badge">Live</span></div>
-        <div class="card__meta"><span class="card__name">Start Mind</span><span class="card__desc"><span data-lang="en">Showcase site for a private educational institution</span><span data-lang="ar">موقع تعريفي لمؤسسة تعليمية خاصة</span></span><span class="card__tags"><span class="tag">Website</span><span class="tag">Bilingual</span></span></div>
+    <div class="device reveal">
+      <div class="laptop"><img src="assets/shots/startmind-1280.jpg" alt="Start Mind website on a laptop" loading="lazy"></div>
+      <div class="phone"><img src="assets/shots/startmind-390.jpg" alt="Start Mind website on a phone" loading="lazy"></div>
+    </div>
+        <div class="card__meta"><span class="card__name">Start Mind</span><span class="card__desc">start.mind.ltlegl.com</span><span class="card__tags"><span class="tag">Case</span></span></div>
       </a>
       <a class="card reveal" href="case/yen.html">
-        <div class="card__frame"><img src="assets/shots/yen-1280-v.jpg" alt="YEN Media Production" loading="lazy" decoding="async" width="1280" height="800"><span class="card__badge">Live</span></div>
-        <div class="card__meta"><span class="card__name">YEN Media Production</span><span class="card__desc"><span data-lang="en">Production company site with its own motion language</span><span data-lang="ar">موقع شركة إنتاج بلغة موشن خاصة بيها</span></span><span class="card__tags"><span class="tag">Website</span><span class="tag">Motion</span></span></div>
+    <div class="device reveal">
+      <div class="laptop"><img src="assets/shots/yen-1280.jpg" alt="YEN Media Production website on a laptop" loading="lazy"></div>
+      <div class="phone"><img src="assets/shots/yen-390.jpg" alt="YEN Media Production website on a phone" loading="lazy"></div>
+    </div>
+        <div class="card__meta"><span class="card__name">YEN Media Production</span><span class="card__desc">yen.theonlycompany.com</span><span class="card__tags"><span class="tag">Case</span></span></div>
       </a>
       <a class="card reveal" href="case/yomna.html">
-        <div class="card__frame"><img src="assets/shots/yomna-1280-v.jpg" alt="Yomna Ayman" loading="lazy" decoding="async" width="1280" height="800"><span class="card__badge">Live</span></div>
-        <div class="card__meta"><span class="card__name">Yomna Ayman</span><span class="card__desc"><span data-lang="en">Creator portfolio — work, voice-over and contact</span><span data-lang="ar">بورتفوليو لكريتور — الشغل والفويس أوفر والتواصل</span></span><span class="card__tags"><span class="tag">Portfolio</span><span class="tag">Voice-over</span></span></div>
+    <div class="device reveal">
+      <div class="laptop"><img src="assets/shots/yomna-1280.jpg" alt="Yomna Ayman website on a laptop" loading="lazy"></div>
+      <div class="phone"><img src="assets/shots/yomna-390.jpg" alt="Yomna Ayman website on a phone" loading="lazy"></div>
+    </div>
+        <div class="card__meta"><span class="card__name">Yomna Ayman</span><span class="card__desc">yomna.ayman.lecreativity.com</span><span class="card__tags"><span class="tag">Case</span></span></div>
       </a>
       <a class="card reveal" href="case/alroukh.html">
-        <div class="card__frame"><img src="assets/shots/alroukh-1280.jpg" alt="Dr. Abdelrhman Alroukh" loading="lazy" decoding="async" width="1280" height="800"><span class="card__badge">Live</span></div>
-        <div class="card__meta"><span class="card__name">Dr. Abdelrhman Alroukh</span><span class="card__desc"><span data-lang="en">Doctor&#x27;s practice site, built and live</span><span data-lang="ar">موقع عيادة دكتور، مبني وشغال</span></span><span class="card__tags"><span class="tag">Website</span></span></div>
+    <div class="device reveal">
+      <div class="laptop"><img src="assets/shots/alroukh-1280.jpg" alt="Dr. Abdelrhman Alroukh website on a laptop" loading="lazy"></div>
+      <div class="phone"><img src="assets/shots/alroukh-390.jpg" alt="Dr. Abdelrhman Alroukh website on a phone" loading="lazy"></div>
+    </div>
+        <div class="card__meta"><span class="card__name">Dr. Abdelrhman Alroukh</span><span class="card__desc">dr.abdelrhman.alroukh.badrodent.com</span><span class="card__tags"><span class="tag">Case</span></span></div>
+      </a>
+      <a class="card reveal" href="https://husseinnasef.hn-mes.com" target="_blank" rel="noopener">
+    <div class="device reveal">
+      <div class="laptop"><img src="assets/shots/hussein-1280.jpg" alt="Hussein Nasef website on a laptop" loading="lazy"></div>
+      <div class="phone"><img src="assets/shots/hussein-390.jpg" alt="Hussein Nasef website on a phone" loading="lazy"></div>
+    </div>
+        <div class="card__meta"><span class="card__name">Hussein Nasef</span><span class="card__desc">husseinnasef.hn-mes.com</span><span class="card__tags"><span class="tag">Live</span></span></div>
       </a>
     </div>
   </section>
   <section class="contact">
-    <div class="wrap"><div class="contact__grid">
-      <div><span class="kicker">Contact</span><h2>Tell us what you are building</h2>
-        <div class="chan"><a href="https://wa.me/201023981766" target="_blank" rel="noopener">WhatsApp</a><a href="https://www.instagram.com/seentrx" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/seentrx" target="_blank" rel="noopener">Facebook</a></div></div>
-      <div style="display:grid;gap:var(--gap)"><a class="mailcard" href="mailto:seentrx@gmail.com"><span class="mailcard__k">Mail</span><span class="mailcard__v">seentrx@gmail.com</span></a>
-      <a class="mailcard linkcard" href="index.html"><span class="mailcard__k">Back</span><span class="mailcard__v">Home</span></a></div>
-    </div></div>
-    <footer class="footer"><div class="wrap"><div class="footer__legal" style="border-top:0"><span>© 2026 Seentrx</span><span>All rights reserved</span></div></div></footer>
+    <div class="wrap">
+      <div class="contact__grid">
+        <div>
+          <span class="kicker" data-i18n="ct.kicker">05 / Contact</span>
+          <h2 class="h2" data-i18n="ct.title">Tell us what you're building.</h2>
+          <p class="lede" data-i18n="ct.lede">WhatsApp is the fastest way to reach the studio. The number below is always on screen, on every page.</p>
+          <div class="chan">
+            <a href="https://facebook.com/seentrx" target="_blank" rel="noopener">Facebook</a>
+            <a href="https://instagram.com/seentrx" target="_blank" rel="noopener">Instagram</a>
+            <a href="work.html" data-i18n="ct.cases">Case notes</a>
+          </div>
+        </div>
+        <div style="display:grid;gap:12px">
+          <a class="mailcard" href="mailto:seentrx@gmail.com"><span class="mailcard__k" data-i18n="ct.mailk">Email</span><span class="mailcard__v">seentrx@gmail.com</span></a>
+          <a class="mailcard linkcard" href="https://wa.me/201023981766" target="_blank" rel="noopener"><span class="mailcard__k" data-i18n="ct.wak">WhatsApp</span><span class="mailcard__v" dir="ltr">01023981766</span></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer">
+      <div class="wrap">
+        <div class="footer__grid">
+          <div>
+            <img src="assets/brand/wm-w.png" alt="Seentrx" height="14" style="margin-bottom:12px">
+            <p style="margin:0;font-size:13px;color:rgba(240,240,240,.6);max-width:30ch" data-i18n="ft.tag">Digital studio in Alexandria, Egypt. Design and build, end to end.</p>
+          </div>
+          <div><h4 data-i18n="ft.pages">Pages</h4><ul>
+            <li><a href="index.html#work" data-i18n="nav.work">Work</a></li>
+            <li><a href="work.html" data-i18n="nav.allwork">All work</a></li>
+            <li><a href="index.html#studio" data-i18n="nav.studio">Studio</a></li>
+            <li><a href="index.html#contact" data-i18n="nav.contact">Contact</a></li>
+          </ul></div>
+          <div><h4 data-i18n="ft.social">Social</h4><ul>
+            <li><a href="https://instagram.com/seentrx" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://facebook.com/seentrx" target="_blank" rel="noopener">Facebook</a></li>
+            <li><a href="https://wa.me/201023981766" target="_blank" rel="noopener">WhatsApp</a></li>
+          </ul></div>
+          <div><h4 data-i18n="ft.direct">Direct</h4><ul>
+            <li><a href="mailto:seentrx@gmail.com">seentrx@gmail.com</a></li>
+            <li><a href="https://wa.me/201023981766" target="_blank" rel="noopener" dir="ltr">01023981766</a></li>
+          </ul></div>
+        </div>
+        <div class="footer__legal">
+          <span>&copy; 2026 Seentrx</span>
+          <span data-i18n="ft.line">See What's Next</span>
+        </div>
+      </div>
+    </div>
   </section>
 </main>
-<script src="app.js"></script>
-</body></html>
+<a class="wa" href="https://wa.me/201023981766" target="_blank" rel="noopener" aria-label="WhatsApp 01023981766">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 2a8 8 0 0 1 0 16 8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 0 1 12 4zm-3 4c-.2 0-.5.1-.7.4-.3.3-.9 1-.9 2s.7 2 1 2.4c.3.4 1.6 2.4 3.9 3.3 1.9.8 2.3.6 2.7.6.4 0 1.3-.5 1.5-1.1.2-.6.2-1 .1-1.1l-.6-.3-1.4-.7c-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1-.2-.1-.9-.3-1.7-1-.6-.5-1-1.2-1.2-1.4-.1-.2 0-.3.1-.4l.4-.5c.1-.2.2-.3.3-.5v-.4l-.6-1.4c-.2-.4-.4-.4-.5-.4z"/></svg>
+  <span>WhatsApp</span>
+</a>
+<script src="i18n.js?v=5"></script>
+<script src="app.js?v=5"></script>
+</body>
+</html>

@@ -1,5 +1,6 @@
 (function () {
   var root = document.documentElement;
+  root.classList.add('js');
   var store = {
     get: function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
     set: function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
@@ -45,7 +46,7 @@
   function apply(l) {
     var d = dict[l] || dict.en;
     root.setAttribute('lang', l);
-    root.setAttribute('dir', l === 'ar' ? 'rtl' : 'ltr');
+    root.setAttribute('dir', 'ltr');
     document.querySelectorAll('[data-i18n]').forEach(function (el) {
       var v = d[el.getAttribute('data-i18n')];
       if (typeof v === 'string') {

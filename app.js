@@ -1,175 +1,131 @@
-/* Seentrx — page behaviour. No libraries. Everything stops when it is off-screen. */
 (function () {
-  var html = document.documentElement;
+  var root = document.documentElement;
   var store = {
     get: function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
     set: function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
   };
 
-  /* ---------- language ---------- */
-  var dict = window.SX_I18N || { en: {}, ar: {} };
-  var current = store.get('sx-lang') || 'en';
-
-  function applyLang(lang) {
-    current = lang === 'ar' ? 'ar' : 'en';
-    html.lang = current;
-    html.dir = current === 'ar' ? 'rtl' : 'ltr';
-    var map = dict[current] || {};
-    document.querySelectorAll('[data-i18n]').forEach(function (el) {
-      var v = map[el.getAttribute('data-i18n')];
-      if (typeof v === 'string') el.textContent = v;
-    });
-    var btn = document.getElementById('langBtn');
-    if (btn) btn.textContent = current === 'ar' ? 'EN' : 'ع';
-    var btnM = document.getElementById('langBtnM');
-    if (btnM) btnM.textContent = current === 'ar' ? 'English' : 'العربية';
-    document.title = current === 'ar'
-      ? 'سينتريكس — وكالة إبداعية: مواقع وهوية وموشن'
-      : 'Seentrx — Creative Agency: websites, identity, motion';
-    var md = document.querySelector('meta[name="description"]');
-    if (md) md.setAttribute('content', current === 'ar'
-      ? 'سينتريكس وكالة إبداعية في الإسكندرية بتعمل مواقع وهوية وموشن ومحتوى سوشيال.'
-      : 'Seentrx is a creative agency in Alexandria building websites, brand identities, motion and social content.');
-    store.set('sx-lang', current);
-    splitWords();
-  }
-
-  function bindLang(id) {
-    var b = document.getElementById(id);
-    if (b) b.addEventListener('click', function () { applyLang(current === 'ar' ? 'en' : 'ar'); });
-  }
-
   /* ---------- theme ---------- */
-  function applyTheme(t) {
-    html.setAttribute('data-theme', t === 'dark' ? 'dark' : 'light');
-    store.set('sx-theme', t);
-    var btn = document.getElementById('themeBtn');
-    if (btn) btn.textContent = t === 'dark' ? '☀' : '◐';
-  }
-  function initTheme() {
-    var saved = store.get('sx-theme');
-    if (saved) return applyTheme(saved);
-    var dark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
-    applyTheme(dark ? 'dark' : 'light');
-  }
+  var theme = new URLSearchParams(location.search).get('theme') || store.get('sx-theme') || 'light';
+  root.setAttribute('data-theme', theme);
+  var themeBtn = document.getElementById('themeBtn');
+  if (themeBtn) themeBtn.addEventListener('click', function () {
+    theme = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', theme);
+    store.set('sx-theme', theme);
+    var m = document.querySelector('meta[name="theme-color"]');
+    if (m) m.setAttribute('content', theme === 'dark' ? '#F0F0F0' : '#101010');
+  });
 
-  /* ---------- hero headline: split into words, light them on scroll ---------- */
-  var litWords = [];
-  function splitWords() {
-    litWords = [];
-    document.querySelectorAll('[data-split]').forEach(function (el) {
-      // Arabic is not split into word spans: bidi reorders separate inline-blocks and scrambles the line
-      if (current === 'ar') { el.classList.remove('is-split'); el.dataset.splitDone = ''; return; }
-      if (el.dataset.splitDone === current) return;
-      var accent = parseInt(el.getAttribute('data-accent') || '0', 10);
-      var words = (el.textContent || '').trim().split(/\s+/);
-      el.textContent = '';
-      words.forEach(function (w, i) {
-        var sp = document.createElement('span');
-        sp.className = 'w' + (accent && i >= words.length - accent ? ' accent' : '');
-        sp.style.setProperty('--i', i);
-        sp.textContent = w;
-        el.appendChild(sp);
-        if (i < words.length - 1) el.appendChild(document.createTextNode(' '));
-      });
-      el.dataset.splitDone = current;
-      el.classList.add('is-split');
-    });
-  }
-  function onScroll() {}
-
-  /* ---------- reveal on scroll ---------- */
-  function initReveal() {
-    var els = document.querySelectorAll('.reveal');
-    if (!('IntersectionObserver' in window)) {
-      els.forEach(function (e) { e.dataset.in = 'true'; });
+  /* ---------- split headline into words ---------- */
+  function split(el) {
+    if (!el.hasAttribute('data-split')) return;
+    var text = el.getAttribute('data-text') || el.textContent;
+    el.setAttribute('data-text', text);
+    if (document.documentElement.getAttribute('lang') === 'ar') {
+      el.innerHTML = text.replace(/(\S+)(\s*)$/, '<span class="w accent">$1</span>$2');
       return;
     }
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (en) {
-        if (en.isIntersecting) { en.target.dataset.in = 'true'; io.unobserve(en.target); }
-      });
-    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
-    els.forEach(function (e) { io.observe(e); });
-  }
-
-  /* ---------- services accordion + stage ---------- */
-  function initAccordion() {
-    var list = document.getElementById('svcList');
-    if (!list) return;
-    var items = [].slice.call(list.querySelectorAll('.svc__item'));
-    var stageImgs = [].slice.call(document.querySelectorAll('.svc__stage img'));
-    function open(item, i) {
-      items.forEach(function (it) { it.dataset.open = it === item ? 'true' : 'false'; });
-      stageImgs.forEach(function (img, j) { img.dataset.active = j === i ? 'true' : 'false'; });
-    }
-    items.forEach(function (item, i) {
-      var btn = item.querySelector('.svc__btn');
-      if (!btn) return;
-      btn.addEventListener('click', function () {
-        open(item.dataset.open === 'true' ? null : item, i);
-      });
-      btn.addEventListener('mouseenter', function () {
-        if (window.matchMedia('(hover:hover)').matches) open(item, i);
-      });
-    });
-    open(items[0], 0);
-  }
-
-  /* ---------- hero video: only load and play while visible ---------- */
-  function initVideo() {
-    var v = document.getElementById('heroVideo');
-    if (!v) return;
-    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    function play() {
-      if (reduce) return;
-      if (!v.src) v.src = v.dataset.src || v.getAttribute('src');
-      var p = v.play();
-      if (p && p.catch) p.catch(function () {});
-    }
-    if (!('IntersectionObserver' in window)) { play(); return; }
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (en) { en.isIntersecting ? play() : v.pause(); });
-    }, { threshold: 0.15 });
-    io.observe(v);
-    document.addEventListener('visibilitychange', function () {
-      if (document.hidden) v.pause(); else play();
+    var words = text.trim().split(/\s+/);
+    el.textContent = '';
+    words.forEach(function (w, i) {
+      var s = document.createElement('span');
+      s.className = 'w' + (i === words.length - 1 ? ' accent' : '');
+      s.style.setProperty('--i', i);
+      s.textContent = w;
+      el.appendChild(s);
+      el.appendChild(document.createTextNode(' '));
     });
   }
+
+  /* ---------- language ---------- */
+  var dict = window.SX || { en: {}, ar: {} };
+  var lang = new URLSearchParams(location.search).get('lang') || store.get('sx-lang') || 'en';
+
+  function apply(l) {
+    var d = dict[l] || dict.en;
+    root.setAttribute('lang', l);
+    root.setAttribute('dir', l === 'ar' ? 'rtl' : 'ltr');
+    document.querySelectorAll('[data-i18n]').forEach(function (el) {
+      var v = d[el.getAttribute('data-i18n')];
+      if (typeof v === 'string') {
+        if (el.hasAttribute('data-split')) el.setAttribute('data-text', v);
+        el.textContent = v;
+      }
+    });
+    document.querySelectorAll('[data-split]').forEach(split);
+    document.querySelectorAll('a[href="#work"][data-i18n="nav.work"]').forEach(function (a) { a.setAttribute('href', '#work'); });
+    var lb = document.getElementById('langBtn');
+    if (lb) lb.textContent = l === 'ar' ? 'EN' : 'ع';
+    var title = l === 'ar' ? 'سينتركس — شوف اللي جاي' : "Seentrx — See What's Next";
+    document.title = title;
+  }
+
+  apply(lang);
+  var langBtn = document.getElementById('langBtn');
+  if (langBtn) langBtn.addEventListener('click', function () {
+    lang = lang === 'ar' ? 'en' : 'ar';
+    store.set('sx-lang', lang);
+    apply(lang);
+  });
 
   /* ---------- drawer ---------- */
-  function initDrawer() {
-    var d = document.getElementById('drawer');
-    var open = document.getElementById('burger');
-    var close = document.getElementById('drawerClose');
-    if (!d || !open) return;
-    function set(v) {
-      d.dataset.open = v ? 'true' : 'false';
-      open.setAttribute('aria-expanded', v ? 'true' : 'false');
-      document.body.style.overflow = v ? 'hidden' : '';
-    }
-    open.addEventListener('click', function () { set(true); });
-    if (close) close.addEventListener('click', function () { set(false); });
-    d.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { set(false); }); });
-    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') set(false); });
+  var drawer = document.getElementById('drawer');
+  var burger = document.getElementById('burger');
+  var closeDrawer = document.getElementById('closeDrawer');
+  function setDrawer(open) {
+    if (!drawer) return;
+    drawer.setAttribute('data-open', open ? 'true' : 'false');
+    document.body.style.overflow = open ? 'hidden' : '';
   }
+  if (burger) burger.addEventListener('click', function () { setDrawer(true); });
+  if (closeDrawer) closeDrawer.addEventListener('click', function () { setDrawer(false); });
+  if (drawer) drawer.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { setDrawer(false); }); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setDrawer(false); });
 
-  /* ---------- boot ---------- */
-  initTheme();
-  applyLang(current);
-  initReveal();
-  initAccordion();
-  initVideo();
-  initDrawer();
-  bindLang('langBtn');
-  bindLang('langBtnM');
-  var tb = document.getElementById('themeBtn');
-  if (tb) tb.addEventListener('click', function () {
-    applyTheme(html.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
+  /* ---------- reveal ---------- */
+  var items = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { en.target.setAttribute('data-in', 'true'); io.unobserve(en.target); }
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+    items.forEach(function (el, i) { el.style.transitionDelay = (i % 4) * 60 + 'ms'; io.observe(el); });
+  } else {
+    items.forEach(function (el) { el.setAttribute('data-in', 'true'); });
+  }
+  setTimeout(function () {
+    document.querySelectorAll('.reveal:not([data-in="true"])').forEach(function (el) { el.setAttribute('data-in', 'true'); });
+  }, 2600);
+
+  /* ---------- services accordion + stage ---------- */
+  var svcItems = Array.prototype.slice.call(document.querySelectorAll('.svc__item'));
+  var stageImgs = Array.prototype.slice.call(document.querySelectorAll('.svc__stage img'));
+  function openSvc(i) {
+    svcItems.forEach(function (it, j) { it.setAttribute('data-open', j === i ? 'true' : 'false'); });
+    stageImgs.forEach(function (im, j) { im.setAttribute('data-active', j === i ? 'true' : 'false'); });
+  }
+  svcItems.forEach(function (it, i) {
+    var btn = it.querySelector('.svc__btn');
+    if (btn) btn.addEventListener('click', function () {
+      if (it.getAttribute('data-open') === 'true') { it.setAttribute('data-open', 'false'); return; }
+      openSvc(i);
+    });
+    if (it.getAttribute('data-open') === 'true') openSvc(i);
   });
-  var y = document.getElementById('year');
-  if (y) y.textContent = new Date().getFullYear();
-  window.addEventListener('scroll', onScroll, { passive: true });
-  window.addEventListener('resize', onScroll);
-  onScroll();
+
+  /* ---------- header on scroll ---------- */
+  var header = document.querySelector('.header');
+  var last = 0;
+  window.addEventListener('scroll', function () {
+    var y = window.scrollY || 0;
+    if (!header) return;
+    header.style.transform = (y > 120 && y > last) ? 'translateY(-120%)' : 'translateY(0)';
+    header.style.transition = 'transform .5s cubic-bezier(.22,.61,.36,1)';
+    last = y;
+  }, { passive: true });
+
+  var yr = document.getElementById('yr');
+  if (yr) yr.textContent = new Date().getFullYear();
 })();

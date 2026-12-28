@@ -1,63 +1,57 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr" data-theme="light">
+<html lang="en" data-theme="light" dir="ltr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Seentrx — Creative Agency: websites, identity, motion</title>
-<meta name="description" content="Seentrx is a creative agency in Alexandria building websites, brand identities, motion and social content for businesses that want to be seen.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seentrx — See What's Next</title>
+<meta name="description" content="Seentrx is a digital studio in Alexandria. We design and build websites, and we show every one of them live.">
 <meta name="theme-color" content="#101010">
-<meta property="og:title" content="Seentrx — Creative Agency">
-<meta property="og:description" content="Websites, identity, motion, editing, social content and SEO.">
-<meta property="og:image" content="assets/brand/og.jpg">
-<meta property="og:type" content="website">
 <link rel="icon" href="assets/brand/favicon-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="assets/brand/favicon-180.png">
-<link rel="preload" href="assets/fonts/anton-400-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/inter-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="og:title" content="Seentrx — See What's Next">
+<meta property="og:description" content="Digital studio. Design and build, end to end. Eight live sites.">
+<meta property="og:image" content="assets/brand/og.jpg">
 <link rel="stylesheet" href="styles.css">
+<link rel="preload" as="image" href="assets/brand/wm-w.png">
 </head>
 <body>
 
 <header class="header">
   <div class="header__bar">
-    <a class="brand" href="index.html" aria-label="Seentrx home">
-      <img class="brand__mark" src="assets/brand/mark-white.png" alt="" width="26" height="28">
-      <span class="brand__word">Seentrx</span>
+    <a class="brand" href="index.html" aria-label="Seentrx">
+      <img class="brand__mark only-light" src="assets/brand/mark-white.png" alt="Seentrx" width="30" height="33">
+      <img class="brand__mark only-dark" src="assets/brand/mk-b.png" alt="" aria-hidden="true" width="30" height="33">
+      <img class="brand__word only-light" src="assets/brand/wm-w.png" alt="SEENTRX" height="15">
+      <img class="brand__word only-dark" src="assets/brand/wm-b.png" alt="" aria-hidden="true" height="15">
     </a>
-    <nav class="nav" aria-label="Primary">
-      <a href="work.html" data-i18n="nav.work">Work</a>
-      <a href="#services" data-i18n="nav.services">Services</a>
+    <nav class="nav">
+      <a href="#work" data-i18n="nav.work">Work</a>
       <a href="#studio" data-i18n="nav.studio">Studio</a>
       <a href="#contact" data-i18n="nav.contact">Contact</a>
     </nav>
     <div class="header__tools">
-      <button class="tool tool--desk" id="langBtn" type="button" aria-label="Switch language">ع</button>
       <button class="tool" id="themeBtn" type="button" aria-label="Switch theme">◐</button>
-      <a class="cta" href="https://wa.me/201023981766" target="_blank" rel="noopener">
-        <span data-i18n="nav.cta">Start a project</span><span class="cta__dot" aria-hidden="true"></span>
-      </a>
-      <button class="tool burger" id="burger" type="button" aria-label="Menu" aria-expanded="false">☰</button>
+      <button class="tool" id="langBtn" type="button" aria-label="Switch language">ع</button>
+      <a class="cta" href="https://wa.me/201023981766" target="_blank" rel="noopener"><span class="cta__dot"></span><span data-i18n="nav.cta">WhatsApp</span></a>
+      <button class="tool burger" id="burger" type="button" aria-label="Menu">☰</button>
     </div>
   </div>
 </header>
 
 <div class="drawer" id="drawer" data-open="false">
   <div class="drawer__top">
-    <a class="brand" href="index.html">
-      <img class="brand__mark" src="assets/brand/mark-white.png" alt="" width="26" height="28">
-      <span class="brand__word">Seentrx</span>
-    </a>
-    <button class="tool" id="drawerClose" type="button" aria-label="Close menu">✕</button>
+    <img src="assets/brand/wm-w.png" alt="Seentrx" height="16">
+    <button class="tool" id="closeDrawer" type="button" aria-label="Close" style="border-color:rgba(240,240,240,.4)">✕</button>
   </div>
-  <nav class="drawer__links" aria-label="Menu">
-    <a href="work.html"><span>01</span><b data-i18n="nav.work">Work</b></a>
-    <a href="#services"><span>02</span><b data-i18n="nav.services">Services</b></a>
-    <a href="#studio"><span>03</span><b data-i18n="nav.studio">Studio</b></a>
-    <a href="#contact"><span>04</span><b data-i18n="nav.contact">Contact</b></a>
-  </nav>
+  <div class="drawer__links">
+    <a href="#work" data-i18n="nav.work"><span>01</span>Work</a>
+    <a href="#studio" data-i18n="nav.studio"><span>02</span>Studio</a>
+    <a href="#contact" data-i18n="nav.contact"><span>03</span>Contact</a>
+    <a href="work.html" data-i18n="nav.allwork"><span>04</span>All work</a>
+  </div>
   <div class="drawer__foot">
-    <button class="tool" id="langBtnM" type="button">العربية</button>
-    <a class="cta" href="https://wa.me/201023981766" target="_blank" rel="noopener"><span data-i18n="nav.cta">Start a project</span><span class="cta__dot"></span></a>
+    <a class="cta" href="https://wa.me/201023981766" target="_blank" rel="noopener"><span class="cta__dot"></span>01023981766</a>
+    <a class="ghost" style="border-color:rgba(240,240,240,.3)" href="mailto:seentrx@gmail.com">seentrx@gmail.com</a>
   </div>
 </div>
 
@@ -65,25 +59,27 @@
   <section class="hero wrap">
     <div class="hero__grid">
       <div class="hero__media reveal">
-        <video id="heroVideo" src="assets/media/brillique-m.mp4" poster="assets/shots/brillique-1280.jpg"
-               muted loop playsinline preload="none" aria-label="Screen recording of a live Seentrx store"></video>
-        <span class="hero__tag"><span data-i18n="hero.tag">Live work · scrolling</span></span>
+        <video src="assets/media/brillique-m.mp4" autoplay muted loop playsinline poster="assets/shots/brillique-390.jpg"></video>
+        <span class="hero__tag" data-i18n="hero.tag">Live work · Brillique</span>
       </div>
       <div class="hero__copy">
-        <span class="kicker" data-i18n="hero.kicker">Creative agency — Alexandria</span>
-        <h1 class="display h1 hero__title" data-split data-accent="2" data-i18n="hero.title">We build brands that get seen</h1>
-        <p class="lede" data-i18n="hero.lede">Websites, identity, motion and content. We design the thing, build it, and put it in front of the people who matter.</p>
+        <span class="kicker" data-i18n="hero.kicker">Digital studio — Alexandria</span>
+        <h1 class="h1 hero__title is-split" data-split data-i18n="hero.h1">We design and build the web.</h1>
+        <p class="lede" data-i18n="hero.lede">Seentrx is a small studio. We take a business from a blank page to a live website: the design, the build, the Arabic and the English. Then we show it to you running.</p>
         <div class="hero__actions">
-          <a class="cta" href="https://wa.me/201023981766" target="_blank" rel="noopener"><span data-i18n="hero.cta1">Start a project</span><span class="cta__dot"></span></a>
-          <a class="ghost" href="work.html"><span data-i18n="hero.cta2">See the work</span><span class="ghost__arrow" aria-hidden="true">↗</span></a>
+          <a class="cta" href="#work" data-i18n="hero.cta1">See the work</a>
+          <a class="ghost" href="https://wa.me/201023981766" target="_blank" rel="noopener"><span data-i18n="hero.cta2">Start a project</span><span class="ghost__arrow">↗</span></a>
+        </div>
+        <div class="hero__foot">
+          <img class="slogan" src="assets/brand/sl-w.png" alt="See What's Next" height="26">
+          <span class="scrollcue" data-i18n="hero.scroll">Scroll</span>
         </div>
       </div>
     </div>
-
     <div class="marquee" aria-hidden="true">
       <div class="marquee__track">
-        <span>Websites</span><span>Brand identity</span><span>Motion</span><span>Editing</span><span>Social content</span><span>SEO</span><span>Art direction</span>
-        <span>Websites</span><span>Brand identity</span><span>Motion</span><span>Editing</span><span>Social content</span><span>SEO</span><span>Art direction</span>
+        <span data-i18n="mq.1">Web design</span><span data-i18n="mq.2">Development</span><span data-i18n="mq.3">Arabic &amp; English</span><span data-i18n="mq.4">Identity</span><span data-i18n="mq.5">Motion</span><span data-i18n="mq.6">E-commerce</span>
+        <span data-i18n="mq.1">Web design</span><span data-i18n="mq.2">Development</span><span data-i18n="mq.3">Arabic &amp; English</span><span data-i18n="mq.4">Identity</span><span data-i18n="mq.5">Motion</span><span data-i18n="mq.6">E-commerce</span>
       </div>
     </div>
   </section>
@@ -91,158 +87,149 @@
   <section class="section wrap" id="work">
     <div class="section__head">
       <div>
-        <span class="kicker" data-i18n="work.kicker">01 / Selected work</span>
-        <h2 class="display h2" data-i18n="work.title">Built, live, working</h2>
+        <span class="kicker" data-i18n="work.kicker">02 / Selected work</span>
+        <h2 class="h2" data-i18n="work.title" style="margin-top:12px">Eight sites, all live.</h2>
       </div>
-      <a class="ghost" href="work.html"><span data-i18n="work.all">All projects</span><span class="ghost__arrow" aria-hidden="true">↗</span></a>
+      <p class="lede" data-i18n="work.lede">Every screen below is a real site running right now. Open any of them.</p>
     </div>
-
     <div class="work">
-      <a class="card reveal" href="case/brillique.html">
-        <div class="card__frame">
-          <img src="assets/shots/brillique-1280.jpg" alt="Brillique store" loading="lazy" decoding="async" width="1280" height="800">
-          <span class="card__badge" data-i18n="work.live">Live</span>
+
+      <a class="card reveal" href="https://brillique.mgotz.com" target="_blank" rel="noopener">
+        <div class="device">
+          <div class="laptop"><img src="assets/shots/brillique-1280.jpg" alt="Brillique website on a laptop" loading="lazy"></div>
+          <div class="phone"><img src="assets/shots/brillique-390.jpg" alt="Brillique website on a phone" loading="lazy"></div>
         </div>
-        <div class="card__meta">
-          <span class="card__name">Brillique</span>
-          <span class="card__desc" data-i18n="case.brillique.short">Fashion store, synced from the shop's Instagram</span>
-          <span class="card__tags"><span class="tag">Website</span><span class="tag">Store</span></span>
-        </div>
+        <div class="card__meta"><span class="card__name">Brillique</span><span class="card__desc">brillique.mgotz.com</span><span class="card__tags"><span class="tag">Live</span></span></div>
       </a>
 
-      <a class="card reveal" href="case/mokaabat.html">
-        <div class="card__frame">
-          <img src="assets/shots/mokaabat-1280.jpg" alt="Mokaabat Center" loading="lazy" decoding="async" width="1280" height="800">
-          <span class="card__badge" data-i18n="work.live">Live</span>
+      <a class="card reveal" href="https://mokaabat.gleeze.com" target="_blank" rel="noopener">
+        <div class="device">
+          <div class="laptop"><img src="assets/shots/mokaabat-1280.jpg" alt="Mokaabat website on a laptop" loading="lazy"></div>
+          <div class="phone"><img src="assets/shots/mokaabat-390.jpg" alt="Mokaabat website on a phone" loading="lazy"></div>
         </div>
-        <div class="card__meta">
-          <span class="card__name">Mokaabat</span>
-          <span class="card__desc" data-i18n="case.mokaabat.short">Early intervention centre in Maadi — Arabic-first site</span>
-          <span class="card__tags"><span class="tag">Website</span><span class="tag">Arabic</span></span>
-        </div>
+        <div class="card__meta"><span class="card__name">Mokaabat</span><span class="card__desc">mokaabat.gleeze.com</span><span class="card__tags"><span class="tag">Live</span></span></div>
       </a>
 
-      <a class="card reveal" href="case/yen.html">
-        <div class="card__frame">
-          <img src="assets/shots/yen-1280-v.jpg" alt="YEN Media Production" loading="lazy" decoding="async" width="1280" height="800">
-          <span class="card__badge" data-i18n="work.live">Live</span>
+      <a class="card reveal" href="https://start.mind.ltlegl.com" target="_blank" rel="noopener">
+        <div class="device">
+          <div class="laptop"><img src="assets/shots/startmind-1280.jpg" alt="Start Mind website on a laptop" loading="lazy"></div>
+          <div class="phone"><img src="assets/shots/startmind-390.jpg" alt="Start Mind website on a phone" loading="lazy"></div>
         </div>
-        <div class="card__meta">
-          <span class="card__name">YEN Media</span>
-          <span class="card__desc" data-i18n="case.yen.short">Production company site with its own motion language</span>
-          <span class="card__tags"><span class="tag">Website</span><span class="tag">Motion</span></span>
-        </div>
+        <div class="card__meta"><span class="card__name">Start Mind</span><span class="card__desc">start.mind.ltlegl.com</span><span class="card__tags"><span class="tag">Live</span></span></div>
       </a>
 
-      <a class="card reveal" href="case/yomna.html">
-        <div class="card__frame">
-          <img src="assets/shots/yomna-1280-v.jpg" alt="Yomna Ayman" loading="lazy" decoding="async" width="1280" height="800">
-          <span class="card__badge" data-i18n="work.live">Live</span>
+      <a class="card reveal" href="https://nature.decor.spottt.com" target="_blank" rel="noopener">
+        <div class="device">
+          <div class="laptop"><img src="assets/shots/nature-1280.jpg" alt="Nature Decor website on a laptop" loading="lazy"></div>
+          <div class="phone"><img src="assets/shots/nature-390.jpg" alt="Nature Decor website on a phone" loading="lazy"></div>
         </div>
-        <div class="card__meta">
-          <span class="card__name">Yomna Ayman</span>
-          <span class="card__desc" data-i18n="case.yomna.short">Creator portfolio — work, voice-over and contact</span>
-          <span class="card__tags"><span class="tag">Website</span><span class="tag">Portfolio</span></span>
-        </div>
+        <div class="card__meta"><span class="card__name">Nature Decor</span><span class="card__desc">nature.decor.spottt.com</span><span class="card__tags"><span class="tag">Live</span></span></div>
       </a>
+
+      <a class="card reveal" href="https://yen.theonlycompany.com" target="_blank" rel="noopener">
+        <div class="device">
+          <div class="laptop"><img src="assets/shots/yen-1280.jpg" alt="YEN website on a laptop" loading="lazy"></div>
+          <div class="phone"><img src="assets/shots/yen-390.jpg" alt="YEN website on a phone" loading="lazy"></div>
+        </div>
+        <div class="card__meta"><span class="card__name">YEN</span><span class="card__desc">yen.theonlycompany.com</span><span class="card__tags"><span class="tag">Live</span></span></div>
+      </a>
+
+      <a class="card reveal" href="https://yomna.ayman.lecreativity.com" target="_blank" rel="noopener">
+        <div class="device">
+          <div class="laptop"><img src="assets/shots/yomna-1280.jpg" alt="Yomna website on a laptop" loading="lazy"></div>
+          <div class="phone"><img src="assets/shots/yomna-390.jpg" alt="Yomna website on a phone" loading="lazy"></div>
+        </div>
+        <div class="card__meta"><span class="card__name">Yomna</span><span class="card__desc">yomna.ayman.lecreativity.com</span><span class="card__tags"><span class="tag">Live</span></span></div>
+      </a>
+
+      <a class="card reveal" href="https://dr.abdelrhman.alroukh.badrodent.com" target="_blank" rel="noopener">
+        <div class="device">
+          <div class="laptop"><img src="assets/shots/alroukh-1280.jpg" alt="Alroukh website on a laptop" loading="lazy"></div>
+          <div class="phone"><img src="assets/shots/alroukh-390.jpg" alt="Alroukh website on a phone" loading="lazy"></div>
+        </div>
+        <div class="card__meta"><span class="card__name">Alroukh</span><span class="card__desc">dr.abdelrhman.alroukh.badrodent.com</span><span class="card__tags"><span class="tag">Live</span></span></div>
+      </a>
+
+      <a class="card reveal" href="https://husseinnasef.hn-mes.com" target="_blank" rel="noopener">
+        <div class="device">
+          <div class="laptop"><img src="assets/shots/hussein-1280.jpg" alt="Hussein Nasef website on a laptop" loading="lazy"></div>
+          <div class="phone"><img src="assets/shots/hussein-390.jpg" alt="Hussein Nasef website on a phone" loading="lazy"></div>
+        </div>
+        <div class="card__meta"><span class="card__name">Hussein Nasef</span><span class="card__desc">husseinnasef.hn-mes.com</span><span class="card__tags"><span class="tag">Live</span></span></div>
+      </a>
+
+    </div>
+    <div style="margin-top:clamp(18px,2.4vw,32px)">
+      <a class="ghost" href="work.html"><span data-i18n="work.all">Read the case notes</span><span class="ghost__arrow">↗</span></a>
     </div>
   </section>
 
-  <section class="section wrap" id="services">
-    <div class="section__head">
-      <div>
-        <span class="kicker" data-i18n="svc.kicker">02 / What we do</span>
-        <h2 class="display h2" data-i18n="svc.title">Six things, done properly</h2>
-      </div>
-    </div>
-
-    <div class="svc">
-      <div class="svc__list" id="svcList">
-        <div class="svc__item" data-open="true" data-img="assets/shots/brillique-1280.jpg">
-          <button class="svc__btn" type="button">
-            <span class="svc__num">01</span>
-            <span class="svc__title" data-i18n="svc.1.t">Websites</span>
-            <span class="svc__plus" aria-hidden="true">+</span>
-          </button>
-          <div class="svc__body"><div><p data-i18n="svc.1.d">Designed and built from scratch, not from a template. Fast on a phone, correct in Arabic and English, and yours to update.</p></div></div>
-        </div>
-        <div class="svc__item" data-img="assets/shots/mokaabat-1280.jpg">
-          <button class="svc__btn" type="button">
-            <span class="svc__num">02</span>
-            <span class="svc__title" data-i18n="svc.2.t">Identity</span>
-            <span class="svc__plus" aria-hidden="true">+</span>
-          </button>
-          <div class="svc__body"><div><p data-i18n="svc.2.d">Logo, colour, type and the rules that keep them consistent everywhere the brand appears.</p></div></div>
-        </div>
-        <div class="svc__item" data-img="assets/shots/yen-1280-v.jpg">
-          <button class="svc__btn" type="button">
-            <span class="svc__num">03</span>
-            <span class="svc__title" data-i18n="svc.3.t">Motion</span>
-            <span class="svc__plus" aria-hidden="true">+</span>
-          </button>
-          <div class="svc__body"><div><p data-i18n="svc.3.d">Logos that move, titles, transitions and the small animations that make a page feel alive instead of static.</p></div></div>
-        </div>
-        <div class="svc__item" data-img="assets/shots/nature-1280.jpg">
-          <button class="svc__btn" type="button">
-            <span class="svc__num">04</span>
-            <span class="svc__title" data-i18n="svc.4.t">Editing</span>
-            <span class="svc__plus" aria-hidden="true">+</span>
-          </button>
-          <div class="svc__body"><div><p data-i18n="svc.4.d">Reels, ads and long-form cut to pace, graded, captioned and exported at the sizes each platform actually wants.</p></div></div>
-        </div>
-        <div class="svc__item" data-img="assets/shots/startmind-1280.jpg">
-          <button class="svc__btn" type="button">
-            <span class="svc__num">05</span>
-            <span class="svc__title" data-i18n="svc.5.t">Social content</span>
-            <span class="svc__plus" aria-hidden="true">+</span>
-          </button>
-          <div class="svc__body"><div><p data-i18n="svc.5.d">Posts and grids that look like one brand, planned around what the account is actually selling.</p></div></div>
-        </div>
-        <div class="svc__item" data-img="assets/shots/yomna-1280-v.jpg">
-          <button class="svc__btn" type="button">
-            <span class="svc__num">06</span>
-            <span class="svc__title" data-i18n="svc.6.t">SEO</span>
-            <span class="svc__plus" aria-hidden="true">+</span>
-          </button>
-          <div class="svc__body"><div><p data-i18n="svc.6.d">Clean structure, real titles and descriptions, and the technical groundwork a search engine needs to index the site at all.</p></div></div>
-        </div>
-      </div>
-
-      <div class="svc__stage" aria-hidden="true">
-        <img src="assets/shots/brillique-1280.jpg" alt="" data-active="true" loading="lazy">
-        <img src="assets/shots/mokaabat-1280.jpg" alt="" loading="lazy">
-        <img src="assets/shots/yen-1280-v.jpg" alt="" loading="lazy">
-        <img src="assets/shots/nature-1280.jpg" alt="" loading="lazy">
-        <img src="assets/shots/startmind-1280.jpg" alt="" loading="lazy">
-        <img src="assets/shots/yomna-1280-v.jpg" alt="" loading="lazy">
-      </div>
+  <section class="wrap">
+    <div class="stats reveal">
+      <div><div class="stat__n">08</div><div class="stat__l" data-i18n="st.1">Live sites</div></div>
+      <div><div class="stat__n">06</div><div class="stat__l" data-i18n="st.2">Services</div></div>
+      <div><div class="stat__n">02</div><div class="stat__l" data-i18n="st.3">Languages</div></div>
+      <div><div class="stat__n">01</div><div class="stat__l" data-i18n="st.4">Studio</div></div>
     </div>
   </section>
 
   <section class="section wrap" id="studio">
     <div class="section__head">
       <div>
-        <span class="kicker" data-i18n="studio.kicker">03 / How we work</span>
-        <h2 class="display h2" data-i18n="studio.title">Think. Make. Move.</h2>
+        <span class="kicker" data-i18n="svc.kicker">03 / What we do</span>
+        <h2 class="h2" data-i18n="svc.title" style="margin-top:12px">Design, build, ship.</h2>
+      </div>
+      <p class="lede" data-i18n="svc.lede">One studio, one thread. Nothing gets handed to a stranger halfway through.</p>
+    </div>
+    <div class="svc">
+      <div class="svc__list">
+        <div class="svc__item" data-open="true" data-stage="assets/shots/brillique-1280.jpg">
+          <button class="svc__btn" type="button"><span class="svc__num">01</span><span class="svc__title" data-i18n="s1.t">Web design</span><span class="svc__plus">+</span></button>
+          <div class="svc__body"><div><p data-i18n="s1.p">Layout, type and colour worked out before a line of code. You see the page as a picture first.</p></div></div>
+        </div>
+        <div class="svc__item" data-stage="assets/shots/mokaabat-1280.jpg">
+          <button class="svc__btn" type="button"><span class="svc__num">02</span><span class="svc__title" data-i18n="s2.t">Development</span><span class="svc__plus">+</span></button>
+          <div class="svc__body"><div><p data-i18n="s2.p">Hand-built front ends that load fast on a phone in Egypt, not just on a laptop on fibre.</p></div></div>
+        </div>
+        <div class="svc__item" data-stage="assets/shots/nature-1280.jpg">
+          <button class="svc__btn" type="button"><span class="svc__num">03</span><span class="svc__title" data-i18n="s3.t">Arabic &amp; English</span><span class="svc__plus">+</span></button>
+          <div class="svc__body"><div><p data-i18n="s3.p">Real bilingual builds: right-to-left layout, proper Arabic type, a language switch that keeps your place.</p></div></div>
+        </div>
+        <div class="svc__item" data-stage="assets/shots/yen-1280.jpg">
+          <button class="svc__btn" type="button"><span class="svc__num">04</span><span class="svc__title" data-i18n="s4.t">Identity</span><span class="svc__plus">+</span></button>
+          <div class="svc__body"><div><p data-i18n="s4.p">Mark, colours, type and the rules that keep them together across a site, a profile and a sign.</p></div></div>
+        </div>
+        <div class="svc__item" data-stage="assets/shots/yomna-1280.jpg">
+          <button class="svc__btn" type="button"><span class="svc__num">05</span><span class="svc__title" data-i18n="s5.t">Motion</span><span class="svc__plus">+</span></button>
+          <div class="svc__body"><div><p data-i18n="s5.p">Reveals, transitions and small movement that make a page feel alive without getting in the way.</p></div></div>
+        </div>
+        <div class="svc__item" data-stage="assets/shots/alroukh-1280.jpg">
+          <button class="svc__btn" type="button"><span class="svc__num">06</span><span class="svc__title" data-i18n="s6.t">Hosting &amp; launch</span><span class="svc__plus">+</span></button>
+          <div class="svc__body"><div><p data-i18n="s6.p">Domain, DNS, deploy, HTTPS and the handover. You leave with a URL that works, not a folder of files.</p></div></div>
+        </div>
+      </div>
+      <div class="svc__stage reveal">
+        <img src="assets/shots/brillique-1280.jpg" alt="" data-active="true">
+        <img src="assets/shots/mokaabat-1280.jpg" alt="">
+        <img src="assets/shots/nature-1280.jpg" alt="">
+        <img src="assets/shots/yen-1280.jpg" alt="">
+        <img src="assets/shots/yomna-1280.jpg" alt="">
+        <img src="assets/shots/alroukh-1280.jpg" alt="">
       </div>
     </div>
-    <p class="lede reveal" data-i18n="studio.lede" style="margin-bottom:clamp(24px,3vw,44px)">Seentrx is a small studio, so the person who designs your site is the person who builds it. That is why it ships.</p>
+  </section>
+
+  <section class="section wrap">
+    <div class="section__head">
+      <div>
+        <span class="kicker" data-i18n="ap.kicker">04 / How it runs</span>
+        <h2 class="h2" data-i18n="ap.title" style="margin-top:12px">Three steps, no mystery.</h2>
+      </div>
+    </div>
     <div class="steps">
-      <div class="step reveal">
-        <span class="step__n">01</span>
-        <h3 data-i18n="studio.1.t">Think</h3>
-        <p data-i18n="studio.1.d">What the business sells, who it is talking to, and what the site has to do before anyone scrolls.</p>
-      </div>
-      <div class="step reveal">
-        <span class="step__n">02</span>
-        <h3 data-i18n="studio.2.t">Make</h3>
-        <p data-i18n="studio.2.d">Identity, copy, design and code, built together so nothing gets lost between the drawing and the page.</p>
-      </div>
-      <div class="step reveal">
-        <span class="step__n">03</span>
-        <h3 data-i18n="studio.3.t">Move</h3>
-        <p data-i18n="studio.3.d">Publish, hand over the keys, and keep the content and the ranking moving after launch.</p>
-      </div>
+      <div class="step reveal"><div class="step__n">01</div><h3 class="h3" data-i18n="a1.t">Listen</h3><p data-i18n="a1.p">What the business sells, who buys it, what the site has to do. Written down before anything is drawn.</p></div>
+      <div class="step reveal"><div class="step__n">02</div><h3 class="h3" data-i18n="a2.t">Design</h3><p data-i18n="a2.p">Screens you can open and scroll, in both languages, on the phone you actually use.</p></div>
+      <div class="step reveal"><div class="step__n">03</div><h3 class="h3" data-i18n="a3.t">Ship</h3><p data-i18n="a3.p">Built, tested, deployed. You get the live URL, the domain and the keys to it.</p></div>
     </div>
   </section>
 
@@ -250,73 +237,74 @@
     <div class="wrap">
       <div class="contact__grid">
         <div>
-          <span class="kicker" data-i18n="contact.kicker">04 / Contact</span>
-          <h2 data-i18n="contact.title">Tell us what you are building</h2>
-          <p class="lede" style="color:inherit;opacity:.7" data-i18n="contact.lede">Send the idea, the deadline, or just the problem. You will get a straight answer about what it takes.</p>
+          <span class="kicker" data-i18n="ct.kicker">05 / Contact</span>
+          <h2 class="h2" data-i18n="ct.title">Tell us what you're building.</h2>
+          <p class="lede" data-i18n="ct.lede">WhatsApp is the fastest way to reach the studio. The number below is always on screen, on every page.</p>
           <div class="chan">
-            <a href="https://wa.me/201023981766" target="_blank" rel="noopener">WhatsApp</a>
-            <a href="https://www.instagram.com/seentrx" target="_blank" rel="noopener">Instagram</a>
-            <a href="https://www.facebook.com/seentrx" target="_blank" rel="noopener">Facebook</a>
+            <a href="https://facebook.com/seentrx" target="_blank" rel="noopener">Facebook</a>
+            <a href="https://instagram.com/seentrx" target="_blank" rel="noopener">Instagram</a>
+            <a href="work.html" data-i18n="ct.cases">Case notes</a>
           </div>
         </div>
-        <div style="display:grid;gap:var(--gap)">
+        <div style="display:grid;gap:12px">
           <a class="mailcard" href="mailto:seentrx@gmail.com">
-            <span class="mailcard__k" data-i18n="contact.mail">Mail</span>
+            <span class="mailcard__k" data-i18n="ct.mailk">Email</span>
             <span class="mailcard__v">seentrx@gmail.com</span>
           </a>
-          <a class="mailcard linkcard" href="work.html">
-            <span class="mailcard__k" data-i18n="contact.next">Next</span>
-            <span class="mailcard__v" data-i18n="contact.nextv">See all the work</span>
+          <a class="mailcard linkcard" href="https://wa.me/201023981766" target="_blank" rel="noopener">
+            <span class="mailcard__k" data-i18n="ct.wak">WhatsApp</span>
+            <span class="mailcard__v" dir="ltr">01023981766</span>
           </a>
         </div>
       </div>
     </div>
-    <footer class="footer">
+    <div class="footer">
       <div class="wrap">
         <div class="footer__grid">
           <div>
-            <a class="brand" href="index.html" style="color:inherit">
-              <img class="brand__mark" src="assets/brand/mark-white.png" alt="" width="26" height="28">
-              <span class="brand__word">Seentrx</span>
-            </a>
-            <p style="max-width:32ch;margin:14px 0 0;font-size:14px;opacity:.6" data-i18n="foot.tag">See'n What's Next.</p>
+            <img src="assets/brand/wm-w.png" alt="Seentrx" height="14" style="margin-bottom:12px">
+            <p style="margin:0;font-size:13px;color:rgba(240,240,240,.6);max-width:30ch" data-i18n="ft.tag">Digital studio in Alexandria, Egypt. Design and build, end to end.</p>
           </div>
           <div>
-            <h4 data-i18n="foot.nav">Navigation</h4>
+            <h4 data-i18n="ft.pages">Pages</h4>
             <ul>
-              <li><a href="work.html" data-i18n="nav.work">Work</a></li>
-              <li><a href="#services" data-i18n="nav.services">Services</a></li>
+              <li><a href="#work" data-i18n="nav.work">Work</a></li>
+              <li><a href="work.html" data-i18n="nav.allwork">All work</a></li>
               <li><a href="#studio" data-i18n="nav.studio">Studio</a></li>
               <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
             </ul>
           </div>
           <div>
-            <h4 data-i18n="foot.social">Social</h4>
+            <h4 data-i18n="ft.social">Social</h4>
             <ul>
-              <li><a href="https://www.instagram.com/seentrx" target="_blank" rel="noopener">Instagram</a></li>
-              <li><a href="https://www.facebook.com/seentrx" target="_blank" rel="noopener">Facebook</a></li>
+              <li><a href="https://instagram.com/seentrx" target="_blank" rel="noopener">Instagram</a></li>
+              <li><a href="https://facebook.com/seentrx" target="_blank" rel="noopener">Facebook</a></li>
               <li><a href="https://wa.me/201023981766" target="_blank" rel="noopener">WhatsApp</a></li>
             </ul>
           </div>
           <div>
-            <h4 data-i18n="foot.reach">Reach</h4>
+            <h4 data-i18n="ft.direct">Direct</h4>
             <ul>
               <li><a href="mailto:seentrx@gmail.com">seentrx@gmail.com</a></li>
-              <li><a href="tel:+201023981766" dir="ltr">01023981766</a></li>
-              <li data-i18n="foot.city">Alexandria, Egypt</li>
+              <li><a href="https://wa.me/201023981766" target="_blank" rel="noopener" dir="ltr">01023981766</a></li>
             </ul>
           </div>
         </div>
         <div class="footer__legal">
-          <span>© <span id="year">2026</span> Seentrx</span>
-          <span data-i18n="foot.rights">All rights reserved</span>
+          <span>© <span id="yr">2026</span> Seentrx</span>
+          <span data-i18n="ft.line">See What's Next</span>
         </div>
       </div>
-    </footer>
+    </div>
   </section>
 </main>
 
-<script src="i18n.js?v=2"></script>
-<script src="app.js?v=2"></script>
+<a class="wa" href="https://wa.me/201023981766" target="_blank" rel="noopener" aria-label="WhatsApp 01023981766">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 2a8 8 0 0 1 0 16 8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 0 1 12 4zm-3 4c-.2 0-.5.1-.7.4-.3.3-.9 1-.9 2s.7 2 1 2.4c.3.4 1.6 2.4 3.9 3.3 1.9.8 2.3.6 2.7.6.4 0 1.3-.5 1.5-1.1.2-.6.2-1 .1-1.1l-.6-.3-1.4-.7c-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1-.2-.1-.9-.3-1.7-1-.6-.5-1-1.2-1.2-1.4-.1-.2 0-.3.1-.4l.4-.5c.1-.2.2-.3.3-.5v-.4l-.6-1.4c-.2-.4-.4-.4-.5-.4z"/></svg>
+  <span>WhatsApp</span>
+</a>
+
+<script src="i18n.js?v=5"></script>
+<script src="app.js?v=5"></script>
 </body>
 </html>

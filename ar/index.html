@@ -37,7 +37,10 @@
   const total = rows.length;
   const showing = countEl ? (countEl.getAttribute('data-showing') || '') : '';
   const of = countEl ? (countEl.getAttribute('data-of') || '') : '';
-  const setCount = (n) => { if (countEl) countEl.textContent = showing + ' ' + n + ' ' + of + ' ' + total; };
+  const ARD = '٠١٢٣٤٥٦٧٨٩';
+  const isAr = document.documentElement.lang === 'ar';
+  const fmt = (n) => { const v = String(n).padStart(2, '0'); return isAr ? v.replace(/[0-9]/g, (d) => ARD[Number(d)]) : v; };
+  const setCount = (n) => { if (countEl) countEl.textContent = showing + ' ' + fmt(n) + ' ' + of + ' ' + fmt(total); };
   const apply = (key) => {
     let shown = 0;
     rows.forEach((r) => {

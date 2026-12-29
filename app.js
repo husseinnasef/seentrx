@@ -134,3 +134,27 @@
   var yr = document.getElementById('yr');
   if (yr) yr.textContent = new Date().getFullYear();
 })();
+/* ============ v3: motion layer ============ */
+(function () {
+    var root = document.documentElement;
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var fine = window.matchMedia('(pointer: fine)').matches;
+    if (!root.classList.contains('js')) root.classList.add('js');
+    if (reduce) return;
+
+    /* stagger children of a revealed block */
+    document.querySelectorAll('.reveal').forEach(function (el, i) {
+          if (!el.style.transitionDelay) el.style.transitionDelay = (i % 5) * 70 + 'ms';
+    });
+
+    /* fill markers */
+    var fills = document.querySelectorAll('[data-fill], .mask');
+    if ('IntersectionObserver' in window && fills.length) {
+          var fio = new IntersectionObserver(function (es) {
+                  es.forEach(function (e) { if (e.isIntersecting) { e.target.setAttribute('data-in', 'true'); fio.unobserve(e.target); } });
+          }, { threshold: 0.25 });
+          fills.forEach(function (el) { fio.observe(el); });
+    }
+
+    /* counters */
+    var count

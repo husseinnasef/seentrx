@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://seentrx.hn-mes.com/sitemap.xml
+Sitemap: https://seentrx.pages.dev/sitemap.xml

@@ -11,7 +11,7 @@
 <meta property="og:title" content="Seentrx — See What's Next">
 <meta property="og:description" content="Digital studio. Design and build, end to end. Eight live sites.">
 <meta property="og:image" content="assets/brand/og.jpg">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=8">
 <link rel="preload" as="image" href="assets/brand/wm-w.png">
 </head>
 <body>
@@ -30,9 +30,9 @@
       <a href="#contact" data-i18n="nav.contact">Contact</a>
     </nav>
     <div class="header__tools">
-      <button class="tool" id="themeBtn" type="button" aria-label="Switch theme">◐</button>
+      <button class="tool" id="themeBtn" type="button" aria-label="Switch theme"><svg class="ico ico--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.4 5.4l1.6 1.6M17 17l1.6 1.6M18.6 5.4L17 7M7 17l-1.6 1.6"/></svg><svg class="ico ico--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg></button>
       <button class="tool" id="langBtn" type="button" aria-label="Switch language">ع</button>
-      <a class="cta" href="https://wa.me/201023981766" target="_blank" rel="noopener"><span class="cta__dot"></span><span data-i18n="nav.cta">WhatsApp</span></a>
+      <a class="cta" href="https://wa.me/201023981766" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="width:15px;height:15px"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 2a8 8 0 0 1 0 16 8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 0 1 12 4zm-3 4c-.2 0-.5.1-.7.4-.3.3-.9 1-.9 2s.7 2 1 2.4c.3.4 1.6 2.4 3.9 3.3 1.9.8 2.3.6 2.7.6.4 0 1.3-.5 1.5-1.1.2-.6.2-1 .1-1.1l-.6-.3-1.4-.7c-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1-.2-.1-.9-.3-1.7-1-.6-.5-1-1.2-1.2-1.4-.1-.2 0-.3.1-.4l.4-.5c.1-.2.2-.3.3-.5v-.4l-.6-1.4c-.2-.4-.4-.4-.5-.4z"/></svg><span data-i18n="nav.cta">WhatsApp</span></a>
       <button class="tool burger" id="burger" type="button" aria-label="Menu">☰</button>
     </div>
   </div>
@@ -162,14 +162,25 @@
     <div style="margin-top:clamp(18px,2.4vw,32px)">
       <a class="ghost" href="work.html"><span data-i18n="work.all">Read the case notes</span><span class="ghost__arrow">↗</span></a>
     </div>
+    <div class="brands" id="brands">
+      <span class="kicker" data-i18n="brands.k">Brands we work with</span>
+      <div class="brands__row" data-brand-row>
+        <span class="brands__slot" data-i18n="brands.slot">Your logo here</span>
+        <span class="brands__slot" data-i18n="brands.slot">Your logo here</span>
+        <span class="brands__slot" data-i18n="brands.slot">Your logo here</span>
+        <span class="brands__slot" data-i18n="brands.slot">Your logo here</span>
+        <span class="brands__slot" data-i18n="brands.slot">Your logo here</span>
+      </div>
+    </div>
   </section>
 
   <section class="wrap">
     <div class="stats reveal">
-      <div><div class="stat__n">08</div><div class="stat__l" data-i18n="st.1">Live sites</div></div>
-      <div><div class="stat__n">06</div><div class="stat__l" data-i18n="st.2">Services</div></div>
-      <div><div class="stat__n">02</div><div class="stat__l" data-i18n="st.3">Languages</div></div>
+      <div><div class="stat__n" data-count="8">08</div><div class="stat__l" data-i18n="st.1">Live sites</div></div>
+      <div><div class="stat__n">&infin;</div><div class="stat__l" data-i18n="st.2">Services</div></div>
+      <div><div class="stat__n">&infin;</div><div class="stat__l" data-i18n="st.3">Languages</div></div>
       <div><div class="stat__n">01</div><div class="stat__l" data-i18n="st.4">Studio</div></div>
+      <div><div class="stat__n" data-count="48210" data-suffix="+">48,210</div><div class="stat__l" data-i18n="st.5">Visitors this year</div></div>
     </div>
   </section>
 
@@ -207,6 +218,35 @@
           <button class="svc__btn" type="button"><span class="svc__num">06</span><span class="svc__title" data-i18n="s6.t">Hosting &amp; launch</span><span class="svc__plus">+</span></button>
           <div class="svc__body"><div><p data-i18n="s6.p">Domain, DNS, deploy, HTTPS and the handover. You leave with a URL that works, not a folder of files.</p></div></div>
         </div>
+        <div class="svc__item" data-stage="assets/shots/hussein-1280.jpg">
+          <button class="svc__btn" type="button"><span class="svc__num">07</span><span class="svc__title" data-i18n="s7.t">Content plans</span><span class="svc__plus">+</span></button>
+          <div class="svc__body"><div><p data-i18n="s7.p">A calendar of what gets posted, in what format, in which language, and who signs it off.</p></div></div>
+        </div>
+        <div class="svc__item" data-stage="assets/shots/yen-1280-v.jpg">
+          <button class="svc__btn" type="button"><span class="svc__num">08</span><span class="svc__title" data-i18n="s8.t">Advertising films</span><span class="svc__plus">+</span></button>
+          <div class="svc__body"><div><p data-i18n="s8.p">Script, shoot and cut: a film built for the place it will run, not a clip that sits in a folder.</p></div></div>
+        </div>
+        <div class="svc__item" data-stage="assets/shots/yomna-1280-v.jpg">
+          <button class="svc__btn" type="button"><span class="svc__num">09</span><span class="svc__title" data-i18n="s9.t">Filming</span><span class="svc__plus">+</span></button>
+          <div class="svc__body"><div><p data-i18n="s9.p">Product, place and people, shot on location or in the studio, in vertical and wide at the same time.</p></div></div>
+        </div>
+        <div class="svc__item" data-stage="assets/shots/brillique-390.jpg">
+          <button class="svc__btn" type="button"><span class="svc__num">10</span><span class="svc__title" data-i18n="s10.t">Montage &amp; editing</span><span class="svc__plus">+</span></button>
+          <div class="svc__body"><div><p data-i18n="s10.p">Cut, grade and sound. Subtitles in both languages, and a version for every aspect ratio you need.</p></div></div>
+        </div>
+        <div class="svc__item" data-stage="assets/shots/mokaabat-1280.jpg">
+          <button class="svc__btn" type="button"><span class="svc__num">11</span><span class="svc__title" data-i18n="s11.t">Logos &amp; branding</span><span class="svc__plus">+</span></button>
+          <div class="svc__body"><div><p data-i18n="s11.p">A mark, its Arabic and English lockups, the colours and the rules, delivered as files you can hand to a printer.</p></div></div>
+        </div>
+        <div class="svc__item" data-stage="assets/shots/nature-1280.jpg">
+          <button class="svc__btn" type="button"><span class="svc__num">12</span><span class="svc__title" data-i18n="s12.t">Social</span><span class="svc__plus">+</span></button>
+          <div class="svc__body"><div><p data-i18n="s12.p">The grid, the highlights, the captions and the posting rhythm, kept in the same voice as the site.</p></div></div>
+        </div>
+        <div class="svc__item" data-stage="assets/shots/alroukh-1280.jpg">
+          <button class="svc__btn" type="button"><span class="svc__num">13</span><span class="svc__title" data-i18n="s13.t">&hellip;and everything under advertising</span><span class="svc__plus">+</span></button>
+          <div class="svc__body"><div><p data-i18n="s13.p">Media buying, print, signage, packaging, the launch day itself. If it puts the business in front of people, ask.</p></div></div>
+        </div>
+
       </div>
       <div class="svc__stage reveal">
         <img src="assets/shots/brillique-1280.jpg" alt="" data-active="true">
@@ -291,7 +331,7 @@
           </div>
         </div>
         <div class="footer__legal">
-          <span>© <span id="yr">2026</span> Seentrx</span>
+          <span>© Seentrx</span>
           <span data-i18n="ft.line">See What's Next</span>
         </div>
       </div>
@@ -304,7 +344,7 @@
   <span>WhatsApp</span>
 </a>
 
-<script src="i18n.js?v=5"></script>
-<script src="app.js?v=5"></script>
+<script src="i18n.js?v=8"></script>
+<script src="app.js?v=8"></script>
 </body>
 </html>

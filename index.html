@@ -163,18 +163,21 @@
       <a class="ghost" href="work.html"><span data-i18n="work.all">Read the case notes</span><span class="ghost__arrow">↗</span></a>
     </div>
     <style>
-      .brands__row { grid-template-columns: repeat(3, 1fr); }
-      @media (max-width: 760px) { .brands__row { grid-template-columns: repeat(2, 1fr); } }
+      .brands__row { display: flex; flex-wrap: wrap; align-items: center; gap: clamp(18px,2.8vw,44px); margin-top: 14px; }
+      .brands__item { display: inline-flex; align-items: center; gap: 9px; height: 26px; color: var(--muted); filter: grayscale(1); opacity: .85; transition: opacity .35s var(--ease), color .35s var(--ease); }
+      .brands__item:hover { opacity: 1; color: var(--ink); }
+      .brands__item img { height: 24px; width: auto; display: block; }
+      .brands__word { font-family: var(--display); font-size: 14px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; }
     </style>
     <div class="brands" id="brands">
       <span class="kicker" data-i18n="brands.k">Brands we work with</span>
       <div class="brands__row" data-brand-row>
-        <span class="brands__slot">Brillique</span>
-        <span class="brands__slot">Mokaabat</span>
-        <span class="brands__slot">Start Mind</span>
-        <span class="brands__slot">Nature Decor</span>
-        <span class="brands__slot">YEN Media</span>
-        <span class="brands__slot">Dr. Alroukh</span>
+        <span class="brands__item"><span class="brands__word">Brillique</span></span>
+        <span class="brands__item"><img src="assets/brand/mokaabat-mark.png" alt="" height="24" loading="lazy"><span class="brands__word">Mokaabat</span></span>
+        <span class="brands__item"><span class="brands__word">Start Mind</span></span>
+        <span class="brands__item"><img src="assets/brand/nature-mark.png" alt="" height="24" loading="lazy"><span class="brands__word">Nature Decor</span></span>
+        <span class="brands__item"><span class="brands__word">YEN Media</span></span>
+        <span class="brands__item"><span class="brands__word">Dr. Alroukh</span></span>
       </div>
     </div>
   </section>

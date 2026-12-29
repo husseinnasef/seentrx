@@ -317,3 +317,32 @@ html:not(.js) .reveal{opacity:1 !important;transform:none !important;}
 .section .svc[style] { grid-template-columns: 1fr !important; }
 .case__list li, .lede, .svc p { overflow-wrap: anywhere; }
 .device, .laptop, .laptop img { max-width: 100
+/* ============ v3: motion layer, ported from YEN ============ */
+                                :root {
+     --ease-out: cubic-bezier(.16,1,.3,1);
+     --ease-soft: cubic-bezier(.22,.61,.36,1);
+     --t-reveal: 900ms;
+     --t-fill: 1100ms;
+     --stagger: 70ms;
+}
+
+/* reveal: rise out of a mask, then settle */
+html.js .reveal {
+     opacity: 0;
+     transform: translateY(30px);
+     transition: opacity var(--t-reveal) var(--ease-out), transform var(--t-reveal) var(--ease-out);
+}
+html.js .reveal[data-in="true"] { opacity: 1; transform: none; }
+
+/* fill: a rule draws itself, text rises out of a mask */
+[data-fill] { position: relative; }
+[data-fill]::after {
+     content: ""; position: absolute; inset-inline-start: 0; bottom: -8px; height: 1px; width: 100%;
+     background: var(--red); transform: scaleX(0); transform-origin: left;
+     transition: transform var(--t-fill) var(--ease-out);
+}
+[data-fill][data-in="true"]::after { transform: scaleX(1); }
+html[dir="rtl"] [data-fill]::after { transform-origin: right; }
+
+.mask { display: block; overflow: hidden; }
+.

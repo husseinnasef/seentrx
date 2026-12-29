@@ -172,7 +172,7 @@ html[dir="rtl"] .marquee__track { animation-direction: reverse; }
   aspect-ratio: 4/3;
 }
 .laptop { position: relative; border-radius: 12px; background: #17171a; padding: 8px 8px 0; box-shadow: 0 24px 50px rgba(0,0,0,.24); transform-origin: 50% 100%; transition: transform .7s var(--ease); }
-.laptop img { border-radius: 5px; width: 100%; aspect-ratio: 16/10; object-fit: cover; object-position: top center; }
+.laptop img { border-radius: 5px; width: 100%; aspect-ratio: 16/10; object-fit: cover; object-position: top center; background: #EDEDED; }
 .laptop::after { content: ""; display: block; height: 12px; background: linear-gradient(#2a2a2e, #101013); border-radius: 0 0 10px 10px; margin-top: 8px; }
 .card:hover .laptop { transform: translateY(-6px) scale(1.012); }
 .phone {

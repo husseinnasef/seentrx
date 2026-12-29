@@ -182,7 +182,7 @@ html[dir="rtl"] .marquee__track { animation-direction: reverse; }
   box-shadow: 0 18px 34px rgba(0,0,0,.3); overflow: hidden;
   transition: transform .7s var(--ease);
 }
-.phone img { width: 100%; aspect-ratio: 9/19; object-fit: cover; object-position: top center; border-radius: 11px; }
+.phone img { width: 100%; aspect-ratio: 9/19; object-fit: cover; object-position: top center; border-radius: 11px; background: #EDEDED; }
 .card:hover .phone { transform: translateY(-4px) rotate(-1.5deg); }
 .card__meta { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; padding: 14px 2px 0; }
 .card__name { font-weight: 500; font-size: clamp(15px, 1.1vw, 18px); }

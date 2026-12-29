@@ -162,12 +162,16 @@
   function countUp(el) {
     var target = parseInt(el.getAttribute('data-count'), 10);
     var suffix = el.getAttribute('data-suffix') || '';
+    var orig = (el.textContent || '').trim();
+    var pad = orig.charAt(0) === '0' ? orig.length : 0;
     var start = performance.now(), dur = 1400;
     function step(t) {
       var p = Math.min(1, (t - start) / dur);
       var e = 1 - Math.pow(1 - p, 3);
       var v = Math.round(target * e);
-      el.textContent = v.toLocaleString('en-US') + (p === 1 ? suffix : '');
+      var s = v.toLocaleString('en-US');
+      if (pad > 1) { while (s.length < pad) { s = '0' + s; } }
+      el.textContent = s + (p === 1 ? suffix : '');
       if (p < 1) requestAnimationFrame(step);
     }
     requestAnimationFrame(step);

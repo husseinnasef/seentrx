@@ -220,6 +220,7 @@ footer{border-top:1px solid var(--line);padding:clamp(30px,4vw,56px) 0 26px}
   .fcell--wide{grid-column:span 1}
   .foot{grid-template-columns:1fr 1fr}
   .nav__mid{display:none}
+  .trusted__in{padding-left:var(--pad);padding-right:var(--pad)}
 }
 @media(max-width:620px){
   body{font-size:16px}
@@ -230,6 +231,7 @@ footer{border-top:1px solid var(--line);padding:clamp(30px,4vw,56px) 0 26px}
   .row-a em{display:none}
   .foot{grid-template-columns:1fr}
   .trusted__in{gap:14px}
+  .trusted__in{padding-left:var(--pad);padding-right:var(--pad)}
   .stats{gap:20px}
 }
 

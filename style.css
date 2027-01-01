@@ -351,3 +351,38 @@ html[dir=rtl] .sv-row::before{background:linear-gradient(270deg,var(--red-soft),
   .sec{padding-block:56px}
   .ft-top{flex-direction:column}
 }
+
+/* ---------- hero: bigger, more ways in ---------- */
+.hero h1{font-size:clamp(40px,9.2vw,164px)}
+html[dir=ltr] .hero h1{font-size:clamp(40px,8.8vw,152px)}
+.hero .lede{margin-top:clamp(26px,3.6vh,44px)}
+.hero-more{display:flex;gap:22px;flex-wrap:wrap;margin-top:18px}
+.hero-more a{font-size:13px;color:var(--paper-dim);border-bottom:1px solid rgba(244,242,239,.22);padding-bottom:3px;transition:.3s}
+.hero-more a:hover{color:var(--paper);border-color:var(--red)}
+@media (max-width:860px){
+  .hero h1{font-size:clamp(44px,14.6vw,86px)}
+  .hero-more{gap:16px}
+  .hero-more a{font-size:12.5px}
+}
+
+/* ---------- liquid glass (nav + cards) ---------- */
+.hd.solid{background:linear-gradient(180deg,rgba(244,242,239,.075),rgba(244,242,239,.018));
+  backdrop-filter:blur(22px) saturate(165%);-webkit-backdrop-filter:blur(22px) saturate(165%);
+  box-shadow:inset 0 1px 0 rgba(244,242,239,.16),0 18px 40px -30px rgba(0,0,0,.9)}
+.hd.solid .nav a{color:var(--paper-dim)}
+.card .frame{box-shadow:inset 0 1px 0 rgba(244,242,239,.14)}
+.feat-meta{position:relative;border-radius:18px;padding:clamp(16px,2vw,26px);
+  background:linear-gradient(155deg,rgba(244,242,239,.065),rgba(244,242,239,.012));
+  backdrop-filter:blur(16px) saturate(150%);-webkit-backdrop-filter:blur(16px) saturate(150%);
+  border:1px solid rgba(244,242,239,.11);
+  box-shadow:inset 0 1px 0 rgba(244,242,239,.18),inset 0 -1px 0 rgba(244,242,239,.04)}
+@media (max-width:860px){
+  .hd.solid{backdrop-filter:blur(14px) saturate(150%);-webkit-backdrop-filter:blur(14px) saturate(150%)}
+  .feat-meta{backdrop-filter:blur(10px) saturate(140%);-webkit-backdrop-filter:blur(10px) saturate(140%);padding:16px}
+}
+
+/* ---------- statement: shader gradient backdrop ---------- */
+.statement{background:radial-gradient(120% 140% at 78% 18%,rgba(249,9,10,.16),rgba(8,8,10,0) 62%),#0a0a0c}
+.statement .sg-cv{position:absolute;inset:0;width:100%;height:100%;display:block;z-index:0;opacity:.85;pointer-events:none}
+.statement .wrap{position:relative;z-index:1}
+.cta-wrap{display:flex;flex-direction:column;align-items:flex-start}

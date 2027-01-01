@@ -29,13 +29,13 @@
   var io=new IntersectionObserver(function(es){
     es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} });
   },{rootMargin:'0px 0px -8% 0px',threshold:.08});
-  d.querySelectorAll('.rv,.card').forEach(function(el,i){
-    if(el.classList.contains('card')) el.style.transitionDelay=(i%4)*40+'ms';
+  d.querySelectorAll('.rv,.card,.feat').forEach(function(el,i){
+    if(el.classList.contains('card')||el.classList.contains('feat')) el.style.transitionDelay=(i%4)*40+'ms';
     io.observe(el);
   });
 
   // filters
-  var chips=d.querySelectorAll('.chip'), cards=d.querySelectorAll('.card');
+  var chips=d.querySelectorAll('.chip'), cards=d.querySelectorAll('.card,.feat');
   chips.forEach(function(c){
     c.addEventListener('click',function(){
       chips.forEach(function(x){x.setAttribute('aria-pressed', x===c?'true':'false');});
@@ -181,6 +181,16 @@
       b.addEventListener('pointerleave',function(){ b.style.transform=''; });
     });
   }
+
+  // liquid-metal mark (WebGL2, desktop only, honours reduced motion)
+  (function(){
+    if(rm) return;
+    if(!w.matchMedia('(min-width: 861px)').matches) return;
+    if(!d.createElement('canvas').getContext('webgl2')) return;
+    var s=d.createElement('script'); s.src='liquid.js'; s.defer=true;
+    s.onerror=function(){};
+    d.body.appendChild(s);
+  })();
 
   // year
   var y=d.querySelector('[data-year]'); if(y) y.textContent=new Date().getFullYear();

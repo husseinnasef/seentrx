@@ -238,7 +238,7 @@ void main(){ vUv = .5 * (a_position + 1.); gl_Position = vec4(a_position,0.0,1.0
         'filter:drop-shadow(0 0 10px rgba(249,9,10,.55))}',
       '.sx-liquid-glow{position:absolute;inset:-24%;border-radius:50%;',
         'background:radial-gradient(circle,rgba(249,9,10,.20),rgba(249,9,10,0) 62%);filter:blur(8px);opacity:.7}',
-      '@media (max-width:860px){.sx-liquid{width:clamp(74px,19vw,96px);top:auto;bottom:31%;left:auto;right:calc(var(--pad) + 2vw)}}',
+      '@media (max-width:860px){.sx-liquid{width:clamp(82px,21vw,100px);top:116px;bottom:auto;left:auto;right:var(--pad)}}',
       '@media (prefers-reduced-motion:reduce){.sx-liquid-glow{opacity:.5}}'
     ].join('');
     document.head.appendChild(style);
@@ -291,11 +291,12 @@ void main(){ vUv = .5 * (a_position + 1.); gl_Position = vec4(a_position,0.0,1.0
     img.onerror = function(){ wrap.classList.add('nogl'); };
     img.src = 'mark-mask.png';
 
-    var ready = false, imgRatio = 549.86/613.99, t = 0, speed = 0.3, target = 0.3, last = 0, visible = true;
+    var ready = false, imgRatio = 549.86/613.99, t = 0, speed = (window.innerWidth < 861 ? 0.22 : 0.3), target = (window.innerWidth < 861 ? 0.22 : 0.3), last = 0, visible = true;
 
     function resize(){
       var r = canvas.getBoundingClientRect();
-      var dpr = Math.min(window.devicePixelRatio || 1, 2);
+      var phone = window.innerWidth < 861;
+      var dpr = Math.min(window.devicePixelRatio || 1, phone ? 1.5 : 2);
       var w = Math.max(1, Math.round(r.width * dpr)), h = Math.max(1, Math.round(r.height * dpr));
       if(canvas.width !== w || canvas.height !== h){ canvas.width = w; canvas.height = h; }
       gl.viewport(0, 0, w, h);
@@ -329,7 +330,7 @@ void main(){ vUv = .5 * (a_position + 1.); gl_Position = vec4(a_position,0.0,1.0
     }
     wrap.style.pointerEvents = 'auto';
     wrap.addEventListener('pointerenter', function(){ target = 1.0; });
-    wrap.addEventListener('pointerleave', function(){ target = 0.3; });
+    wrap.addEventListener('pointerleave', function(){ target = (window.innerWidth < 861 ? 0.22 : 0.3); });
   }
 
   if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', build);

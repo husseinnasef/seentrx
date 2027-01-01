@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seentrx | Creative agency — websites, identity and content</title>
+<meta name="description" content="Seentrx is a creative agency building websites, brand identities and visual content, from the first idea to the last detail. See the work and get in touch.">
+<link rel="canonical" href="https://seentrx.hn-mes.com/en.html">
+<link rel="alternate" hreflang="ar" href="https://seentrx.hn-mes.com/index.html">
+<link rel="alternate" hreflang="en" href="https://seentrx.hn-mes.com/en.html">
+<link rel="alternate" hreflang="x-default" href="https://seentrx.hn-mes.com/index.html">
+<meta name="theme-color" content="#0B0B0B">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Seentrx">
+<meta property="og:title" content="Seentrx | Creative agency — websites, identity and content">
+<meta property="og:description" content="Seentrx is a creative agency building websites, brand identities and visual content, from the first idea to the last detail. See the work and get in touch.">
+<meta property="og:url" content="https://seentrx.hn-mes.com/en.html">
+<meta property="og:image" content="https://seentrx.hn-mes.com/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Seentrx | Creative agency — websites, identity and content">
+<meta name="twitter:description" content="Seentrx is a creative agency building websites, brand identities and visual content, from the first idea to the last detail. See the work and get in touch.">
+<meta name="twitter:image" content="https://seentrx.hn-mes.com/og.jpg">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Seentrx", "alternateName": "سينتريكس", "url": "https://seentrx.hn-mes.com", "logo": "https://seentrx.hn-mes.com/logo.svg", "description": "Seentrx is a creative agency building websites, brand identities and visual content, from the first idea to the last detail. See the work and get in touch.", "email": "seentrx@gmail.com", "telephone": "+201023981766", "sameAs": ["https://www.facebook.com/seentrx", "https://www.instagram.com/seentrx/"], "contactPoint": [{"@type": "ContactPoint", "telephone": "+201023981766", "contactType": "sales", "availableLanguage": ["ar", "en"]}]}</script>
+<style>
+:root{
+  --bg:#0B0B0B; --panel:#101010; --panel-2:#141414; --line:rgba(240,240,240,.10);
+  --ink:#F0F0F0; --muted:rgba(240,240,240,.62); --red:#E32B2D;
+  --max:1240px; --r:18px;
+  --font-en:"Space Grotesk",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+  --font-ar:"IBM Plex Sans Arabic","Space Grotesk",system-ui,sans-serif;
+  --ease:cubic-bezier(.16,1,.3,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:var(--font-en);
+  font-size:17px; line-height:1.7; -webkit-font-smoothing:antialiased; overflow-x:hidden;
+}
+h1,h2,h3{margin:0; font-weight:600; line-height:1.08; letter-spacing:-.02em}
+p{margin:0}
+a{color:inherit; text-decoration:none}
+img{max-width:100%; display:block}
+button{font:inherit; color:inherit; background:none; border:0; cursor:pointer}
+::selection{background:var(--red); color:#fff}
+:focus-visible{outline:2px solid var(--red); outline-offset:3px; border-radius:6px}
+
+/* ---------- grain + glow ---------- */
+.grain{position:fixed; inset:0; pointer-events:none; z-index:3; opacity:.05; mix-blend-mode:screen;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+.cursor-glow{position:fixed; width:420px; height:420px; border-radius:50%; pointer-events:none; z-index:1;
+  left:0; top:0; transform:translate(-50%,-50%); opacity:0; transition:opacity .4s ease;
+  background:radial-gradient(circle,rgba(227,43,45,.16),rgba(227,43,45,.05) 45%,transparent 70%)}
+
+/* ---------- loader ---------- */
+.loader{position:fixed; inset:0; z-index:100; background:var(--bg); display:grid; place-items:center;
+  transition:opacity .7s var(--ease), visibility .7s}
+.loader.is-done{opacity:0; visibility:hidden}
+.loader .mark{width:104px; height:104px; color:var(--ink)}
+.mark-path{stroke-dasharray:260; stroke-dashoffset:260; animation:draw 1.5s var(--ease) forwards}
+.mark-dot{opacity:0; animation:pop .5s var(--ease) 1.15s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes pop{from{opacity:0; transform:scale(.2)} to{opacity:1; transform:scale(1)}}
+
+/* ---------- header ---------- */
+.site-header{position:fixed; top:0; inset-inline:0; z-index:50; display:flex; align-items:center;
+  justify-content:space-between; gap:18px; padding:18px clamp(16px,4vw,40px);
+  transition:background .35s ease, backdrop-filter .35s ease, border-color .35s ease; border-bottom:1px solid transparent}
+.site-header.is-stuck{background:rgba(11,11,11,.82); backdrop-filter:blur(14px); border-bottom-color:var(--line)}
+.brand{display:inline-flex; align-items:center; gap:12px}
+.brand .mark{width:38px; height:38px; color:var(--ink)}
+.brand .mark-path{stroke-dasharray:none; stroke-dashoffset:0; animation:none}
+.brand .mark-dot{opacity:1; animation:none}
+.brand-name{font-family:var(--font-en); font-weight:700; letter-spacing:.14em; font-size:15px}
+.header-right{display:flex; align-items:center; gap:clamp(10px,2vw,26px)}
+.nav{display:flex; gap:22px}
+.nav-link{position:relative; font-size:14.5px; color:var(--muted); transition:color .25s}
+.nav-link::after{content:""; position:absolute; inset-inline-start:0; bottom:-6px; height:1px; width:0; background:var(--red); transition:width .3s var(--ease)}
+.nav-link:hover{color:var(--ink)}
+.nav-link:hover::after{width:100%}
+.lang{font-family:var(--font-en); font-size:13px; letter-spacing:.08em; border:1px solid var(--line);
+  padding:6px 11px; border-radius:999px; color:var(--muted); transition:.25s}
+.lang:hover{color:var(--ink); border-color:var(--red)}
+.btn-wa{display:inline-flex; align-items:center; gap:8px; background:var(--red); color:#fff; font-weight:500;
+  font-size:14px; padding:10px 16px; border-radius:999px; transition:transform .25s var(--ease), box-shadow .25s}
+.btn-wa:hover{transform:translateY(-2px); box-shadow:0 10px 26px rgba(227,43,45,.32)}
+.burger{display:none; width:38px; height:30px; position:relative}
+.burger i{position:absolute; inset-inline:6px; height:2px; background:var(--ink); border-radius:2px; transition:.35s var(--ease)}
+.burger i:nth-child(1){top:8px} .burger i:nth-child(2){top:14px} .burger i:nth-child(3){top:20px}
+.burger.is-open i:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger.is-open i:nth-child(2){opacity:0; transform:scaleX(.2)}
+.burger.is-open i:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.mobile-nav{position:fixed; inset:0; z-index:45; background:rgba(11,11,11,.97); backdrop-filter:blur(8px);
+  display:grid; align-content:center; justify-items:center; gap:18px; opacity:0; visibility:hidden; transition:.4s var(--ease)}
+.mobile-nav.is-open{opacity:1; visibility:visible}
+.mobile-nav a{font-size:clamp(26px,7vw,40px); font-weight:600}
+.mobile-nav .btn-wa{margin-top:14px}
+
+/* ---------- layout ---------- */
+.wrap{max-width:var(--max); margin-inline:auto; padding-inline:clamp(16px,4vw,40px)}
+section{position:relative}
+.kicker{display:inline-flex; align-items:center; gap:9px; font-family:var(--font-en); font-size:12.5px;
+  letter-spacing:.22em; text-transform:uppercase; color:var(--muted)}
+.kicker::before{content:""; width:26px; height:1px; background:var(--red)}
+.section-head{display:flex; flex-direction:column; gap:14px; margin-bottom:clamp(28px,4vw,52px)}
+.section-head h2{font-size:clamp(30px,5vw,58px)}
+.section-head p{color:var(--muted); max-width:60ch; font-size:clamp(15px,1.6vw,17px)}
+
+/* ---------- hero ---------- */
+.hero{min-height:100svh; display:grid; align-items:center; padding-top:120px; padding-bottom:60px; overflow:hidden}
+.hero::before{content:""; position:absolute; inset:-20% -10% auto auto; width:min(70vw,760px); aspect-ratio:1;
+  background:radial-gradient(circle,rgba(227,43,45,.20),transparent 62%); filter:blur(20px); pointer-events:none}
+.hero-inner{display:flex; flex-direction:column; gap:clamp(20px,3vw,30px); position:relative; z-index:2}
+.hero h1{font-size:clamp(40px,8.4vw,116px); letter-spacing:-.03em}
+.hero h1 span{display:block}
+.hero h1 .accent{color:var(--red)}
+.hero-sub{max-width:56ch; color:var(--muted); font-size:clamp(15.5px,1.8vw,19px)}
+.hero-cta{display:flex; flex-wrap:wrap; gap:12px; margin-top:6px}
+.btn-ghost{display:inline-flex; align-items:center; gap:8px; border:1px solid var(--line); border-radius:999px;
+  padding:11px 20px; font-size:14.5px; transition:.25s}
+.btn-ghost:hover{border-color:var(--ink); transform:translateY(-2px)}
+.hero-mark{position:absolute; inset-inline-end:0; bottom:-6%; width:min(42vw,420px); opacity:.10; color:var(--ink); pointer-events:none}
+.hero-mark .mark{width:100%; height:auto}
+.hero-mark .mark-path{animation:none; stroke-dashoffset:0}
+.hero-mark .mark-dot{opacity:1; animation:none}
+.scroll-cue{position:absolute; inset-inline-start:clamp(16px,4vw,40px); bottom:26px; display:inline-flex; align-items:center; gap:10px;
+  font-family:var(--font-en); font-size:11.5px; letter-spacing:.2em; text-transform:uppercase; color:var(--muted)}
+.scroll-cue span{width:1px; height:34px; background:linear-gradient(var(--red),transparent); animation:cue 1.8s infinite}
+@keyframes cue{0%,100%{transform:scaleY(.4); opacity:.4} 50%{transform:scaleY(1); opacity:1}}
+
+/* ---------- marquee ---------- */
+.marquee{border-block:1px solid var(--line); padding-block:16px; overflow:hidden; background:var(--panel)}
+.marquee-track{display:flex; gap:34px; width:max-content; animation:slide 26s linear infinite}
+.marquee-track span{display:inline-flex; align-items:center; gap:34px; font-family:var(--font-en); font-size:14px;
+  letter-spacing:.16em; text-transform:uppercase; color:var(--muted); white-space:nowrap}
+.dot{width:5px; height:5px; border-radius:50%; background:var(--red); display:inline-block}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* ---------- work ---------- */
+.work{padding-block:clamp(64px,9vw,120px)}
+.chips{display:flex; flex-wrap:wrap; gap:9px; margin-bottom:30px}
+.chip{border:1px solid var(--line); border-radius:999px; padding:8px 16px; font-size:14px; color:var(--muted); transition:.25s}
+.chip:hover{color:var(--ink); border-color:rgba(240,240,240,.3)}
+.chip.is-active{background:var(--ink); color:#0B0B0B; border-color:var(--ink)}
+.work-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:clamp(20px,3vw,34px)}
+.work-card{display:flex; flex-direction:column; gap:14px; transition:opacity .35s ease, transform .35s var(--ease)}
+.work-card.is-hidden{display:none}
+.work-frame{display:block; border:1px solid var(--line); border-radius:var(--r); overflow:hidden; background:var(--panel-2);
+  transition:border-color .3s, transform .4s var(--ease), box-shadow .4s}
+.work-frame:hover{border-color:rgba(227,43,45,.55); transform:translateY(-6px); box-shadow:0 24px 60px rgba(0,0,0,.5)}
+.frame-bar{display:flex; align-items:center; gap:6px; padding:10px 14px; border-bottom:1px solid var(--line); background:#0E0E0E}
+.frame-bar i{width:8px; height:8px; border-radius:50%; background:#2A2A2A}
+.frame-bar i:first-child{background:#3A3A3A}
+.frame-url{margin-inline-start:10px; font-family:var(--font-en); font-size:11.5px; color:var(--muted); direction:ltr; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+.frame-shot{display:block; aspect-ratio:16/10; overflow:hidden; background:#000}
+.frame-shot img{width:100%; height:100%; object-fit:cover; object-position:top center; transition:transform .8s var(--ease)}
+.work-frame:hover .frame-shot img{transform:scale(1.04)}
+.work-meta{display:flex; align-items:flex-start; justify-content:space-between; gap:14px}
+.work-meta h3{font-size:clamp(19px,2.2vw,24px)}
+.work-kind{color:var(--muted); font-size:14px; margin-top:4px}
+.work-link{display:inline-flex; align-items:center; gap:6px; font-size:13.5px; color:var(--muted); white-space:nowrap; transition:.25s}
+.work-link:hover{color:var(--red)}
+.work-desc{color:var(--muted); font-size:15px; max-width:52ch}
+
+/* ---------- services ---------- */
+.services{padding-block:clamp(56px,8vw,110px); background:var(--panel); border-block:1px solid var(--line)}
+.service-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:clamp(16px,2vw,24px)}
+.service{border:1px solid var(--line); border-radius:var(--r); padding:clamp(20px,2.4vw,30px); background:var(--bg);
+  display:flex; flex-direction:column; gap:12px; transition:.35s var(--ease)}
+.service:hover{border-color:rgba(227,43,45,.5); transform:translateY(-4px)}
+.service-icon{width:44px; height:44px; border-radius:12px; display:grid; place-items:center; color:var(--red);
+  border:1px solid rgba(227,43,45,.3); background:rgba(227,43,45,.08)}
+.service-icon svg{width:22px; height:22px}
+.service h3{font-size:clamp(18px,2vw,21px)}
+.service p{color:var(--muted); font-size:15px}
+
+/* ---------- process ---------- */
+.process{padding-block:clamp(56px,8vw,110px)}
+.step-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:clamp(16px,2vw,24px)}
+.step{border-top:1px solid var(--line); padding-top:20px; display:flex; flex-direction:column; gap:10px}
+.step-num{font-family:var(--font-en); font-size:13px; letter-spacing:.18em; color:var(--red)}
+.step h3{font-size:clamp(18px,2vw,22px)}
+.step p{color:var(--muted); font-size:15px}
+
+/* ---------- contact ---------- */
+.contact{padding-block:clamp(64px,9vw,130px); border-top:1px solid var(--line); background:var(--panel)}
+.contact-inner{display:grid; grid-template-columns:1.1fr .9fr; gap:clamp(24px,4vw,60px); align-items:center}
+.contact h2{font-size:clamp(32px,5.6vw,64px); margin-bottom:16px}
+.contact p{color:var(--muted); max-width:46ch}
+.contact-links{display:grid; gap:12px}
+.contact-link{display:flex; align-items:center; justify-content:space-between; gap:14px; padding:16px 20px;
+  border:1px solid var(--line); border-radius:14px; transition:.3s var(--ease)}
+.contact-link:hover{border-color:rgba(227,43,45,.55); background:rgba(227,43,45,.06); transform:translateX(-4px)}
+[dir="ltr"] .contact-link:hover{transform:translateX(4px)}
+.contact-link .cl-left{display:inline-flex; align-items:center; gap:12px}
+.contact-link svg{width:20px; height:20px; color:var(--red)}
+.contact-link .cl-val{font-family:var(--font-en); font-size:14.5px; color:var(--muted); direction:ltr}
+
+/* ---------- footer ---------- */
+.site-footer{padding-block:34px; border-top:1px solid var(--line); background:var(--bg)}
+.footer-inner{display:flex; align-items:center; justify-content:space-between; gap:18px; flex-wrap:wrap}
+.footer-brand{display:inline-flex; align-items:center; gap:10px}
+.footer-brand .mark{width:26px; height:26px}
+.footer-brand .mark-path{animation:none; stroke-dashoffset:0}
+.footer-brand .mark-dot{opacity:1; animation:none}
+.footer-note{color:var(--muted); font-size:13.5px}
+.footer-social{display:flex; gap:14px}
+.footer-social a{color:var(--muted); font-size:13.5px; transition:.25s}
+.footer-social a:hover{color:var(--red)}
+
+/* ---------- reveal ---------- */
+.reveal{opacity:0; transform:translateY(22px); transition:opacity .8s var(--ease), transform .8s var(--ease)}
+.reveal.is-in{opacity:1; transform:none}
+
+@media (max-width:980px){
+  .work-grid{grid-template-columns:1fr}
+  .service-grid{grid-template-columns:repeat(2,1fr)}
+  .step-grid{grid-template-columns:repeat(2,1fr)}
+  .contact-inner{grid-template-columns:1fr}
+}
+@media (max-width:720px){
+  .nav{display:none}
+  .btn-wa.header{display:none}
+  .burger{display:block}
+  .hero{padding-top:104px}
+  .service-grid{grid-template-columns:1fr}
+  .step-grid{grid-template-columns:1fr}
+  .hero-mark{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001ms!important; animation-iteration-count:1!important; transition-duration:.001ms!important}
+  .reveal{opacity:1; transform:none}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+<div class="loader" id="loader"><svg class="mark" viewBox="0 0 100 100" role="img" aria-label="Seentrx">
+  <path class="mark-path" d="M74 26c-6-7.5-15-11.5-24-11.5-13 0-23 7.5-23 18.5 0 12 11.5 16.5 24 20.5 13.5 4 24 9 24 21.5 0 11.5-11 19-24.5 19-10.5 0-20.5-4.5-26-12"
+        fill="none" stroke="currentColor" stroke-width="8.5" stroke-linecap="round"/>
+  <circle class="mark-dot" cx="74" cy="26" r="7.5" fill="#E32B2D"/>
+</svg></div>
+<div class="cursor-glow" id="glow" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="site-header" id="header">
+  <a class="brand" href="#top" aria-label="Seentrx">
+    <svg class="mark" viewBox="0 0 100 100" role="img" aria-label="Seentrx">
+  <path class="mark-path" d="M74 26c-6-7.5-15-11.5-24-11.5-13 0-23 7.5-23 18.5 0 12 11.5 16.5 24 20.5 13.5 4 24 9 24 21.5 0 11.5-11 19-24.5 19-10.5 0-20.5-4.5-26-12"
+        fill="none" stroke="currentColor" stroke-width="8.5" stroke-linecap="round"/>
+  <circle class="mark-dot" cx="74" cy="26" r="7.5" fill="#E32B2D"/>
+</svg>
+    <span class="brand-name">SEENTRX</span>
+  </a>
+  <div class="header-right">
+    <nav class="nav" aria-label="Seentrx"><a href="#work" class="nav-link">Work</a><a href="#services" class="nav-link">Services</a><a href="#process" class="nav-link">Process</a><a href="#contact" class="nav-link">Contact</a></nav>
+    <a class="lang" href="index.html" hreflang="ar">عربي</a>
+    <a class="btn-wa header" href="https://wa.me/201023981766" target="_blank" rel="noopener">WhatsApp</a>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="mobileNav"><i></i><i></i><i></i></button>
+  </div>
+</header>
+
+<nav class="mobile-nav" id="mobileNav" aria-label="Seentrx">
+  <a href="#work" class="nav-link">Work</a><a href="#services" class="nav-link">Services</a><a href="#process" class="nav-link">Process</a><a href="#contact" class="nav-link">Contact</a>
+  <a class="btn-wa" href="https://wa.me/201023981766" target="_blank" rel="noopener">WhatsApp</a>
+</nav>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <span class="kicker">Creative agency</span>
+      <h1><span>See what&#x27;s next.</span><span class="accent">Then build it.</span></h1>
+      <p class="hero-sub">Seentrx is a creative agency building websites, brand identities and visual content — from the first idea to the last detail.</p>
+      <div class="hero-cta">
+        <a class="btn-wa" href="#work">See the work</a>
+        <a class="btn-ghost" href="https://wa.me/201023981766" target="_blank" rel="noopener">Message us on WhatsApp</a>
+      </div>
+    </div>
+    <div class="hero-mark" aria-hidden="true"><svg class="mark" viewBox="0 0 100 100" role="img" aria-label="">
+  <path class="mark-path" d="M74 26c-6-7.5-15-11.5-24-11.5-13 0-23 7.5-23 18.5 0 12 11.5 16.5 24 20.5 13.5 4 24 9 24 21.5 0 11.5-11 19-24.5 19-10.5 0-20.5-4.5-26-12"
+        fill="none" stroke="currentColor" stroke-width="8.5" stroke-linecap="round"/>
+  <circle class="mark-dot" cx="74" cy="26" r="7.5" fill="#E32B2D"/>
+</svg></div>
+    <span class="scroll-cue"><span></span>scroll</span>
+  </section>
+
+  <div class="marquee" aria-hidden="true"><div class="marquee-track"><span>Websites<i class="dot"></i></span><span>Brand identity<i class="dot"></i></span><span>Social<i class="dot"></i></span><span>Motion<i class="dot"></i></span><span>Editing<i class="dot"></i></span><span>Strategy<i class="dot"></i></span><span>Search<i class="dot"></i></span><span>Websites<i class="dot"></i></span><span>Brand identity<i class="dot"></i></span><span>Social<i class="dot"></i></span><span>Motion<i class="dot"></i></span><span>Editing<i class="dot"></i></span><span>Strategy<i class="dot"></i></span><span>Search<i class="dot"></i></span></div></div>
+
+  <section class="work" id="work">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Work</span>
+        <h2>Work that shipped.</h2>
+        <p>These are client sites, built and live — open any one to see the real thing.</p>
+      </div>
+      <div class="chips" role="group"><button class="chip is-active" data-filter="all">All</button><button class="chip" data-filter="web">Websites</button><button class="chip" data-filter="store">Stores</button><button class="chip" data-filter="folio">Portfolio</button></div>
+      <div class="work-grid" id="workGrid">
+        <article class="work-card reveal" data-tag="web">
+          <a class="work-frame" href="https://yen.theonlycompany.com" target="_blank" rel="noopener">
+            <span class="frame-bar"><i></i><i></i><i></i><span class="frame-url">yen.theonlycompany.com</span></span>
+            <span class="frame-shot"><img src="shot-yen.jpg" alt="YEN Media Production" loading="lazy" width="1280" height="800"></span>
+          </a>
+          <div class="work-meta">
+            <div>
+              <h3>YEN Media Production</h3>
+              <p class="work-kind">Media production company</p>
+            </div>
+            <a class="work-link" href="https://yen.theonlycompany.com" target="_blank" rel="noopener">Open site
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>
+            </a>
+          </div>
+          <p class="work-desc">A production company site with a strong identity, motion and type that carry the brand&#x27;s character.</p>
+        </article>
+        <article class="work-card reveal" data-tag="web">
+          <a class="work-frame" href="https://husseinnasef.github.io/hossam-law/" target="_blank" rel="noopener">
+            <span class="frame-bar"><i></i><i></i><i></i><span class="frame-url">husseinnasef.github.io/hossam-law</span></span>
+            <span class="frame-shot"><img src="shot-hossam.jpg" alt="Mohamed Hossam Eldin Law Office" loading="lazy" width="1280" height="800"></span>
+          </a>
+          <div class="work-meta">
+            <div>
+              <h3>Mohamed Hossam Eldin Law Office</h3>
+              <p class="work-kind">Law office</p>
+            </div>
+            <a class="work-link" href="https://husseinnasef.github.io/hossam-law/" target="_blank" rel="noopener">Open site
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>
+            </a>
+          </div>
+          <p class="work-desc">A calm, credible law-office site in black and gold, built around the firm&#x27;s library.</p>
+        </article>
+        <article class="work-card reveal" data-tag="web">
+          <a class="work-frame" href="https://mokaabat.gleeze.com" target="_blank" rel="noopener">
+            <span class="frame-bar"><i></i><i></i><i></i><span class="frame-url">mokaabat.gleeze.com</span></span>
+            <span class="frame-shot"><img src="shot-mokaabat.jpg" alt="Mokaabat Early Intervention Center" loading="lazy" width="1280" height="800"></span>
+          </a>
+          <div class="work-meta">
+            <div>
+              <h3>Mokaabat Early Intervention Center</h3>
+              <p class="work-kind">Early intervention center</p>
+            </div>
+            <a class="work-link" href="https://mokaabat.gleeze.com" target="_blank" rel="noopener">Open site
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>
+            </a>
+          </div>
+          <p class="work-desc">An early-intervention center site that explains services and the team clearly and calmly.</p>
+        </article>
+        <article class="work-card reveal" data-tag="store">
+          <a class="work-frame" href="https://husseinnasef.github.io/shein-by-brillique/" target="_blank" rel="noopener">
+            <span class="frame-bar"><i></i><i></i><i></i><span class="frame-url">husseinnasef.github.io/shein-by-brillique</span></span>
+            <span class="frame-shot"><img src="shot-brillique.jpg" alt="Brillique" loading="lazy" width="1280" height="800"></span>
+          </a>
+          <div class="work-meta">
+            <div>
+              <h3>Brillique</h3>
+              <p class="work-kind">Clothing and accessories store</p>
+            </div>
+            <a class="work-link" href="https://husseinnasef.github.io/shein-by-brillique/" target="_blank" rel="noopener">Open site
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>
+            </a>
+          </div>
+          <p class="work-desc">An online store with a full catalogue, working filters and WhatsApp ordering.</p>
+        </article>
+        <article class="work-card reveal" data-tag="web">
+          <a class="work-frame" href="https://dr.abdelrhman.alroukh.badrodent.com" target="_blank" rel="noopener">
+            <span class="frame-bar"><i></i><i></i><i></i><span class="frame-url">dr.abdelrhman.alroukh.badrodent.com</span></span>
+            <span class="frame-shot"><img src="shot-roukh.jpg" alt="Dr. Abdelrhman Saeed Alroukh" loading="lazy" width="1280" height="800"></span>
+          </a>
+          <div class="work-meta">
+            <div>
+              <h3>Dr. Abdelrhman Saeed Alroukh</h3>
+              <p class="work-kind">Dental clinic</p>
+            </div>
+            <a class="work-link" href="https://dr.abdelrhman.alroukh.badrodent.com" target="_blank" rel="noopener">Open site
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>
+            </a>
+          </div>
+          <p class="work-desc">A dental clinic site in Arabic and English with services, booking and contact.</p>
+        </article>
+        <article class="work-card reveal" data-tag="folio">
+          <a class="work-frame" href="https://yomna.ayman.lecreativity.com" target="_blank" rel="noopener">
+            <span class="frame-bar"><i></i><i></i><i></i><span class="frame-url">yomna.ayman.lecreativity.com</span></span>
+            <span class="frame-shot"><img src="shot-yomna.jpg" alt="Yomna Ayman" loading="lazy" width="1280" height="800"></span>
+          </a>
+          <div class="work-meta">
+            <div>
+              <h3>Yomna Ayman</h3>
+              <p class="work-kind">UGC, model and voice-over portfolio</p>
+            </div>
+            <a class="work-link" href="https://yomna.ayman.lecreativity.com" target="_blank" rel="noopener">Open site
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>
+            </a>
+          </div>
+          <p class="work-desc">A personal portfolio that shows the work in one viewer, with a bold identity and constant motion.</p>
+        </article>
+        <article class="work-card reveal" data-tag="web">
+          <a class="work-frame" href="https://nature.decor.spottt.com" target="_blank" rel="noopener">
+            <span class="frame-bar"><i></i><i></i><i></i><span class="frame-url">nature.decor.spottt.com</span></span>
+            <span class="frame-shot"><img src="shot-nature.jpg" alt="Nature for Decoration" loading="lazy" width="1280" height="800"></span>
+          </a>
+          <div class="work-meta">
+            <div>
+              <h3>Nature for Decoration</h3>
+              <p class="work-kind">Natural decoration and green walls</p>
+            </div>
+            <a class="work-link" href="https://nature.decor.spottt.com" target="_blank" rel="noopener">Open site
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>
+            </a>
+          </div>
+          <p class="work-desc">A natural-decoration company site with a gallery, services and direct contact.</p>
+        </article>
+        <article class="work-card reveal" data-tag="web">
+          <a class="work-frame" href="https://start.mind.ltlegl.com" target="_blank" rel="noopener">
+            <span class="frame-bar"><i></i><i></i><i></i><span class="frame-url">start.mind.ltlegl.com</span></span>
+            <span class="frame-shot"><img src="shot-startmind.jpg" alt="Start Mind" loading="lazy" width="1280" height="800"></span>
+          </a>
+          <div class="work-meta">
+            <div>
+              <h3>Start Mind</h3>
+              <p class="work-kind">Learning platform</p>
+            </div>
+            <a class="work-link" href="https://start.mind.ltlegl.com" target="_blank" rel="noopener">Open site
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>
+            </a>
+          </div>
+          <p class="work-desc">A learning platform with organised content and clear paths for students and teachers.</p>
+        </article></div>
+    </div>
+  </section>
+
+  <section class="services" id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Services</span>
+        <h2>What we do.</h2>
+      </div>
+      <div class="service-grid">
+        <article class="service reveal">
+          <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6.5A2.5 2.5 0 0 1 5.5 4h13A2.5 2.5 0 0 1 21 6.5v9A2.5 2.5 0 0 1 18.5 18h-13A2.5 2.5 0 0 1 3 15.5v-9Z"/><path d="M3 8h18"/><circle cx="6" cy="6.2" r=".6"/></svg></div>
+          <h3>Websites</h3>
+          <p>Fast, responsive sites that read well on every screen and give visitors a reason to contact you.</p>
+        </article>
+        <article class="service reveal">
+          <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v17M3.5 12h17"/></svg></div>
+          <h3>Brand identity</h3>
+          <p>Logo, colour, type and a full system that holds together across everything the brand puts out.</p>
+        </article>
+        <article class="service reveal">
+          <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4h11A2.5 2.5 0 0 1 20 6.5v7A2.5 2.5 0 0 1 17.5 16H10l-4.5 4v-4A2.5 2.5 0 0 1 3.5 13.5v-7Z"/></svg></div>
+          <h3>Social content</h3>
+          <p>Content made to be seen and engaged with, not posts that get scrolled past.</p>
+        </article>
+        <article class="service reveal">
+          <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4.5v15l13-7.5-13-7.5Z"/></svg></div>
+          <h3>Motion &amp; editing</h3>
+          <p>Video and motion graphics with rhythm and taste, from script to delivery.</p>
+        </article>
+        <article class="service reveal">
+          <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="1"/></svg></div>
+          <h3>Strategy &amp; campaigns</h3>
+          <p>A clear plan and an idea you can execute, instead of guessing and paying for it.</p>
+        </article>
+        <article class="service reveal">
+          <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></div>
+          <h3>Search visibility</h3>
+          <p>Your site shows up for the people looking for what you offer, on a sound technical base.</p>
+        </article></div>
+    </div>
+  </section>
+
+  <section class="process" id="process">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Process</span>
+        <h2>Four steps, no detours.</h2>
+      </div>
+      <div class="step-grid">
+        <article class="step reveal">
+          <span class="step-num">01</span>
+          <h3>Understand</h3>
+          <p>We listen, ask, and learn the audience and the competition before anything else.</p>
+        </article>
+        <article class="step reveal">
+          <span class="step-num">02</span>
+          <h3>Think</h3>
+          <p>An idea and a strategy before the first design.</p>
+        </article>
+        <article class="step reveal">
+          <span class="step-num">03</span>
+          <h3>Design</h3>
+          <p>Full visual execution, reviewed until it is right.</p>
+        </article>
+        <article class="step reveal">
+          <span class="step-num">04</span>
+          <h3>Launch</h3>
+          <p>We ship it, test it on real devices, and tune it after launch.</p>
+        </article></div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap contact-inner">
+      <div>
+        <span class="kicker">Contact</span>
+        <h2>Got a project? Let&#x27;s start.</h2>
+        <p>Message us on WhatsApp or email, and tell us the idea in two lines.</p>
+      </div>
+      <div class="contact-links">
+        <a class="contact-link" href="https://wa.me/201023981766" target="_blank" rel="noopener">
+          <span class="cl-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.5a8 8 0 0 1-11.6 7.1L4 20l1.4-4.3A8 8 0 1 1 20 11.5Z"/></svg><span>WhatsApp</span></span>
+          <span class="cl-val">+20 102 398 1766</span>
+        </a>
+        <a class="contact-link" href="mailto:seentrx@gmail.com">
+          <span class="cl-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6 8.5-6"/></svg><span>Email</span></span>
+          <span class="cl-val">seentrx@gmail.com</span>
+        </a>
+        <a class="contact-link" href="https://www.facebook.com/seentrx" target="_blank" rel="noopener">
+          <span class="cl-left"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-8h2.7l.4-3h-3.1V8.1c0-.9.2-1.5 1.5-1.5h1.7V3.9c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3V10H7.3v3h2.7v8h3.5Z"/></svg><span>Facebook</span></span>
+          <span class="cl-val">@seentrx</span>
+        </a>
+        <a class="contact-link" href="https://www.instagram.com/seentrx/" target="_blank" rel="noopener">
+          <span class="cl-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r="1" fill="currentColor" stroke="none"/></svg><span>Instagram</span></span>
+          <span class="cl-val">@seentrx</span>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span class="footer-brand"><svg class="mark" viewBox="0 0 100 100" role="img" aria-label="Seentrx">
+  <path class="mark-path" d="M74 26c-6-7.5-15-11.5-24-11.5-13 0-23 7.5-23 18.5 0 12 11.5 16.5 24 20.5 13.5 4 24 9 24 21.5 0 11.5-11 19-24.5 19-10.5 0-20.5-4.5-26-12"
+        fill="none" stroke="currentColor" stroke-width="8.5" stroke-linecap="round"/>
+  <circle class="mark-dot" cx="74" cy="26" r="7.5" fill="#E32B2D"/>
+</svg><span class="brand-name">SEENTRX</span></span>
+    <span class="footer-note">Seentrx — creative agency.</span>
+    <span class="footer-social">
+      <a href="https://www.facebook.com/seentrx" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://www.instagram.com/seentrx/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://wa.me/201023981766" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="#top">Top</a>
+    </span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var d=document, root=d.documentElement;
+  var reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // loader
+  var loader=d.getElementById('loader');
+  function hideLoader(){ if(loader) loader.classList.add('is-done'); }
+  window.addEventListener('load', function(){ setTimeout(hideLoader, reduced?0:1250); });
+  setTimeout(hideLoader, 3200);
+
+  // sticky header
+  var header=d.getElementById('header');
+  function onScroll(){ header.classList.toggle('is-stuck', window.scrollY>24); }
+  onScroll(); window.addEventListener('scroll', onScroll, {passive:true});
+
+  // mobile nav
+  var burger=d.getElementById('burger'), mnav=d.getElementById('mobileNav');
+  function toggleNav(force){
+    var open = force!==undefined ? force : !mnav.classList.contains('is-open');
+    mnav.classList.toggle('is-open', open);
+    burger.classList.toggle('is-open', open);
+    burger.setAttribute('aria-expanded', open?'true':'false');
+    d.body.style.overflow = open?'hidden':'';
+  }
+  burger.addEventListener('click', function(){ toggleNav(); });
+  mnav.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', function(){ toggleNav(false); }); });
+  d.addEventListener('keydown', function(e){ if(e.key==='Escape') toggleNav(false); });
+
+  // reveal on scroll
+  var items=[].slice.call(d.querySelectorAll('.reveal'));
+  if('IntersectionObserver' in window && !reduced){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var el=en.target, i=[].indexOf.call(el.parentNode.children, el);
+          el.style.transitionDelay=Math.min(i,5)*70+'ms';
+          el.classList.add('is-in'); io.unobserve(el);
+        }
+      });
+    },{rootMargin:'0px 0px -8% 0px', threshold:.12});
+    items.forEach(function(el){ io.observe(el); });
+  } else {
+    items.forEach(function(el){ el.classList.add('is-in'); });
+  }
+
+  // work filters
+  var chips=[].slice.call(d.querySelectorAll('.chip'));
+  var cards=[].slice.call(d.querySelectorAll('.work-card'));
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.toggle('is-active', c===chip); });
+      var f=chip.getAttribute('data-filter');
+      cards.forEach(function(card){
+        var show = f==='all' || card.getAttribute('data-tag')===f;
+        card.classList.toggle('is-hidden', !show);
+      });
+    });
+  });
+
+  // soft cursor glow (pointer devices only)
+  var glow=d.getElementById('glow');
+  if(!reduced && window.matchMedia('(hover:hover) and (pointer:fine)').matches){
+    var gx=0, gy=0, cx=0, cy=0, raf=null;
+    d.addEventListener('mousemove', function(e){
+      gx=e.clientX; gy=e.clientY;
+      if(!raf){
+        glow.style.opacity='1';
+        raf=requestAnimationFrame(loop);
+      }
+    });
+    function loop(){
+      cx+=(gx-cx)*.14; cy+=(gy-cy)*.14;
+      glow.style.transform='translate('+cx+'px,'+cy+'px) translate(-50%,-50%)';
+      raf = (Math.abs(gx-cx)>.5 || Math.abs(gy-cy)>.5) ? requestAnimationFrame(loop) : null;
+    }
+    d.addEventListener('mouseleave', function(){ glow.style.opacity='0'; });
+  }
+})();
+</script>
+</body>
+</html>

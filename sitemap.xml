@@ -1,12 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url><loc>https://seentrx.pages.dev/</loc><xhtml:link rel="alternate" hreflang="ar" href="https://seentrx.pages.dev/ar/"/><priority>1.0</priority></url>
-  <url><loc>https://seentrx.pages.dev/ar/</loc><xhtml:link rel="alternate" hreflang="en" href="https://seentrx.pages.dev/"/><priority>1.0</priority></url>
-  <url><loc>https://seentrx.pages.dev/case/brillique/</loc><priority>0.7</priority></url>
-  <url><loc>https://seentrx.pages.dev/case/mokaabat/</loc><priority>0.7</priority></url>
-  <url><loc>https://seentrx.pages.dev/case/nature/</loc><priority>0.7</priority></url>
-  <url><loc>https://seentrx.pages.dev/case/startmind/</loc><priority>0.7</priority></url>
-  <url><loc>https://seentrx.pages.dev/case/yen/</loc><priority>0.7</priority></url>
-  <url><loc>https://seentrx.pages.dev/case/yomna/</loc><priority>0.7</priority></url>
-  <url><loc>https://seentrx.pages.dev/case/alroukh/</loc><priority>0.7</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://seentrx.hn-mes.com/index.html</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://seentrx.hn-mes.com/en.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
 </urlset>

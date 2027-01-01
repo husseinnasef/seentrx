@@ -100,6 +100,74 @@
     })();
   }
 
+
+  // hero reel (interactive)
+  (function(){
+    var hero=d.querySelector('[data-reel]'); if(!hero) return;
+    var base=[].slice.call(hero.querySelectorAll('.rl-base .rl'));
+    var card=hero.querySelector('.reel-card');
+    var cimgs=[].slice.call(hero.querySelectorAll('.reel-card .rc'));
+    var cname=hero.querySelector('.rc-name'), cnum=hero.querySelector('.rc-num');
+    var n=base.length; if(!n) return;
+    var nameEl=hero.querySelector('.rname'), numEl=hero.querySelector('.rn'),
+        bar=hero.querySelector('.rbar i'), btn=hero.querySelector('.reel-btn'),
+        lbl=hero.querySelector('.rlbl');
+    var data=w.SX_REEL||{names:[],nums:[]};
+    var idx=-1, playing=false, timer=null, canHover=w.matchMedia('(hover:hover)').matches;
+    var ar=d.documentElement.lang==='ar';
+    function show(i){
+      i=((i%n)+n)%n; if(i===idx) return; idx=i;
+      base.forEach(function(im,k){ im.classList.toggle('on',k===i); });
+      cimgs.forEach(function(im,k){ im.classList.toggle('on',k===i); });
+      if(nameEl) nameEl.textContent=data.names[i]||'';
+      if(numEl) numEl.textContent=(data.nums&&data.nums[i])||('0'+(i+1));
+      if(cname) cname.textContent=data.names[i]||'';
+      if(cnum) cnum.textContent=(data.nums&&data.nums[i])||('0'+(i+1));
+      if(bar) bar.style.width=((i+1)/n*100).toFixed(2)+'%';
+    }
+    function setPlaying(on){
+      playing=on;
+      if(btn) btn.setAttribute('aria-pressed',on?'true':'false');
+      if(lbl) lbl.textContent=on?(ar?'وقّف':'Pause'):(ar?'شغّل الريل':'Play the reel');
+      if(timer){ clearInterval(timer); timer=null; }
+      if(on) timer=setInterval(function(){ show(idx+1); },1500);
+    }
+    if(btn) btn.addEventListener('click',function(){ setPlaying(!playing); });
+    show(0);
+    if(rm) return;
+    var seenPointer=false;
+    var cardOn=false, cx=0, cy=0, tx=0, ty=0;
+    hero.addEventListener('pointermove',function(e){
+      seenPointer=true;
+      var r=hero.getBoundingClientRect();
+      var px=(e.clientX-r.left)/r.width, py=(e.clientY-r.top)/r.height;
+      hero.style.setProperty('--mx',(px*100).toFixed(2)+'%');
+      hero.style.setProperty('--my',(py*100).toFixed(2)+'%');
+      if(!playing) show(Math.floor(px*n));
+      if(card){
+        var cw=card.offsetWidth, ch=card.offsetHeight;
+        tx=Math.max(16,Math.min(r.width-cw-16, e.clientX-r.left+26));
+        ty=Math.max(90,Math.min(r.height-ch-24, e.clientY-r.top-ch*0.5));
+        if(!cardOn){ cardOn=true; card.classList.add('on'); cx=tx; cy=ty; card.style.transform='translate3d('+cx+'px,'+cy+'px,0)'; }
+      }
+    },{passive:true});
+    if(card){
+      hero.addEventListener('pointerleave',function(){ cardOn=false; card.classList.remove('on'); });
+      (function follow(){
+        cx+=(tx-cx)*.12; cy+=(ty-cy)*.12;
+        card.style.transform='translate3d('+cx.toFixed(1)+'px,'+cy.toFixed(1)+'px,0)';
+        requestAnimationFrame(follow);
+      })();
+    }
+    // idle: let the reel drift on its own so the hero is never static
+    var lastMove=Date.now();
+    hero.addEventListener('pointermove',function(){ lastMove=Date.now(); },{passive:true});
+    setInterval(function(){
+      if(playing || d.hidden) return;
+      if(Date.now()-lastMove>3500) show(idx+1);
+    },3200);
+  })();
+
   // magnetic buttons
   if(!rm && w.matchMedia('(hover:hover)').matches){
     d.querySelectorAll('.btn,.big-link').forEach(function(b){

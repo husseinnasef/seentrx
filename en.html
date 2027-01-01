@@ -63,7 +63,15 @@
 </div>
 
 <main id="main">
-<section class="hero">
+<section class="hero" data-reel>
+  <div class="reel" aria-hidden="true">
+    <div class="rl-layer rl-base"><img class="rl" src="yen-d.jpg" alt="" loading="eager" decoding="async"><img class="rl" src="hossam-d.jpg" alt="" loading="eager" decoding="async"><img class="rl" src="mokaabat-d.jpg" alt="" loading="eager" decoding="async"><img class="rl" src="brillique-d.jpg" alt="" loading="eager" decoding="async"><img class="rl" src="roukh-d.jpg" alt="" loading="eager" decoding="async"><img class="rl" src="yomna-d.jpg" alt="" loading="eager" decoding="async"><img class="rl" src="nature-d.jpg" alt="" loading="eager" decoding="async"><img class="rl" src="startmind-d.jpg" alt="" loading="eager" decoding="async"></div>
+    <div class="reel-veil"></div>
+  </div>
+  <div class="reel-card" aria-hidden="true">
+    <div class="rc-frame"><img class="rc" src="yen-d.jpg" alt="" loading="lazy" decoding="async"><img class="rc" src="hossam-d.jpg" alt="" loading="lazy" decoding="async"><img class="rc" src="mokaabat-d.jpg" alt="" loading="lazy" decoding="async"><img class="rc" src="brillique-d.jpg" alt="" loading="lazy" decoding="async"><img class="rc" src="roukh-d.jpg" alt="" loading="lazy" decoding="async"><img class="rc" src="yomna-d.jpg" alt="" loading="lazy" decoding="async"><img class="rc" src="nature-d.jpg" alt="" loading="lazy" decoding="async"><img class="rc" src="startmind-d.jpg" alt="" loading="lazy" decoding="async">
+      <div class="rc-cap"><b class="rc-name"></b><span class="rc-num"></span></div></div>
+  </div>
   <div class="grid-bg" aria-hidden="true"></div>
   <div class="glow" aria-hidden="true"></div>
   <div class="top">
@@ -78,6 +86,16 @@
         <a class="btn" href="#work">See the work <span class="ar" aria-hidden="true">↓</span></a>
         <a class="btn ghost" href="https://wa.me/201023981766" target="_blank" rel="noopener">Message us on WhatsApp</a>
       </div>
+    </div>
+    <div class="reel-hud">
+      <button class="reel-btn" type="button" aria-pressed="false" aria-label="Play the reel">
+        <svg class="ic-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>
+        <svg class="ic-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5h3v14H8zM13 5h3v14h-3z"/></svg>
+      </button>
+      <span class="rlbl">Play the reel</span>
+      <span class="rnum"><span class="rn">01</span><span class="rsep">/</span><span class="rt">08</span></span>
+      <span class="rname">YEN Media Production</span>
+      <span class="rbar"><i></i></span>
     </div>
     <div class="scroll-hint"><i aria-hidden="true"></i><span>SCROLL</span></div>
   </div>
@@ -286,6 +304,7 @@
   <div class="case-body"></div></div>
 </div>
 
-<script src="app.js?v=3" defer></script>
+<script>window.SX_REEL={names:["YEN Media Production", "Mohamed Hossam Eldin Law Office", "Mokaabat Early Intervention Center", "Brillique", "Dr. Abdelrhman Saeed Alroukh", "Yomna Ayman", "Nature for Decoration", "Start Mind"],nums:['01','02','03','04','05','06','07','08']};</script>
+<script src="app.js?v=4" defer></script>
 </body>
 </html>

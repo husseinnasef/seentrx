@@ -182,14 +182,29 @@
     });
   }
 
-  // liquid-metal mark (WebGL2, desktop only, honours reduced motion)
+  // liquid-metal mark (WebGL2, phones get a lighter path, honours reduced motion)
   (function(){
     if(rm) return;
-    if(!w.matchMedia('(min-width: 861px)').matches) return;
     if(!d.createElement('canvas').getContext('webgl2')) return;
     var s=d.createElement('script'); s.src='liquid.js'; s.defer=true;
     s.onerror=function(){};
     d.body.appendChild(s);
+  })();
+
+  // shader gradient behind the statement (loaded only when it comes near)
+  (function(){
+    if(rm) return;
+    var st=d.querySelector('.statement'); if(!st) return;
+    var loaded=false;
+    function go(){
+      if(loaded) return; loaded=true;
+      var s=d.createElement('script'); s.src='shadergrad.js'; s.defer=true;
+      s.onerror=function(){ st.classList.add('sg-off'); };
+      d.body.appendChild(s);
+    }
+    if('IntersectionObserver' in window){
+      new IntersectionObserver(function(es){ if(es[0].isIntersecting) go(); },{rootMargin:'300px'}).observe(st);
+    } else go();
   })();
 
   // year

@@ -1,634 +1,291 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>سينتريكس | وكالة إبداعية — مواقع، هوية بصرية، ومحتوى</title>
 <meta name="description" content="سينتريكس وكالة إبداعية بتعمل مواقع، هوية بصرية، ومحتوى بصري — من أول الفكرة لآخر تفصيلة. شوف شغلنا الحقيقي وكلمنا.">
 <link rel="canonical" href="https://seentrx.hn-mes.com/index.html">
-<link rel="alternate" hreflang="ar" href="https://seentrx.hn-mes.com/index.html">
+<link rel="alternate" hreflang="ar" href="https://seentrx.hn-mes.com/">
 <link rel="alternate" hreflang="en" href="https://seentrx.hn-mes.com/en.html">
-<link rel="alternate" hreflang="x-default" href="https://seentrx.hn-mes.com/index.html">
-<meta name="theme-color" content="#0B0B0B">
+<link rel="alternate" hreflang="x-default" href="https://seentrx.hn-mes.com/">
+<meta name="theme-color" content="#08080A">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Seentrx">
 <meta property="og:title" content="سينتريكس | وكالة إبداعية — مواقع، هوية بصرية، ومحتوى">
 <meta property="og:description" content="سينتريكس وكالة إبداعية بتعمل مواقع، هوية بصرية، ومحتوى بصري — من أول الفكرة لآخر تفصيلة. شوف شغلنا الحقيقي وكلمنا.">
 <meta property="og:url" content="https://seentrx.hn-mes.com/index.html">
 <meta property="og:image" content="https://seentrx.hn-mes.com/og.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:locale" content="ar_EG">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="سينتريكس | وكالة إبداعية — مواقع، هوية بصرية، ومحتوى">
 <meta name="twitter:description" content="سينتريكس وكالة إبداعية بتعمل مواقع، هوية بصرية، ومحتوى بصري — من أول الفكرة لآخر تفصيلة. شوف شغلنا الحقيقي وكلمنا.">
 <meta name="twitter:image" content="https://seentrx.hn-mes.com/og.jpg">
-<link rel="icon" href="logo.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Seentrx", "alternateName": "سينتريكس", "url": "https://seentrx.hn-mes.com", "logo": "https://seentrx.hn-mes.com/logo.svg", "description": "سينتريكس وكالة إبداعية بتعمل مواقع، هوية بصرية، ومحتوى بصري — من أول الفكرة لآخر تفصيلة. شوف شغلنا الحقيقي وكلمنا.", "email": "seentrx@gmail.com", "telephone": "+201023981766", "sameAs": ["https://www.facebook.com/seentrx", "https://www.instagram.com/seentrx/"], "contactPoint": [{"@type": "ContactPoint", "telephone": "+201023981766", "contactType": "sales", "availableLanguage": ["ar", "en"]}]}</script>
-<style>
-:root{
-  --bg:#0B0B0B; --panel:#101010; --panel-2:#141414; --line:rgba(240,240,240,.10);
-  --ink:#F0F0F0; --muted:rgba(240,240,240,.62); --red:#E32B2D;
-  --max:1240px; --r:18px;
-  --font-en:"Space Grotesk",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
-  --font-ar:"IBM Plex Sans Arabic","Space Grotesk",system-ui,sans-serif;
-  --ease:cubic-bezier(.16,1,.3,1);
-}
-*,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{
-  margin:0; background:var(--bg); color:var(--ink);
-  font-family:var(--font-ar);
-  font-size:17px; line-height:1.7; -webkit-font-smoothing:antialiased; overflow-x:hidden;
-}
-h1,h2,h3{margin:0; font-weight:600; line-height:1.08; letter-spacing:-.02em}
-p{margin:0}
-a{color:inherit; text-decoration:none}
-img{max-width:100%; display:block}
-button{font:inherit; color:inherit; background:none; border:0; cursor:pointer}
-::selection{background:var(--red); color:#fff}
-:focus-visible{outline:2px solid var(--red); outline-offset:3px; border-radius:6px}
-
-/* ---------- grain + glow ---------- */
-.grain{position:fixed; inset:0; pointer-events:none; z-index:3; opacity:.05; mix-blend-mode:screen;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
-.cursor-glow{position:fixed; width:420px; height:420px; border-radius:50%; pointer-events:none; z-index:1;
-  left:0; top:0; transform:translate(-50%,-50%); opacity:0; transition:opacity .4s ease;
-  background:radial-gradient(circle,rgba(227,43,45,.16),rgba(227,43,45,.05) 45%,transparent 70%)}
-
-/* ---------- loader ---------- */
-.loader{position:fixed; inset:0; z-index:100; background:var(--bg); display:grid; place-items:center;
-  transition:opacity .7s var(--ease), visibility .7s}
-.loader.is-done{opacity:0; visibility:hidden}
-.loader .mark{width:104px; height:104px; color:var(--ink)}
-.mark-path{stroke-dasharray:260; stroke-dashoffset:260; animation:draw 1.5s var(--ease) forwards}
-.mark-dot{opacity:0; animation:pop .5s var(--ease) 1.15s forwards}
-@keyframes draw{to{stroke-dashoffset:0}}
-@keyframes pop{from{opacity:0; transform:scale(.2)} to{opacity:1; transform:scale(1)}}
-
-/* ---------- header ---------- */
-.site-header{position:fixed; top:0; inset-inline:0; z-index:50; display:flex; align-items:center;
-  justify-content:space-between; gap:18px; padding:18px clamp(16px,4vw,40px);
-  transition:background .35s ease, backdrop-filter .35s ease, border-color .35s ease; border-bottom:1px solid transparent}
-.site-header.is-stuck{background:rgba(11,11,11,.82); backdrop-filter:blur(14px); border-bottom-color:var(--line)}
-.brand{display:inline-flex; align-items:center; gap:12px}
-.brand .mark{width:38px; height:38px; color:var(--ink)}
-.brand .mark-path{stroke-dasharray:none; stroke-dashoffset:0; animation:none}
-.brand .mark-dot{opacity:1; animation:none}
-.brand-name{font-family:var(--font-en); font-weight:700; letter-spacing:.14em; font-size:15px}
-.header-right{display:flex; align-items:center; gap:clamp(10px,2vw,26px)}
-.nav{display:flex; gap:22px}
-.nav-link{position:relative; font-size:14.5px; color:var(--muted); transition:color .25s}
-.nav-link::after{content:""; position:absolute; inset-inline-start:0; bottom:-6px; height:1px; width:0; background:var(--red); transition:width .3s var(--ease)}
-.nav-link:hover{color:var(--ink)}
-.nav-link:hover::after{width:100%}
-.lang{font-family:var(--font-en); font-size:13px; letter-spacing:.08em; border:1px solid var(--line);
-  padding:6px 11px; border-radius:999px; color:var(--muted); transition:.25s}
-.lang:hover{color:var(--ink); border-color:var(--red)}
-.btn-wa{display:inline-flex; align-items:center; gap:8px; background:var(--red); color:#fff; font-weight:500;
-  font-size:14px; padding:10px 16px; border-radius:999px; transition:transform .25s var(--ease), box-shadow .25s}
-.btn-wa:hover{transform:translateY(-2px); box-shadow:0 10px 26px rgba(227,43,45,.32)}
-.burger{display:none; width:38px; height:30px; position:relative}
-.burger i{position:absolute; inset-inline:6px; height:2px; background:var(--ink); border-radius:2px; transition:.35s var(--ease)}
-.burger i:nth-child(1){top:8px} .burger i:nth-child(2){top:14px} .burger i:nth-child(3){top:20px}
-.burger.is-open i:nth-child(1){transform:translateY(6px) rotate(45deg)}
-.burger.is-open i:nth-child(2){opacity:0; transform:scaleX(.2)}
-.burger.is-open i:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
-.mobile-nav{position:fixed; inset:0; z-index:45; background:rgba(11,11,11,.97); backdrop-filter:blur(8px);
-  display:grid; align-content:center; justify-items:center; gap:18px; opacity:0; visibility:hidden; transition:.4s var(--ease)}
-.mobile-nav.is-open{opacity:1; visibility:visible}
-.mobile-nav a{font-size:clamp(26px,7vw,40px); font-weight:600}
-.mobile-nav .btn-wa{margin-top:14px}
-
-/* ---------- layout ---------- */
-.wrap{max-width:var(--max); margin-inline:auto; padding-inline:clamp(16px,4vw,40px)}
-section{position:relative}
-.kicker{display:inline-flex; align-items:center; gap:9px; font-family:var(--font-en); font-size:12.5px;
-  letter-spacing:.22em; text-transform:uppercase; color:var(--muted)}
-.kicker::before{content:""; width:26px; height:1px; background:var(--red)}
-.section-head{display:flex; flex-direction:column; gap:14px; margin-bottom:clamp(28px,4vw,52px)}
-.section-head h2{font-size:clamp(30px,5vw,58px)}
-.section-head p{color:var(--muted); max-width:60ch; font-size:clamp(15px,1.6vw,17px)}
-
-/* ---------- hero ---------- */
-.hero{min-height:100svh; display:grid; align-items:center; padding-top:120px; padding-bottom:60px; overflow:hidden}
-.hero::before{content:""; position:absolute; inset:-20% -10% auto auto; width:min(70vw,760px); aspect-ratio:1;
-  background:radial-gradient(circle,rgba(227,43,45,.20),transparent 62%); filter:blur(20px); pointer-events:none}
-.hero-inner{display:flex; flex-direction:column; gap:clamp(20px,3vw,30px); position:relative; z-index:2}
-.hero h1{font-size:clamp(40px,8.4vw,116px); letter-spacing:-.03em}
-.hero h1 span{display:block}
-.hero h1 .accent{color:var(--red)}
-.hero-sub{max-width:56ch; color:var(--muted); font-size:clamp(15.5px,1.8vw,19px)}
-.hero-cta{display:flex; flex-wrap:wrap; gap:12px; margin-top:6px}
-.btn-ghost{display:inline-flex; align-items:center; gap:8px; border:1px solid var(--line); border-radius:999px;
-  padding:11px 20px; font-size:14.5px; transition:.25s}
-.btn-ghost:hover{border-color:var(--ink); transform:translateY(-2px)}
-.hero-mark{position:absolute; inset-inline-end:0; bottom:-6%; width:min(42vw,420px); opacity:.10; color:var(--ink); pointer-events:none}
-.hero-mark .mark{width:100%; height:auto}
-.hero-mark .mark-path{animation:none; stroke-dashoffset:0}
-.hero-mark .mark-dot{opacity:1; animation:none}
-.scroll-cue{position:absolute; inset-inline-start:clamp(16px,4vw,40px); bottom:26px; display:inline-flex; align-items:center; gap:10px;
-  font-family:var(--font-en); font-size:11.5px; letter-spacing:.2em; text-transform:uppercase; color:var(--muted)}
-.scroll-cue span{width:1px; height:34px; background:linear-gradient(var(--red),transparent); animation:cue 1.8s infinite}
-@keyframes cue{0%,100%{transform:scaleY(.4); opacity:.4} 50%{transform:scaleY(1); opacity:1}}
-
-/* ---------- marquee ---------- */
-.marquee{border-block:1px solid var(--line); padding-block:16px; overflow:hidden; background:var(--panel)}
-.marquee-track{display:flex; gap:34px; width:max-content; animation:slide 26s linear infinite}
-.marquee-track span{display:inline-flex; align-items:center; gap:34px; font-family:var(--font-en); font-size:14px;
-  letter-spacing:.16em; text-transform:uppercase; color:var(--muted); white-space:nowrap}
-.dot{width:5px; height:5px; border-radius:50%; background:var(--red); display:inline-block}
-@keyframes slide{to{transform:translateX(-50%)}}
-
-/* ---------- work ---------- */
-.work{padding-block:clamp(64px,9vw,120px)}
-.chips{display:flex; flex-wrap:wrap; gap:9px; margin-bottom:30px}
-.chip{border:1px solid var(--line); border-radius:999px; padding:8px 16px; font-size:14px; color:var(--muted); transition:.25s}
-.chip:hover{color:var(--ink); border-color:rgba(240,240,240,.3)}
-.chip.is-active{background:var(--ink); color:#0B0B0B; border-color:var(--ink)}
-.work-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:clamp(20px,3vw,34px)}
-.work-card{display:flex; flex-direction:column; gap:14px; transition:opacity .35s ease, transform .35s var(--ease)}
-.work-card.is-hidden{display:none}
-.work-frame{display:block; border:1px solid var(--line); border-radius:var(--r); overflow:hidden; background:var(--panel-2);
-  transition:border-color .3s, transform .4s var(--ease), box-shadow .4s}
-.work-frame:hover{border-color:rgba(227,43,45,.55); transform:translateY(-6px); box-shadow:0 24px 60px rgba(0,0,0,.5)}
-.frame-bar{display:flex; align-items:center; gap:6px; padding:10px 14px; border-bottom:1px solid var(--line); background:#0E0E0E}
-.frame-bar i{width:8px; height:8px; border-radius:50%; background:#2A2A2A}
-.frame-bar i:first-child{background:#3A3A3A}
-.frame-url{margin-inline-start:10px; font-family:var(--font-en); font-size:11.5px; color:var(--muted); direction:ltr; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
-.frame-shot{display:block; aspect-ratio:16/10; overflow:hidden; background:#000}
-.frame-shot img{width:100%; height:100%; object-fit:cover; object-position:top center; transition:transform .8s var(--ease)}
-.work-frame:hover .frame-shot img{transform:scale(1.04)}
-.work-meta{display:flex; align-items:flex-start; justify-content:space-between; gap:14px}
-.work-meta h3{font-size:clamp(19px,2.2vw,24px)}
-.work-kind{color:var(--muted); font-size:14px; margin-top:4px}
-.work-link{display:inline-flex; align-items:center; gap:6px; font-size:13.5px; color:var(--muted); white-space:nowrap; transition:.25s}
-.work-link:hover{color:var(--red)}
-.work-desc{color:var(--muted); font-size:15px; max-width:52ch}
-
-/* ---------- services ---------- */
-.services{padding-block:clamp(56px,8vw,110px); background:var(--panel); border-block:1px solid var(--line)}
-.service-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:clamp(16px,2vw,24px)}
-.service{border:1px solid var(--line); border-radius:var(--r); padding:clamp(20px,2.4vw,30px); background:var(--bg);
-  display:flex; flex-direction:column; gap:12px; transition:.35s var(--ease)}
-.service:hover{border-color:rgba(227,43,45,.5); transform:translateY(-4px)}
-.service-icon{width:44px; height:44px; border-radius:12px; display:grid; place-items:center; color:var(--red);
-  border:1px solid rgba(227,43,45,.3); background:rgba(227,43,45,.08)}
-.service-icon svg{width:22px; height:22px}
-.service h3{font-size:clamp(18px,2vw,21px)}
-.service p{color:var(--muted); font-size:15px}
-
-/* ---------- process ---------- */
-.process{padding-block:clamp(56px,8vw,110px)}
-.step-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:clamp(16px,2vw,24px)}
-.step{border-top:1px solid var(--line); padding-top:20px; display:flex; flex-direction:column; gap:10px}
-.step-num{font-family:var(--font-en); font-size:13px; letter-spacing:.18em; color:var(--red)}
-.step h3{font-size:clamp(18px,2vw,22px)}
-.step p{color:var(--muted); font-size:15px}
-
-/* ---------- contact ---------- */
-.contact{padding-block:clamp(64px,9vw,130px); border-top:1px solid var(--line); background:var(--panel)}
-.contact-inner{display:grid; grid-template-columns:1.1fr .9fr; gap:clamp(24px,4vw,60px); align-items:center}
-.contact h2{font-size:clamp(32px,5.6vw,64px); margin-bottom:16px}
-.contact p{color:var(--muted); max-width:46ch}
-.contact-links{display:grid; gap:12px}
-.contact-link{display:flex; align-items:center; justify-content:space-between; gap:14px; padding:16px 20px;
-  border:1px solid var(--line); border-radius:14px; transition:.3s var(--ease)}
-.contact-link:hover{border-color:rgba(227,43,45,.55); background:rgba(227,43,45,.06); transform:translateX(-4px)}
-[dir="ltr"] .contact-link:hover{transform:translateX(4px)}
-.contact-link .cl-left{display:inline-flex; align-items:center; gap:12px}
-.contact-link svg{width:20px; height:20px; color:var(--red)}
-.contact-link .cl-val{font-family:var(--font-en); font-size:14.5px; color:var(--muted); direction:ltr}
-
-/* ---------- footer ---------- */
-.site-footer{padding-block:34px; border-top:1px solid var(--line); background:var(--bg)}
-.footer-inner{display:flex; align-items:center; justify-content:space-between; gap:18px; flex-wrap:wrap}
-.footer-brand{display:inline-flex; align-items:center; gap:10px}
-.footer-brand .mark{width:26px; height:26px}
-.footer-brand .mark-path{animation:none; stroke-dashoffset:0}
-.footer-brand .mark-dot{opacity:1; animation:none}
-.footer-note{color:var(--muted); font-size:13.5px}
-.footer-social{display:flex; gap:14px}
-.footer-social a{color:var(--muted); font-size:13.5px; transition:.25s}
-.footer-social a:hover{color:var(--red)}
-
-/* ---------- reveal ---------- */
-.reveal{opacity:0; transform:translateY(22px); transition:opacity .8s var(--ease), transform .8s var(--ease)}
-.reveal.is-in{opacity:1; transform:none}
-
-@media (max-width:980px){
-  .work-grid{grid-template-columns:1fr}
-  .service-grid{grid-template-columns:repeat(2,1fr)}
-  .step-grid{grid-template-columns:repeat(2,1fr)}
-  .contact-inner{grid-template-columns:1fr}
-}
-@media (max-width:720px){
-  .nav{display:none}
-  .btn-wa.header{display:none}
-  .burger{display:block}
-  .hero{padding-top:104px}
-  .service-grid{grid-template-columns:1fr}
-  .step-grid{grid-template-columns:1fr}
-  .hero-mark{display:none}
-}
-@media (prefers-reduced-motion:reduce){
-  *,*::before,*::after{animation-duration:.001ms!important; animation-iteration-count:1!important; transition-duration:.001ms!important}
-  .reveal{opacity:1; transform:none}
-  html{scroll-behavior:auto}
-}
-</style>
+<link rel="icon" href="icon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="preload" href="fonts/alexandria-arabic-300_800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=3">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Seentrx", "alternateName": "سينتريكس", "url": "https://seentrx.hn-mes.com", "logo": "https://seentrx.hn-mes.com/logo-mark.svg", "email": "seentrx@gmail.com", "telephone": "+201023981766", "sameAs": ["https://www.facebook.com/seentrx", "https://www.instagram.com/seentrx/"], "description": "سينتريكس وكالة إبداعية بتعمل مواقع، هوية بصرية، ومحتوى بصري — من أول الفكرة لآخر تفصيلة. شوف شغلنا الحقيقي وكلمنا."}</script>
 </head>
 <body>
-<div class="loader" id="loader"><svg class="mark" viewBox="0 0 100 100" role="img" aria-label="سينتريكس">
-  <path class="mark-path" d="M74 26c-6-7.5-15-11.5-24-11.5-13 0-23 7.5-23 18.5 0 12 11.5 16.5 24 20.5 13.5 4 24 9 24 21.5 0 11.5-11 19-24.5 19-10.5 0-20.5-4.5-26-12"
-        fill="none" stroke="currentColor" stroke-width="8.5" stroke-linecap="round"/>
-  <circle class="mark-dot" cx="74" cy="26" r="7.5" fill="#E32B2D"/>
-</svg></div>
-<div class="cursor-glow" id="glow" aria-hidden="true"></div>
 <div class="grain" aria-hidden="true"></div>
+<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+<div class="progress" aria-hidden="true"></div>
 
-<header class="site-header" id="header">
-  <a class="brand" href="#top" aria-label="Seentrx">
-    <svg class="mark" viewBox="0 0 100 100" role="img" aria-label="سينتريكس">
-  <path class="mark-path" d="M74 26c-6-7.5-15-11.5-24-11.5-13 0-23 7.5-23 18.5 0 12 11.5 16.5 24 20.5 13.5 4 24 9 24 21.5 0 11.5-11 19-24.5 19-10.5 0-20.5-4.5-26-12"
-        fill="none" stroke="currentColor" stroke-width="8.5" stroke-linecap="round"/>
-  <circle class="mark-dot" cx="74" cy="26" r="7.5" fill="#E32B2D"/>
-</svg>
-    <span class="brand-name">SEENTRX</span>
-  </a>
-  <div class="header-right">
-    <nav class="nav" aria-label="Seentrx"><a href="#work" class="nav-link">الشغل</a><a href="#services" class="nav-link">الخدمات</a><a href="#process" class="nav-link">إزاي بنشتغل</a><a href="#contact" class="nav-link">كلمنا</a></nav>
-    <a class="lang" href="en.html" hreflang="en">EN</a>
-    <a class="btn-wa header" href="https://wa.me/201023981766" target="_blank" rel="noopener">واتساب</a>
-    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="mobileNav"><i></i><i></i><i></i></button>
+<header class="hd">
+  <div class="hd-in">
+    <a class="brand" href="index.html" aria-label="Seentrx">
+      <span class="mk"><svg viewBox="0 0 549.86 613.99" aria-hidden="true" focusable="false" fill="currentColor" fill-rule="evenodd"><path d="M529.43,603.36C519.53,597.54 496.36,584.00 477.93,573.29C459.50,562.57 438.13,550.09 430.43,545.56C422.73,541.03 410.76,533.99 403.82,529.91C396.89,525.84 380.37,516.20 367.12,508.50C353.86,500.80 343.00,494.16 342.98,493.75C342.95,493.34 363.29,493.01 388.18,493.02L433.43,493.04L456.93,507.93C469.86,516.12 484.76,525.56 490.05,528.91C495.35,532.26 499.99,535.00 500.37,535.00C500.75,535.00 500.89,507.21 500.68,473.25C500.29,411.50 500.29,411.50 497.57,402.00C494.15,390.11 486.98,375.18 479.11,363.57L473.05,354.63L488.65,339.57C497.23,331.28 504.72,324.50 505.30,324.50C507.77,324.50 526.80,352.52 533.86,366.54C540.00,378.75 543.37,388.30 546.19,401.50C548.29,411.28 548.34,413.73 548.68,512.75C548.87,568.44 548.67,613.99 548.23,613.97C547.79,613.96 539.33,609.18 529.43,603.36Z"/>
+  <path d="M0.19,509.75C0.54,409.23 0.60,406.26 2.64,397.50C9.06,369.84 25.65,337.34 48.32,308.00C110.52,227.52 167.94,189.51 241.93,179.83C256.35,177.95 293.95,178.26 307.93,180.38C349.99,186.75 385.49,202.07 421.39,229.34C436.11,240.52 462.93,265.40 462.93,267.88C462.93,268.39 456.52,275.39 448.68,283.43L434.43,298.05L420.93,285.37C394.98,261.00 375.82,246.84 355.46,236.95C312.60,216.15 261.68,212.51 217.78,227.11C187.28,237.25 152.56,261.17 117.91,295.93C90.92,322.99 72.93,348.19 60.73,376.00C49.10,402.54 48.93,403.95 48.93,475.70C48.93,535.17 48.93,535.17 53.18,532.75C55.52,531.42 71.28,521.93 88.21,511.67L119.00,493.00L164.46,493.00C189.47,493.00 209.92,493.34 209.91,493.75C209.90,494.16 204.16,497.71 197.16,501.64C190.16,505.56 176.33,513.37 166.43,518.99C156.53,524.61 134.05,537.32 116.48,547.22C98.91,557.13 72.36,572.24 57.48,580.80C8.30,609.11 1.44,612.99 0.63,613.00C0.19,613.00 0.00,566.54 0.19,509.75Z"/>
+  <path d="M250.93,425.49C209.47,420.36 170.46,404.67 131.93,377.60C116.62,366.84 93.11,347.40 92.99,345.40C92.88,343.41 120.20,313.00 122.09,313.00C122.49,313.00 125.43,315.40 128.62,318.33C150.59,338.50 186.52,362.23 210.01,372.09C261.34,393.61 299.99,392.06 351.66,366.41C384.61,350.06 427.71,319.22 454.77,292.66C478.69,269.17 491.85,249.10 498.69,225.67C501.36,216.50 501.36,216.50 501.68,144.21C502.00,71.93 502.00,71.93 498.02,74.45C495.82,75.83 476.67,87.10 455.45,99.48L416.87,122.00L375.46,122.00C348.93,122.00 333.83,121.64 333.43,121.00C333.09,120.45 333.28,120.00 333.85,120.00C334.43,120.00 341.99,116.00 350.66,111.11C359.34,106.22 385.55,91.53 408.93,78.47C432.31,65.42 473.36,42.42 500.17,27.37C526.97,12.31 549.14,0.00 549.44,0.00C549.74,0.00 549.86,48.94 549.71,108.75C549.43,217.50 549.43,217.50 547.08,227.94C540.77,255.98 529.76,277.79 510.15,301.12C479.23,337.89 407.06,390.89 362.65,409.45C326.49,424.55 288.03,430.07 250.93,425.49Z"/>
+  <path d="M33.99,290.75C17.50,270.80 5.45,241.45 2.94,215.17C1.76,202.88 1.56,1.00 2.72,1.00C3.13,1.00 10.65,5.10 19.45,10.11C40.63,22.19 57.94,31.88 129.93,71.97C215.48,119.62 216.89,120.42 216.91,121.25C216.92,121.66 198.22,122.00 175.35,122.00L133.76,122.00L108.60,107.33C94.76,99.26 76.03,88.20 66.99,82.76C57.95,77.32 50.16,72.79 49.70,72.69C48.16,72.35 48.79,214.12 50.37,222.33C52.78,234.88 58.40,247.60 66.63,259.12C68.45,261.66 69.93,264.06 69.93,264.44C69.93,264.83 65.98,269.50 61.15,274.82C56.32,280.15 49.94,287.54 46.97,291.25C44.00,294.96 41.21,298.00 40.77,298.00C40.34,298.00 37.28,294.74 33.99,290.75Z"/></svg><svg class="pupil" viewBox="0 0 72.48 176.22" aria-hidden="true" focusable="false" fill="#F9090A" fill-rule="evenodd"><path d="M34.30,171.48C24.69,160.61 18.11,148.77 12.86,132.90C-0.00,94.02 6.18,56.38 31.74,17.78C35.36,12.31 38.33,7.47 38.33,7.03C38.33,-0.00 58.53,33.10 65.00,50.73C69.80,63.80 71.57,73.73 72.06,90.25C72.49,104.58 72.26,108.22 70.34,117.75C67.89,129.94 63.08,143.35 57.63,153.23C52.49,162.53 42.12,176.17 40.16,176.20C39.25,176.22 36.61,174.09 34.30,171.48Z"/></svg></span>
+      <svg class="wm" viewBox="0 0 1317.27 256.94" aria-hidden="true" focusable="false" fill="currentColor" fill-rule="evenodd"><path d="M12.14,200.86C12.14,162.94 12.47,144.88 13.17,145.12C13.73,145.30 26.53,155.35 41.61,167.45L69.03,189.44L69.34,202.44L69.64,215.44L88.14,215.44L106.64,215.44L106.91,194.38L107.18,173.32L90.07,159.38C80.66,151.71 69.67,142.74 65.64,139.44C61.62,136.14 47.97,125.12 35.30,114.94L12.27,96.44L12.20,57.03C12.14,17.62 12.14,17.62 8.34,12.53C6.25,9.73 3.52,5.98 2.27,4.19C-0.00,0.94 -0.00,0.94 82.07,0.94L164.14,0.94L164.14,52.50C164.14,111.64 167.16,107.29 140.81,86.08C133.02,79.81 122.25,71.35 116.89,67.27C107.14,59.87 107.14,59.87 107.14,51.88L107.14,43.90L88.39,44.17L69.64,44.44L69.39,62.94C69.26,73.11 69.48,81.90 69.89,82.47C70.30,83.03 83.46,94.04 99.14,106.92C114.82,119.81 135.85,137.11 145.89,145.38L164.14,160.41L164.14,200.56C164.14,240.71 164.14,240.71 161.65,242.34C160.28,243.24 155.57,246.89 151.19,250.46L143.23,256.94L77.68,256.94L12.14,256.94L12.14,200.86Z"/>
+  <path d="M192.14,137.28C192.14,17.62 192.14,17.62 186.83,10.53C183.91,6.63 181.18,2.88 180.77,2.19C180.17,1.19 196.40,0.94 260.58,0.94L341.14,0.94L341.14,51.94C341.14,79.99 340.87,102.94 340.53,102.94C340.20,102.94 336.08,99.90 331.37,96.19C326.67,92.48 320.75,87.83 318.23,85.87C281.45,57.25 284.69,60.47 284.14,52.08L283.64,44.44L265.89,44.17L248.14,43.89L248.14,73.92L248.14,103.94L264.52,103.94C277.63,103.94 281.14,104.23 282.10,105.40C282.77,106.20 289.59,111.67 297.26,117.56C304.93,123.46 310.85,128.62 310.42,129.03C309.99,129.44 303.12,134.53 295.14,140.33C280.64,150.89 280.64,150.89 264.39,150.91L248.14,150.94L248.14,183.46L248.14,215.99L265.89,215.71L283.64,215.44L283.93,206.23C284.21,197.02 284.21,197.02 304.43,182.15C315.54,173.97 328.35,164.69 332.89,161.53L341.14,155.77L341.14,206.36L341.14,256.94L266.64,256.94L192.14,256.94L192.14,137.28Z"/>
+  <path d="M369.14,137.41L369.14,17.89L363.14,10.02C359.84,5.69 357.14,1.88 357.14,1.55C357.14,1.21 394.04,0.94 439.14,0.94L521.14,0.94L521.14,51.94C521.14,79.99 520.79,102.94 520.36,102.94C519.93,102.94 514.58,99.00 508.47,94.19C502.36,89.38 489.90,79.67 480.79,72.63C464.22,59.81 464.22,59.81 463.93,52.13L463.64,44.44L445.88,44.17L428.11,43.89L428.38,73.67L428.64,103.44L444.43,103.72C460.22,103.99 460.22,103.99 467.43,109.79C471.40,112.99 478.35,118.41 482.89,121.85C487.43,125.29 491.14,128.41 491.14,128.78C491.14,129.15 490.13,130.09 488.89,130.85C487.65,131.62 480.95,136.45 474.01,141.59C461.37,150.94 461.37,150.94 444.15,150.94C428.85,150.94 426.99,151.12 427.53,152.52C427.87,153.39 428.14,168.02 428.14,185.02L428.14,215.94L446.14,215.94L464.14,215.94L464.14,206.56C464.14,197.42 464.21,197.12 466.89,195.39C470.01,193.36 481.47,184.93 504.43,167.75C513.11,161.25 520.42,155.94 520.68,155.94C520.93,155.94 521.14,178.66 521.14,206.44L521.14,256.94L445.14,256.94L369.14,256.94L369.14,137.41Z"/>
+  <path d="M548.14,137.33C548.14,17.73 548.14,17.73 545.31,14.08C534.37,0.00 532.85,0.94 566.50,0.94C596.95,0.94 596.95,0.94 599.66,5.69C601.16,8.30 604.06,13.14 606.11,16.44C615.40,31.37 648.73,87.75 656.21,101.18L661.64,110.93L661.90,55.93L662.16,0.94L689.65,0.94L717.14,0.94L717.14,128.94L717.14,256.94L689.64,256.94L662.14,256.94L662.14,238.81C662.14,220.69 662.14,220.69 648.97,195.06C641.73,180.97 630.75,160.18 624.58,148.87C618.40,137.56 611.39,124.51 608.99,119.87C604.64,111.44 604.64,111.44 604.38,184.19L604.13,256.94L576.13,256.94L548.14,256.94L548.14,137.33Z"/>
+  <path d="M790.15,151.19L790.18,45.44L767.66,45.17L745.14,44.90L745.14,30.92C745.14,16.95 745.14,16.95 740.34,10.19C737.70,6.48 735.20,2.88 734.78,2.19C734.18,1.19 750.80,0.94 816.58,0.94L899.14,0.94L899.14,22.44L899.14,43.94L886.39,44.10C879.38,44.19 867.79,44.38 860.64,44.51L847.64,44.76L847.39,150.85L847.13,256.94L818.63,256.94L790.12,256.94L790.15,151.19Z"/>
+  <path d="M929.14,137.83C929.14,18.73 929.14,18.73 926.33,15.08C924.79,13.08 921.83,9.08 919.75,6.19L915.97,0.94L986.44,0.94L1056.92,0.94L1068.28,10.71L1079.64,20.49L1079.64,58.96L1079.64,97.44L1055.14,115.74C1041.67,125.81 1030.64,134.57 1030.64,135.21C1030.64,135.85 1040.31,144.86 1052.14,155.23C1063.97,165.61 1075.10,175.42 1076.89,177.04C1080.14,179.99 1080.14,179.99 1080.14,218.46L1080.14,256.94L1050.89,256.94L1021.64,256.94L1021.95,222.54L1022.26,188.13L1010.58,178.29C1004.15,172.87 996.14,166.09 992.77,163.21C989.40,160.34 986.30,157.98 985.89,157.96C985.48,157.95 985.14,180.21 985.14,207.44L985.14,256.94L957.14,256.94L929.14,256.94L929.14,137.83Z"/>
+  <path d="M1099.14,256.03C1099.14,255.53 1101.20,249.64 1103.72,242.95C1110.36,225.28 1117.50,212.31 1153.41,152.59L1174.97,116.75L1163.92,99.59C1151.06,79.64 1139.39,60.88 1125.88,38.44C1115.10,20.53 1114.21,19.22 1105.33,8.54L1099.01,0.94L1136.83,1.00L1174.64,1.06L1190.64,33.49C1199.44,51.32 1206.89,65.92 1207.19,65.93C1208.04,65.95 1229.45,24.65 1234.65,12.94C1237.21,7.16 1239.64,2.10 1240.04,1.68C1240.44,1.26 1257.70,1.03 1278.40,1.18L1316.04,1.44L1308.09,10.87C1303.72,16.06 1294.20,29.78 1286.93,41.37C1279.66,52.96 1266.09,74.14 1256.77,88.44C1247.45,102.74 1239.63,115.20 1239.38,116.14C1239.14,117.07 1240.63,120.67 1242.71,124.14C1244.79,127.60 1251.53,138.76 1257.69,148.94C1263.85,159.12 1275.53,178.69 1283.64,192.44C1291.75,206.19 1300.37,220.68 1302.80,224.65C1306.63,230.88 1314.38,247.81 1316.56,254.69C1317.27,256.94 1317.27,256.94 1278.21,256.94L1239.14,256.94L1239.14,242.27C1239.14,227.60 1239.14,227.60 1228.01,205.52C1215.47,180.66 1208.24,166.86 1207.07,165.56C1206.63,165.07 1199.27,178.68 1190.71,195.80C1175.14,226.93 1175.14,226.93 1175.14,241.93L1175.14,256.94L1137.14,256.94C1114.98,256.94 1099.14,256.56 1099.14,256.03Z"/>
+  <path d="M1007.39,96.11L1022.14,86.49L1022.14,65.19L1022.14,43.89L1003.89,44.17L985.64,44.44L985.38,77.30C985.11,110.15 985.11,110.15 988.88,107.94C990.95,106.72 999.28,101.40 1007.39,96.11Z"/></svg>
+    </a>
+    <nav class="nav" aria-label="التنقل"><a href="#work">الشغل</a><a href="#services">الخدمات</a><a href="#process">إزاي بنشتغل</a><a href="#contact">كلمنا</a></nav>
+    <div class="hd-act">
+      <a class="lang" href="en.html" hreflang="en">EN</a>
+      <a class="btn" href="https://wa.me/201023981766" target="_blank" rel="noopener">كلمنا <span class="ar" aria-hidden="true">↗</span></a>
+      <button class="burger" aria-label="القائمة" aria-expanded="false" aria-controls="mnav"><span></span></button>
+    </div>
   </div>
 </header>
+<div class="mnav" id="mnav"><a href="#work">الشغل</a><a href="#services">الخدمات</a><a href="#process">إزاي بنشتغل</a><a href="#contact">كلمنا</a>
+  <div class="mm"><a class="btn" href="https://wa.me/201023981766" target="_blank" rel="noopener">واتساب</a>
+  <a class="btn ghost" href="en.html">EN</a></div>
+</div>
 
-<nav class="mobile-nav" id="mobileNav" aria-label="Seentrx">
-  <a href="#work" class="nav-link">الشغل</a><a href="#services" class="nav-link">الخدمات</a><a href="#process" class="nav-link">إزاي بنشتغل</a><a href="#contact" class="nav-link">كلمنا</a>
-  <a class="btn-wa" href="https://wa.me/201023981766" target="_blank" rel="noopener">واتساب</a>
-</nav>
-
-<main id="top">
-  <section class="hero">
-    <div class="wrap hero-inner">
-      <span class="kicker">وكالة إبداعية</span>
-      <h1><span>بنشوف اللي جاي،</span><span class="accent">ونعمله.</span></h1>
-      <p class="hero-sub">سينتريكس وكالة إبداعية بتعمل مواقع، هوية بصرية، ومحتوى بصري — من أول الفكرة لآخر تفصيلة.</p>
-      <div class="hero-cta">
-        <a class="btn-wa" href="#work">شوف شغلنا</a>
-        <a class="btn-ghost" href="https://wa.me/201023981766" target="_blank" rel="noopener">كلمنا على واتساب</a>
+<main id="main">
+<section class="hero">
+  <div class="grid-bg" aria-hidden="true"></div>
+  <div class="glow" aria-hidden="true"></div>
+  <div class="top">
+    <span class="eyebrow">وكالة إبداعية <span class="dot">●</span> متاحين لمشاريع جديدة</span>
+    <span class="eyebrow">الأسكندرية، مصر</span>
+  </div>
+  <div class="hero-in">
+    <h1><span class="ln"><span>بنشوف اللي جاي،</span></span><span class="ln"><span><em>ونعمله.</em></span></span></h1>
+    <div class="lede">
+      <p>سينتريكس وكالة إبداعية بتعمل مواقع، هوية بصرية، ومحتوى بصري — من أول الفكرة لآخر تفصيلة.</p>
+      <div class="cta">
+        <a class="btn" href="#work">شوف شغلنا <span class="ar" aria-hidden="true">↓</span></a>
+        <a class="btn ghost" href="https://wa.me/201023981766" target="_blank" rel="noopener">كلمنا على واتساب</a>
       </div>
     </div>
-    <div class="hero-mark" aria-hidden="true"><svg class="mark" viewBox="0 0 100 100" role="img" aria-label="">
-  <path class="mark-path" d="M74 26c-6-7.5-15-11.5-24-11.5-13 0-23 7.5-23 18.5 0 12 11.5 16.5 24 20.5 13.5 4 24 9 24 21.5 0 11.5-11 19-24.5 19-10.5 0-20.5-4.5-26-12"
-        fill="none" stroke="currentColor" stroke-width="8.5" stroke-linecap="round"/>
-  <circle class="mark-dot" cx="74" cy="26" r="7.5" fill="#E32B2D"/>
-</svg></div>
-    <span class="scroll-cue"><span></span>مرر</span>
-  </section>
+    <div class="scroll-hint"><i aria-hidden="true"></i><span>انزل</span></div>
+  </div>
+</section>
 
-  <div class="marquee" aria-hidden="true"><div class="marquee-track"><span>مواقع<i class="dot"></i></span><span>هوية بصرية<i class="dot"></i></span><span>سوشيال<i class="dot"></i></span><span>موشن<i class="dot"></i></span><span>إديت<i class="dot"></i></span><span>استراتيجية<i class="dot"></i></span><span>ظهور على جوجل<i class="dot"></i></span><span>مواقع<i class="dot"></i></span><span>هوية بصرية<i class="dot"></i></span><span>سوشيال<i class="dot"></i></span><span>موشن<i class="dot"></i></span><span>إديت<i class="dot"></i></span><span>استراتيجية<i class="dot"></i></span><span>ظهور على جوجل<i class="dot"></i></span></div></div>
+<div class="mq" aria-hidden="true"><div class="mq-in"><span>مواقع</span><span>هوية بصرية</span><span>سوشيال</span><span>موشن</span><span>إديت</span><span>استراتيجية</span><span>ظهور على جوجل</span><span>مواقع</span><span>هوية بصرية</span><span>سوشيال</span><span>موشن</span><span>إديت</span><span>استراتيجية</span><span>ظهور على جوجل</span></div></div>
 
-  <section class="work" id="work">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="kicker">الشغل</span>
-        <h2>شغل نزل واتشغّل فعلاً.</h2>
-        <p>دي مواقع عملاء اتبنت وطلعت على النت — اضغط على أي واحد يفتح الموقع الحقيقي.</p>
-      </div>
-      <div class="chips" role="group"><button class="chip is-active" data-filter="all">الكل</button><button class="chip" data-filter="web">مواقع</button><button class="chip" data-filter="store">متاجر</button><button class="chip" data-filter="folio">بورتفوليو</button></div>
-      <div class="work-grid" id="workGrid">
-        <article class="work-card reveal" data-tag="web">
-          <a class="work-frame" href="https://yen.theonlycompany.com" target="_blank" rel="noopener">
-            <span class="frame-bar"><i></i><i></i><i></i><span class="frame-url">yen.theonlycompany.com</span></span>
-            <span class="frame-shot"><img src="shot-yen.jpg" alt="YEN Media Production" loading="lazy" width="1280" height="800"></span>
-          </a>
-          <div class="work-meta">
-            <div>
-              <h3>YEN Media Production</h3>
-              <p class="work-kind">شركة إنتاج ميديا</p>
-            </div>
-            <a class="work-link" href="https://yen.theonlycompany.com" target="_blank" rel="noopener">افتح الموقع
-              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>
-            </a>
-          </div>
-          <p class="work-desc">موقع لشركة إنتاج ميديا، بهوية قوية وحركة وخطوط بتعكس شخصية الشركة.</p>
-        </article>
-        <article class="work-card reveal" data-tag="web">
-          <a class="work-frame" href="https://husseinnasef.github.io/hossam-law/" target="_blank" rel="noopener">
-            <span class="frame-bar"><i></i><i></i><i></i><span class="frame-url">husseinnasef.github.io/hossam-law</span></span>
-            <span class="frame-shot"><img src="shot-hossam.jpg" alt="مكتب المحامي محمد حسام الدين" loading="lazy" width="1280" height="800"></span>
-          </a>
-          <div class="work-meta">
-            <div>
-              <h3>مكتب المحامي محمد حسام الدين</h3>
-              <p class="work-kind">مكتب محاماة</p>
-            </div>
-            <a class="work-link" href="https://husseinnasef.github.io/hossam-law/" target="_blank" rel="noopener">افتح الموقع
-              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>
-            </a>
-          </div>
-          <p class="work-desc">موقع لمكتب محاماة، هادي وموثوق، أسود وذهبي، ومبني على المكتبة القانونية.</p>
-        </article>
-        <article class="work-card reveal" data-tag="web">
-          <a class="work-frame" href="https://mokaabat.gleeze.com" target="_blank" rel="noopener">
-            <span class="frame-bar"><i></i><i></i><i></i><span class="frame-url">mokaabat.gleeze.com</span></span>
-            <span class="frame-shot"><img src="shot-mokaabat.jpg" alt="مركز مكعبات للتدخل المبكر" loading="lazy" width="1280" height="800"></span>
-          </a>
-          <div class="work-meta">
-            <div>
-              <h3>مركز مكعبات للتدخل المبكر</h3>
-              <p class="work-kind">مركز تدخل مبكر</p>
-            </div>
-            <a class="work-link" href="https://mokaabat.gleeze.com" target="_blank" rel="noopener">افتح الموقع
-              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>
-            </a>
-          </div>
-          <p class="work-desc">موقع لمركز تدخل مبكر، بيشرح الخدمات والفريق بشكل واضح ومطمّن للأهل.</p>
-        </article>
-        <article class="work-card reveal" data-tag="store">
-          <a class="work-frame" href="https://husseinnasef.github.io/shein-by-brillique/" target="_blank" rel="noopener">
-            <span class="frame-bar"><i></i><i></i><i></i><span class="frame-url">husseinnasef.github.io/shein-by-brillique</span></span>
-            <span class="frame-shot"><img src="shot-brillique.jpg" alt="Brillique" loading="lazy" width="1280" height="800"></span>
-          </a>
-          <div class="work-meta">
-            <div>
-              <h3>Brillique</h3>
-              <p class="work-kind">متجر ملابس وإكسسوارات</p>
-            </div>
-            <a class="work-link" href="https://husseinnasef.github.io/shein-by-brillique/" target="_blank" rel="noopener">افتح الموقع
-              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>
-            </a>
-          </div>
-          <p class="work-desc">متجر أونلاين بكتالوج كامل وفلاتر بتشتغل فعلاً، وطلب عبر واتساب.</p>
-        </article>
-        <article class="work-card reveal" data-tag="web">
-          <a class="work-frame" href="https://dr.abdelrhman.alroukh.badrodent.com" target="_blank" rel="noopener">
-            <span class="frame-bar"><i></i><i></i><i></i><span class="frame-url">dr.abdelrhman.alroukh.badrodent.com</span></span>
-            <span class="frame-shot"><img src="shot-roukh.jpg" alt="د. عبدالرحمن سعيد الرُخ" loading="lazy" width="1280" height="800"></span>
-          </a>
-          <div class="work-meta">
-            <div>
-              <h3>د. عبدالرحمن سعيد الرُخ</h3>
-              <p class="work-kind">عيادة أسنان</p>
-            </div>
-            <a class="work-link" href="https://dr.abdelrhman.alroukh.badrodent.com" target="_blank" rel="noopener">افتح الموقع
-              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>
-            </a>
-          </div>
-          <p class="work-desc">موقع لعيادة أسنان بالعربي والإنجليزي، بالخدمات والحجز والتواصل.</p>
-        </article>
-        <article class="work-card reveal" data-tag="folio">
-          <a class="work-frame" href="https://yomna.ayman.lecreativity.com" target="_blank" rel="noopener">
-            <span class="frame-bar"><i></i><i></i><i></i><span class="frame-url">yomna.ayman.lecreativity.com</span></span>
-            <span class="frame-shot"><img src="shot-yomna.jpg" alt="Yomna Ayman" loading="lazy" width="1280" height="800"></span>
-          </a>
-          <div class="work-meta">
-            <div>
-              <h3>Yomna Ayman</h3>
-              <p class="work-kind">بورتفوليو UGC وموديل وفويس أوفر</p>
-            </div>
-            <a class="work-link" href="https://yomna.ayman.lecreativity.com" target="_blank" rel="noopener">افتح الموقع
-              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>
-            </a>
-          </div>
-          <p class="work-desc">بورتفوليو شخصي بيعرض الشغل في عارض واحد، بهوية جريئة وحركة مستمرة.</p>
-        </article>
-        <article class="work-card reveal" data-tag="web">
-          <a class="work-frame" href="https://nature.decor.spottt.com" target="_blank" rel="noopener">
-            <span class="frame-bar"><i></i><i></i><i></i><span class="frame-url">nature.decor.spottt.com</span></span>
-            <span class="frame-shot"><img src="shot-nature.jpg" alt="Nature for Decoration" loading="lazy" width="1280" height="800"></span>
-          </a>
-          <div class="work-meta">
-            <div>
-              <h3>Nature for Decoration</h3>
-              <p class="work-kind">ديكور طبيعي وجرين وول</p>
-            </div>
-            <a class="work-link" href="https://nature.decor.spottt.com" target="_blank" rel="noopener">افتح الموقع
-              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>
-            </a>
-          </div>
-          <p class="work-desc">موقع لشركة ديكور طبيعي، بالمعرض والخدمات والتواصل المباشر.</p>
-        </article>
-        <article class="work-card reveal" data-tag="web">
-          <a class="work-frame" href="https://start.mind.ltlegl.com" target="_blank" rel="noopener">
-            <span class="frame-bar"><i></i><i></i><i></i><span class="frame-url">start.mind.ltlegl.com</span></span>
-            <span class="frame-shot"><img src="shot-startmind.jpg" alt="Start Mind" loading="lazy" width="1280" height="800"></span>
-          </a>
-          <div class="work-meta">
-            <div>
-              <h3>Start Mind</h3>
-              <p class="work-kind">منصة تعليمية</p>
-            </div>
-            <a class="work-link" href="https://start.mind.ltlegl.com" target="_blank" rel="noopener">افتح الموقع
-              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>
-            </a>
-          </div>
-          <p class="work-desc">منصة تعليمية بمحتوى منظم ومسارات واضحة للطالب والمدرس.</p>
-        </article></div>
+<section class="sec" id="work">
+  <div class="wrap">
+    <div class="sec-hd rv">
+      <div><span class="eyebrow">الشغل <span class="dot">●</span></span>
+        <h2>شغل نزل واتشغّل فعلاً.</h2></div>
+      <p>دي مواقع عملاء اتبنت وطلعت على النت — اضغط على أي واحد يفتح الموقع الحقيقي.</p>
     </div>
-  </section>
+    <div class="filters rv" role="group" aria-label="تصفية الشغل"><button class="chip" data-f="all" aria-pressed="true">الكل</button><button class="chip" data-f="web" aria-pressed="false">مواقع</button><button class="chip" data-f="store" aria-pressed="false">متاجر</button><button class="chip" data-f="folio" aria-pressed="false">بورتفوليو</button></div>
+    <div class="work" style="margin-top:clamp(20px,3vw,36px)"><a class="card" href="https://yen.theonlycompany.com" target="_blank" rel="noopener" data-tag="web"
+        data-title="YEN Media Production" data-kind="شركة إنتاج ميديا" data-desc="موقع لشركة إنتاج ميديا، بهوية قوية وحركة وخطوط بتعكس شخصية الشركة."
+        data-url="https://yen.theonlycompany.com" data-desktop="shots/yen-d.jpg" data-mobile="shots/yen-m.jpg" data-open-label="افتح الموقع"
+        aria-label="YEN Media Production">
+        <div class="frame"><img src="shots/yen-d.jpg" alt="YEN Media Production" width="1440" height="900" loading="eager" decoding="async">
+          <span class="open">افتح الموقع <span aria-hidden="true">↗</span></span></div>
+        <div class="meta"><div><h3>YEN Media Production</h3><div class="kind">شركة إنتاج ميديا</div></div><span class="no">٠١</span></div>
+      </a><a class="card" href="https://husseinnasef.github.io/hossam-law/" target="_blank" rel="noopener" data-tag="web"
+        data-title="مكتب المحامي محمد حسام الدين" data-kind="مكتب محاماة" data-desc="موقع لمكتب محاماة، هادي وموثوق، أسود وذهبي، ومبني على المكتبة القانونية."
+        data-url="https://husseinnasef.github.io/hossam-law/" data-desktop="shots/hossam-d.jpg" data-mobile="shots/hossam-m.jpg" data-open-label="افتح الموقع"
+        aria-label="مكتب المحامي محمد حسام الدين">
+        <div class="frame"><img src="shots/hossam-d.jpg" alt="مكتب المحامي محمد حسام الدين" width="1440" height="900" loading="eager" decoding="async">
+          <span class="open">افتح الموقع <span aria-hidden="true">↗</span></span></div>
+        <div class="meta"><div><h3>مكتب المحامي محمد حسام الدين</h3><div class="kind">مكتب محاماة</div></div><span class="no">٠٢</span></div>
+      </a><a class="card" href="https://mokaabat.gleeze.com" target="_blank" rel="noopener" data-tag="web"
+        data-title="مركز مكعبات للتدخل المبكر" data-kind="مركز تدخل مبكر" data-desc="موقع لمركز تدخل مبكر، بيشرح الخدمات والفريق بشكل واضح ومطمّن للأهل."
+        data-url="https://mokaabat.gleeze.com" data-desktop="shots/mokaabat-d.jpg" data-mobile="shots/mokaabat-m.jpg" data-open-label="افتح الموقع"
+        aria-label="مركز مكعبات للتدخل المبكر">
+        <div class="frame"><img src="shots/mokaabat-d.jpg" alt="مركز مكعبات للتدخل المبكر" width="1440" height="900" loading="lazy" decoding="async">
+          <span class="open">افتح الموقع <span aria-hidden="true">↗</span></span></div>
+        <div class="meta"><div><h3>مركز مكعبات للتدخل المبكر</h3><div class="kind">مركز تدخل مبكر</div></div><span class="no">٠٣</span></div>
+      </a><a class="card" href="https://husseinnasef.github.io/shein-by-brillique/" target="_blank" rel="noopener" data-tag="store"
+        data-title="Brillique" data-kind="متجر ملابس وإكسسوارات" data-desc="متجر أونلاين بكتالوج كامل وفلاتر بتشتغل فعلاً، وطلب عبر واتساب."
+        data-url="https://husseinnasef.github.io/shein-by-brillique/" data-desktop="shots/brillique-d.jpg" data-mobile="shots/brillique-m.jpg" data-open-label="افتح الموقع"
+        aria-label="Brillique">
+        <div class="frame"><img src="shots/brillique-d.jpg" alt="Brillique" width="1440" height="900" loading="lazy" decoding="async">
+          <span class="open">افتح الموقع <span aria-hidden="true">↗</span></span></div>
+        <div class="meta"><div><h3>Brillique</h3><div class="kind">متجر ملابس وإكسسوارات</div></div><span class="no">٠٤</span></div>
+      </a><a class="card" href="https://dr.abdelrhman.alroukh.badrodent.com" target="_blank" rel="noopener" data-tag="web"
+        data-title="د. عبدالرحمن سعيد الرُخ" data-kind="عيادة أسنان" data-desc="موقع لعيادة أسنان بالعربي والإنجليزي، بالخدمات والحجز والتواصل."
+        data-url="https://dr.abdelrhman.alroukh.badrodent.com" data-desktop="shots/roukh-d.jpg" data-mobile="shots/roukh-m.jpg" data-open-label="افتح الموقع"
+        aria-label="د. عبدالرحمن سعيد الرُخ">
+        <div class="frame"><img src="shots/roukh-d.jpg" alt="د. عبدالرحمن سعيد الرُخ" width="1440" height="900" loading="lazy" decoding="async">
+          <span class="open">افتح الموقع <span aria-hidden="true">↗</span></span></div>
+        <div class="meta"><div><h3>د. عبدالرحمن سعيد الرُخ</h3><div class="kind">عيادة أسنان</div></div><span class="no">٠٥</span></div>
+      </a><a class="card" href="https://yomna.ayman.lecreativity.com" target="_blank" rel="noopener" data-tag="folio"
+        data-title="Yomna Ayman" data-kind="بورتفوليو UGC وموديل وفويس أوفر" data-desc="بورتفوليو شخصي بيعرض الشغل في عارض واحد، بهوية جريئة وحركة مستمرة."
+        data-url="https://yomna.ayman.lecreativity.com" data-desktop="shots/yomna-d.jpg" data-mobile="shots/yomna-m.jpg" data-open-label="افتح الموقع"
+        aria-label="Yomna Ayman">
+        <div class="frame"><img src="shots/yomna-d.jpg" alt="Yomna Ayman" width="1440" height="900" loading="lazy" decoding="async">
+          <span class="open">افتح الموقع <span aria-hidden="true">↗</span></span></div>
+        <div class="meta"><div><h3>Yomna Ayman</h3><div class="kind">بورتفوليو UGC وموديل وفويس أوفر</div></div><span class="no">٠٦</span></div>
+      </a><a class="card" href="https://nature.decor.spottt.com" target="_blank" rel="noopener" data-tag="web"
+        data-title="Nature for Decoration" data-kind="ديكور طبيعي وجرين وول" data-desc="موقع لشركة ديكور طبيعي، بالمعرض والخدمات والتواصل المباشر."
+        data-url="https://nature.decor.spottt.com" data-desktop="shots/nature-d.jpg" data-mobile="shots/nature-m.jpg" data-open-label="افتح الموقع"
+        aria-label="Nature for Decoration">
+        <div class="frame"><img src="shots/nature-d.jpg" alt="Nature for Decoration" width="1440" height="900" loading="lazy" decoding="async">
+          <span class="open">افتح الموقع <span aria-hidden="true">↗</span></span></div>
+        <div class="meta"><div><h3>Nature for Decoration</h3><div class="kind">ديكور طبيعي وجرين وول</div></div><span class="no">٠٧</span></div>
+      </a><a class="card" href="https://start.mind.ltlegl.com" target="_blank" rel="noopener" data-tag="web"
+        data-title="Start Mind" data-kind="منصة تعليمية" data-desc="منصة تعليمية بمحتوى منظم ومسارات واضحة للطالب والمدرس."
+        data-url="https://start.mind.ltlegl.com" data-desktop="shots/startmind-d.jpg" data-mobile="shots/startmind-m.jpg" data-open-label="افتح الموقع"
+        aria-label="Start Mind">
+        <div class="frame"><img src="shots/startmind-d.jpg" alt="Start Mind" width="1440" height="900" loading="lazy" decoding="async">
+          <span class="open">افتح الموقع <span aria-hidden="true">↗</span></span></div>
+        <div class="meta"><div><h3>Start Mind</h3><div class="kind">منصة تعليمية</div></div><span class="no">٠٨</span></div>
+      </a></div>
+  </div>
+</section>
 
-  <section class="services" id="services">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="kicker">الخدمات</span>
-        <h2>اللي بنعمله.</h2>
-      </div>
-      <div class="service-grid">
-        <article class="service reveal">
-          <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6.5A2.5 2.5 0 0 1 5.5 4h13A2.5 2.5 0 0 1 21 6.5v9A2.5 2.5 0 0 1 18.5 18h-13A2.5 2.5 0 0 1 3 15.5v-9Z"/><path d="M3 8h18"/><circle cx="6" cy="6.2" r=".6"/></svg></div>
-          <h3>مواقع إلكترونية</h3>
-          <p>موقع سريع، متجاوب، ومظبوط على الموبايل والكمبيوتر — ومكتوب فيه اللي بيخلي الزائر يكلمك.</p>
-        </article>
-        <article class="service reveal">
-          <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v17M3.5 12h17"/></svg></div>
-          <h3>هوية بصرية</h3>
-          <p>لوجو، ألوان، خطوط، ونظام كامل يمشي على كل حاجة بتطلع من البراند.</p>
-        </article>
-        <article class="service reveal">
-          <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4h11A2.5 2.5 0 0 1 20 6.5v7A2.5 2.5 0 0 1 17.5 16H10l-4.5 4v-4A2.5 2.5 0 0 1 3.5 13.5v-7Z"/></svg></div>
-          <h3>محتوى سوشيال</h3>
-          <p>محتوى بيتعمل عشان يتشاف ويتفاعل معاه، مش مجرد بوستات بتتنسي.</p>
-        </article>
-        <article class="service reveal">
-          <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4.5v15l13-7.5-13-7.5Z"/></svg></div>
-          <h3>موشن وإديت</h3>
-          <p>فيديوهات وموشن جرافيك بإيقاع وحس، من السكريبت للتسليم.</p>
-        </article>
-        <article class="service reveal">
-          <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="1"/></svg></div>
-          <h3>استراتيجية وحملات</h3>
-          <p>خطة واضحة وفكرة تقدر تنفذها، بدل ما تجرب وتصرف على الفاضي.</p>
-        </article>
-        <article class="service reveal">
-          <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></div>
-          <h3>ظهور على جوجل</h3>
-          <p>موقعك يظهر لمن بيدور على اللي بتقدمه، بأساس تقني سليم.</p>
-        </article></div>
-    </div>
-  </section>
-
-  <section class="process" id="process">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="kicker">إزاي بنشتغل</span>
-        <h2>أربع خطوات، مفيش لف ودوران.</h2>
-      </div>
-      <div class="step-grid">
-        <article class="step reveal">
-          <span class="step-num">01</span>
-          <h3>نفهم</h3>
-          <p>بنسمع، بنسأل، وبنفهم الجمهور والمنافسين قبل أي حاجة.</p>
-        </article>
-        <article class="step reveal">
-          <span class="step-num">02</span>
-          <h3>نفكر</h3>
-          <p>فكرة واستراتيجية قبل أول تصميم.</p>
-        </article>
-        <article class="step reveal">
-          <span class="step-num">03</span>
-          <h3>نصمم</h3>
-          <p>تنفيذ بصري كامل، ومراجعة لحد ما يبقى صح.</p>
-        </article>
-        <article class="step reveal">
-          <span class="step-num">04</span>
-          <h3>نطلق</h3>
-          <p>بنرفع، بنختبر على أجهزة حقيقية، وبنظبط بعد الإطلاق.</p>
-        </article></div>
-    </div>
-  </section>
-
-  <section class="contact" id="contact">
-    <div class="wrap contact-inner">
-      <div>
-        <span class="kicker">كلمنا</span>
-        <h2>عندك مشروع؟ يلا نبدأ.</h2>
-        <p>ابعتلنا على واتساب أو إيميل، وقولنا على فكرتك في سطرين.</p>
-      </div>
-      <div class="contact-links">
-        <a class="contact-link" href="https://wa.me/201023981766" target="_blank" rel="noopener">
-          <span class="cl-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.5a8 8 0 0 1-11.6 7.1L4 20l1.4-4.3A8 8 0 1 1 20 11.5Z"/></svg><span>واتساب</span></span>
-          <span class="cl-val">+20 102 398 1766</span>
-        </a>
-        <a class="contact-link" href="mailto:seentrx@gmail.com">
-          <span class="cl-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6 8.5-6"/></svg><span>إيميل</span></span>
-          <span class="cl-val">seentrx@gmail.com</span>
-        </a>
-        <a class="contact-link" href="https://www.facebook.com/seentrx" target="_blank" rel="noopener">
-          <span class="cl-left"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-8h2.7l.4-3h-3.1V8.1c0-.9.2-1.5 1.5-1.5h1.7V3.9c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3V10H7.3v3h2.7v8h3.5Z"/></svg><span>فيسبوك</span></span>
-          <span class="cl-val">@seentrx</span>
-        </a>
-        <a class="contact-link" href="https://www.instagram.com/seentrx/" target="_blank" rel="noopener">
-          <span class="cl-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r="1" fill="currentColor" stroke="none"/></svg><span>إنستجرام</span></span>
-          <span class="cl-val">@seentrx</span>
-        </a>
+<section class="statement">
+  <div class="wrap row">
+    <div>
+      <span class="eyebrow">فكرتنا <span class="dot">●</span></span>
+      <p class="q" style="margin-top:16px">الشغل الحلو مش اللي شكله حلو بس — ده اللي بيخلي العميل يكلمك.</p>
+      <div class="side" style="margin-top:26px">
+        <p style="margin:0">بنسأل الأول، بعدين بنصمم. كل حاجة في الموقع ليها سبب: الكلمة، الحركة، الصورة، واللينك اللي بيودّي لفين.</p>
+        <dl>
+          <dt>بنعمل</dt><dd>مواقع، هويات، ومحتوى بصري</dd>
+          <dt>بنسلّم</dt><dd>موقع شغال على لينك حقيقي</dd>
+        </dl>
       </div>
     </div>
-  </section>
+    <div class="tag"><svg class="" viewBox="0 0 1339.48 212.99" aria-hidden="true" focusable="false" fill="#F9090A" fill-rule="evenodd"><path d="M952.26,209.26C947.44,206.62 946.48,201.09 949.22,191.84C953.75,176.61 979.76,134.48 996.72,114.91C1008.59,101.22 1012.16,96.20 1022.01,79.41C1039.11,50.23 1046.38,35.01 1045.28,30.65C1044.53,27.64 1042.10,28.05 1029.02,33.39C1011.16,40.68 989.91,56.11 969.20,76.84C957.78,88.27 945.76,102.80 945.76,105.18C945.76,107.18 942.65,109.41 939.84,109.41C936.25,109.41 933.71,106.53 933.10,101.74C932.48,96.87 937.19,89.95 951.79,74.28C975.52,48.81 1007.80,26.27 1031.26,18.79C1040.67,15.80 1046.35,16.10 1051.28,19.86C1064.03,29.58 1058.22,51.11 1030.14,98.19C1028.62,100.75 1028.69,100.73 1031.39,97.81C1032.97,96.11 1041.23,86.67 1049.76,76.84C1083.77,37.62 1099.85,25.28 1110.08,30.53C1117.86,34.53 1120.93,42.59 1118.85,53.59C1115.31,72.34 1107.02,94.45 1087.98,135.91C1078.80,155.91 1075.05,164.55 1070.61,175.91C1068.46,181.41 1065.76,186.70 1064.62,187.66C1060.16,191.41 1053.77,189.01 1051.73,182.82C1050.13,177.97 1050.94,174.74 1056.71,162.96C1066.06,143.88 1078.11,117.65 1089.11,92.40C1098.64,70.52 1107.35,41.41 1104.37,41.41C1100.79,41.41 1088.57,49.52 1080.43,57.30C1070.36,66.91 1048.78,92.55 1025.23,122.88C1018.36,131.73 1001.06,155.91 985.06,179.05C965.98,206.64 959.09,212.99 952.26,209.26Z"/>
+  <path d="M1124.37,205.83C1122.93,202.08 1124.06,199.41 1130.19,192.03C1143.87,175.57 1165.87,151.23 1180.90,135.91C1196.60,119.91 1196.60,119.91 1194.35,114.41C1189.29,102.01 1186.37,90.55 1187.59,87.89C1189.89,82.83 1198.14,82.29 1201.23,87.00C1202.11,88.35 1203.96,93.39 1205.33,98.19C1206.70,102.98 1208.03,107.51 1208.29,108.24C1208.61,109.16 1210.11,108.38 1213.13,105.74C1250.66,72.91 1252.74,71.56 1257.72,76.87C1259.83,79.11 1259.92,79.61 1258.74,82.45C1258.03,84.16 1256.28,86.31 1254.86,87.21C1250.98,89.67 1215.11,117.28 1213.90,118.74C1211.03,122.20 1229.16,153.41 1234.05,153.41C1236.07,153.41 1237.76,155.56 1237.76,158.13C1237.76,161.68 1233.83,163.07 1228.51,161.39C1219.87,158.66 1212.92,151.79 1204.99,138.16C1202.52,133.90 1200.21,130.41 1199.86,130.41C1199.52,130.41 1191.53,138.17 1182.11,147.66C1157.54,172.41 1133.76,199.44 1133.76,202.62C1133.76,206.48 1125.68,209.25 1124.37,205.83Z"/>
+  <path d="M454.14,196.50C448.33,192.96 447.45,185.67 450.85,169.10C456.32,142.43 480.04,81.75 500.55,41.97C503.20,36.84 505.07,31.90 504.95,30.38C504.72,27.28 513.20,13.90 517.91,9.93C522.44,6.13 528.40,7.13 530.65,12.07C532.90,17.00 531.93,19.89 522.87,35.15C515.19,48.07 498.39,82.95 488.30,106.91C479.70,127.32 466.54,165.48 465.32,173.51C464.65,177.91 464.65,177.91 467.47,174.91C470.42,171.77 477.04,161.32 500.77,122.41C517.12,95.58 530.05,76.32 534.85,71.63C538.72,67.85 542.31,67.48 546.13,70.48C550.10,73.61 549.58,77.17 541.82,100.26C533.70,124.44 528.82,143.11 528.06,152.91C527.58,159.09 527.69,159.73 528.99,158.41C530.35,157.03 539.05,142.80 549.77,124.41C582.00,69.13 616.82,16.22 627.59,6.16C633.13,0.98 633.90,0.67 635.75,2.90C637.66,5.19 636.40,8.14 629.12,18.42C616.01,36.92 598.15,65.31 582.24,92.91C579.39,97.86 574.60,106.19 571.59,111.41C568.58,116.63 560.38,131.04 553.36,143.43C546.35,155.82 539.03,168.12 537.11,170.77C530.65,179.67 520.23,181.63 514.96,174.94C510.16,168.84 509.67,152.43 513.81,136.22C516.62,125.18 520.58,111.53 521.40,110.08C521.85,109.28 521.71,109.23 520.96,109.91C520.36,110.46 514.01,121.15 506.85,133.67C476.66,186.47 472.96,192.08 465.62,196.31C461.12,198.91 458.17,198.96 454.14,196.50Z"/>
+  <path d="M31.57,193.01C19.40,189.47 10.26,182.12 7.53,173.67C0.00,150.34 33.14,123.35 95.76,101.84C107.48,97.81 108.08,97.48 105.44,96.48C103.89,95.89 102.45,95.41 102.23,95.41C100.06,95.41 77.67,83.37 73.45,79.93C58.64,67.87 60.54,51.80 78.49,37.35C92.03,26.46 109.51,19.42 124.91,18.66C144.51,17.69 155.68,26.04 155.74,41.69C155.80,58.79 142.49,76.40 135.41,68.58C133.05,65.97 133.36,62.77 136.65,55.81C140.46,47.76 141.16,44.15 139.76,39.90C138.25,35.34 134.46,33.41 127.02,33.41C111.51,33.41 87.53,45.22 82.23,55.47C77.16,65.28 82.91,70.42 113.76,83.61C120.08,86.32 126.79,89.43 128.65,90.52C130.52,91.62 132.76,92.24 133.63,91.91C135.68,91.12 161.01,88.43 166.51,88.42C170.37,88.41 170.76,88.64 170.76,90.89C170.76,93.71 170.51,93.80 157.76,95.38C153.08,95.95 147.52,96.91 145.40,97.50C141.54,98.57 141.54,98.57 147.09,103.51C170.74,124.60 156.28,154.92 112.26,176.49C99.45,182.77 83.59,188.37 69.76,191.49C58.54,194.03 37.88,194.85 31.57,193.01Z"/>
+  <path d="M67.26,171.79C82.49,168.46 92.25,165.12 106.35,158.43C126.11,149.06 137.88,139.92 141.91,130.81C143.80,126.53 143.81,126.12 142.23,121.98C140.20,116.66 135.30,111.79 126.84,106.67C120.43,102.79 120.43,102.79 110.41,105.60C87.87,111.93 65.84,121.80 48.50,133.34C26.74,147.82 15.14,162.17 19.57,169.13C21.74,172.55 38.33,175.53 50.26,174.64C53.56,174.40 61.21,173.11 67.26,171.79Z"/>
+  <path d="M824.59,166.88C823.09,166.07 821.43,163.93 820.79,162.01C818.10,153.85 826.09,145.31 845.26,135.86C852.41,132.34 857.77,129.44 857.17,129.43C854.17,129.37 843.72,121.26 841.81,117.50C839.10,112.20 839.20,110.84 842.87,103.51C847.57,94.10 861.08,84.44 869.59,84.42C874.22,84.41 878.76,89.00 878.76,93.70C878.76,100.38 871.59,105.57 870.17,99.91C869.83,98.53 868.98,97.41 868.30,97.41C866.48,97.41 858.38,103.81 856.43,106.79C853.15,111.80 854.11,114.01 861.68,118.86C865.48,121.30 868.97,123.95 869.43,124.77C870.29,126.30 873.85,125.53 895.07,119.23C898.82,118.11 902.18,117.50 902.54,117.86C904.69,120.01 896.31,125.65 882.26,131.51C873.26,135.27 873.26,135.27 872.71,139.59C872.40,141.97 871.43,145.27 870.55,146.92C868.64,150.53 859.70,159.10 854.61,162.22C845.35,167.88 830.64,170.17 824.59,166.88Z"/>
+  <path d="M567.76,162.41C564.09,158.74 565.12,154.53 573.95,137.08C578.45,128.19 584.02,117.76 586.33,113.91C588.64,110.06 591.28,105.11 592.20,102.91C595.40,95.21 611.66,67.71 620.48,55.05C639.32,28.03 647.96,16.76 658.04,6.08C663.77,-0.00 669.76,1.45 669.76,8.91C669.76,12.43 668.80,14.07 659.49,26.37C645.98,44.25 619.16,85.47 599.95,117.91C599.62,118.46 604.28,114.33 610.31,108.73C631.26,89.26 638.45,85.36 645.19,89.77C650.97,93.56 649.92,100.02 641.17,114.63C633.09,128.13 629.30,136.35 630.58,137.63C632.87,139.92 662.77,121.20 664.86,116.17C668.11,108.32 687.08,92.71 698.14,88.79C705.88,86.04 716.05,88.34 718.79,93.47C719.87,95.49 719.92,95.48 721.90,92.96C724.40,89.78 726.77,89.72 729.65,92.79C732.72,96.06 732.63,100.40 729.41,104.62C724.48,111.09 714.76,131.17 714.76,134.90C714.76,137.26 715.22,138.41 716.18,138.41C719.09,138.41 726.78,134.39 737.85,127.10C750.28,118.90 753.76,116.04 753.76,114.01C753.76,111.15 769.60,81.03 778.96,66.09L783.95,58.14L775.60,58.85C771.01,59.25 765.06,59.99 762.37,60.49C759.69,61.00 754.68,61.41 751.24,61.41C745.56,61.41 744.83,61.17 743.23,58.72C740.82,55.04 742.82,51.31 747.78,50.22C753.82,48.91 777.68,46.41 784.26,46.41C790.57,46.41 790.57,46.41 796.91,38.25C805.54,27.16 806.34,26.41 809.59,26.41C812.95,26.41 816.76,30.06 816.76,33.28C816.76,34.52 815.60,37.59 814.19,40.12C811.63,44.72 811.63,44.72 837.94,44.04C858.47,43.51 866.84,43.68 875.98,44.83C888.38,46.39 890.13,46.96 893.20,50.35C894.95,52.27 894.98,52.62 893.56,54.04C892.17,55.43 890.77,55.45 880.63,54.25C863.34,52.21 811.22,53.38 804.50,55.96C802.67,56.66 790.19,75.73 780.77,92.21C771.17,109.01 764.69,123.25 762.34,132.70C760.48,140.16 760.91,143.41 763.75,143.41C768.54,143.41 783.69,133.52 802.35,118.22C810.00,111.95 810.76,111.57 810.76,114.02C810.76,116.25 805.89,122.31 795.30,133.26C779.73,149.37 770.51,155.36 761.26,155.37C754.56,155.38 751.69,153.76 749.01,148.44C746.62,143.71 746.21,138.47 747.73,131.94C748.24,129.75 748.50,127.82 748.32,127.64C748.14,127.46 745.35,129.62 742.13,132.46C733.19,140.29 722.76,147.33 718.30,148.53C706.88,151.61 698.39,144.41 700.18,133.18C700.82,129.16 700.82,129.16 693.72,135.74C683.24,145.45 678.35,148.41 672.84,148.41C664.66,148.40 659.07,143.38 658.62,135.66C658.48,133.32 658.09,131.41 657.75,131.41C657.41,131.41 655.81,132.81 654.20,134.51C650.23,138.70 640.04,145.93 634.66,148.37C620.89,154.62 610.39,145.75 615.20,131.93C616.16,129.17 620.26,121.40 624.32,114.66C628.37,107.92 631.29,102.41 630.81,102.41C629.25,102.41 613.80,117.53 606.32,126.36C602.33,131.06 594.46,140.98 588.83,148.41C583.20,155.84 577.61,162.46 576.42,163.12C573.21,164.93 570.01,164.66 567.76,162.41Z"/>
+  <path d="M845.39,152.29C850.90,149.71 859.66,141.97 858.44,140.76C857.15,139.47 832.76,153.41 832.76,155.43C832.76,156.90 838.70,155.42 845.39,152.29Z"/>
+  <path d="M1119.44,154.39C1111.99,152.16 1106.14,144.45 1105.08,135.45C1103.79,124.59 1111.93,108.10 1124.41,96.26C1130.19,90.78 1139.07,85.53 1144.80,84.21C1157.09,81.38 1167.33,89.22 1165.32,99.93C1163.22,111.13 1140.69,126.18 1127.41,125.24C1122.86,124.92 1120.85,127.48 1120.80,133.71C1120.76,137.89 1124.23,142.42 1127.46,142.40C1137.00,142.34 1159.77,130.88 1178.59,116.69C1186.65,110.61 1188.76,109.85 1188.76,113.04C1188.76,115.26 1164.21,139.41 1157.53,143.76C1142.00,153.87 1129.42,157.39 1119.44,154.39Z"/>
+  <path d="M1317.68,153.55C1315.82,152.04 1315.38,150.70 1315.38,146.59C1315.38,138.48 1320.70,134.10 1327.23,136.83C1331.57,138.65 1333.13,141.63 1332.43,146.80C1331.43,154.30 1323.23,158.04 1317.68,153.55Z"/>
+  <path d="M1254.02,152.77C1245.52,148.58 1243.73,135.40 1249.49,119.41C1254.43,105.68 1264.69,83.84 1272.88,69.63C1276.18,63.89 1278.62,58.93 1278.29,58.61C1277.96,58.28 1270.86,58.53 1262.51,59.17C1245.69,60.45 1243.72,59.96 1243.79,54.51C1243.85,49.93 1246.20,48.02 1252.02,47.82C1254.90,47.72 1263.88,47.29 1271.97,46.87C1288.17,46.02 1286.66,46.97 1296.73,31.31C1301.32,24.18 1308.80,23.88 1311.20,30.73C1312.02,33.04 1311.65,34.46 1308.92,39.42C1305.13,46.31 1304.56,45.83 1317.76,46.88C1335.67,48.31 1339.48,49.38 1338.23,52.62C1337.62,54.21 1335.29,54.49 1309.26,56.01C1298.26,56.65 1298.26,56.65 1292.57,65.78C1284.12,79.35 1270.35,106.56 1265.91,118.45C1260.26,133.60 1259.40,142.44 1263.58,142.39C1268.44,142.32 1286.08,130.67 1301.26,117.49C1305.11,114.15 1308.60,111.42 1309.01,111.41C1311.10,111.40 1309.21,115.65 1304.51,121.50C1293.78,134.86 1291.09,137.73 1283.76,143.66C1271.17,153.84 1261.94,156.67 1254.02,152.77Z"/>
+  <path d="M366.87,151.01C358.80,146.54 359.85,137.07 371.04,113.41C372.99,109.29 374.41,105.73 374.20,105.52C373.73,105.04 366.92,110.61 360.70,116.55C353.51,123.43 347.29,130.87 342.20,138.69C335.57,148.88 333.00,151.41 329.30,151.41C322.06,151.41 319.49,145.72 322.85,137.14C328.37,123.08 346.37,90.29 351.86,84.32C355.91,79.91 360.27,79.10 363.11,82.24C365.67,85.08 365.10,89.43 361.43,94.92C359.59,97.67 355.90,103.96 353.23,108.91L348.36,117.91L357.50,109.34C368.68,98.86 373.40,95.50 378.07,94.75C383.79,93.82 386.70,95.03 388.37,99.03C390.25,103.53 388.80,109.10 381.70,124.66C376.09,136.96 375.00,140.41 376.72,140.41C379.89,140.41 400.51,126.33 411.41,116.71C415.34,113.25 419.28,110.41 420.16,110.41C423.79,110.41 421.33,114.78 412.51,124.04C390.05,147.58 375.84,155.99 366.87,151.01Z"/>
+  <path d="M173.26,147.96C167.52,144.46 164.69,139.71 164.03,132.48C162.05,110.62 191.18,81.71 210.33,86.53C218.42,88.57 222.63,96.68 219.26,103.76C214.81,113.16 197.62,123.69 186.32,123.96C180.80,124.09 180.14,124.34 178.94,126.79C177.26,130.22 178.25,134.94 181.06,136.91C186.76,140.90 202.42,136.01 220.09,124.72C230.10,118.31 232.42,116.21 237.79,108.59C252.68,87.48 276.78,78.97 285.51,91.74C288.58,96.24 288.40,101.02 284.94,106.46C279.56,114.94 265.18,122.98 253.45,124.07C246.75,124.70 246.75,124.70 245.59,128.59C244.56,132.02 244.66,132.80 246.44,135.20C251.69,142.26 270.22,136.63 293.94,120.76C299.27,117.20 304.16,113.64 304.81,112.85C306.50,110.81 307.76,111.07 307.76,113.44C307.76,117.53 284.02,138.71 273.41,144.09C259.64,151.06 247.02,152.50 239.75,147.90C233.23,143.79 230.52,138.71 230.64,130.83L230.74,124.19L223.82,130.71C209.59,144.14 197.08,150.42 184.59,150.40C178.60,150.39 176.53,149.95 173.26,147.96Z"/>
+  <path d="M680.06,133.77C686.85,130.30 700.74,117.74 711.76,105.11C713.83,102.74 713.98,102.16 712.73,101.37C705.80,96.99 685.32,110.74 676.93,125.41C671.81,134.35 672.95,137.41 680.06,133.77Z"/>
+  <path d="M195.26,111.21C201.85,107.95 209.32,99.49 206.92,98.01C204.62,96.59 192.01,105.44 187.69,111.50C185.56,114.50 185.56,114.50 188.41,113.85C189.98,113.49 193.06,112.30 195.26,111.21Z"/>
+  <path d="M261.33,111.90C267.74,109.31 277.36,98.41 273.25,98.41C269.09,98.41 258.87,105.64 254.65,111.57C252.56,114.50 252.56,114.50 255.41,113.82C256.98,113.45 259.64,112.58 261.33,111.90Z"/>
+  <path d="M1142.78,109.02C1149.80,104.37 1154.28,96.41 1149.87,96.41C1146.14,96.41 1129.76,110.41 1129.76,113.59C1129.76,114.83 1138.77,111.67 1142.78,109.02Z"/>
+  <path d="M821.36,86.82C821.03,85.95 821.03,84.78 821.37,84.24C821.70,83.69 822.64,80.05 823.45,76.13C826.28,62.49 831.65,55.67 837.50,58.34C844.70,61.62 841.69,74.41 831.25,84.85C827.38,88.73 822.47,89.70 821.36,86.82Z"/>
+  <path d="M317.08,81.80C316.74,80.92 317.43,78.21 318.61,75.78C319.79,73.35 320.76,69.86 320.76,68.04C320.76,63.84 324.03,54.24 326.79,50.37C330.50,45.15 339.13,47.50 339.79,53.91C340.26,58.58 339.46,60.65 333.84,69.21C326.40,80.54 318.79,86.26 317.08,81.80Z"/></svg></div>
+  </div>
+</section>
+
+<section class="sec" id="services">
+  <div class="wrap">
+    <div class="sec-hd rv">
+      <div><span class="eyebrow">الخدمات <span class="dot">●</span></span><h2>اللي بنعمله.</h2></div>
+      <p>من الفكرة للتنفيذ، كله تحت سقف واحد.</p>
+    </div>
+    <div class="sv"><div class="sv-row rv"><span class="n">٠١</span>
+          <h3>مواقع إلكترونية</h3><p>موقع سريع، متجاوب، ومظبوط على الموبايل والكمبيوتر — ومكتوب فيه اللي بيخلي الزائر يكلمك.</p>
+          <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6.5A2.5 2.5 0 0 1 5.5 4h13A2.5 2.5 0 0 1 21 6.5v9A2.5 2.5 0 0 1 18.5 18h-13A2.5 2.5 0 0 1 3 15.5v-9Z"/><path d="M3 8h18"/></svg></span></div><div class="sv-row rv"><span class="n">٠٢</span>
+          <h3>هوية بصرية</h3><p>لوجو، ألوان، خطوط، ونظام كامل يمشي على كل حاجة بتطلع من البراند.</p>
+          <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v17M3.5 12h17"/></svg></span></div><div class="sv-row rv"><span class="n">٠٣</span>
+          <h3>محتوى سوشيال</h3><p>محتوى بيتعمل عشان يتشاف ويتفاعل معاه، مش مجرد بوستات بتتنسي.</p>
+          <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4h11A2.5 2.5 0 0 1 20 6.5v7A2.5 2.5 0 0 1 17.5 16H10l-4.5 4v-4A2.5 2.5 0 0 1 3.5 13.5v-7Z"/></svg></span></div><div class="sv-row rv"><span class="n">٠٤</span>
+          <h3>موشن وإديت</h3><p>فيديوهات وموشن جرافيك بإيقاع وحس، من السكريبت للتسليم.</p>
+          <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4.5v15l13-7.5-13-7.5Z"/></svg></span></div><div class="sv-row rv"><span class="n">٠٥</span>
+          <h3>استراتيجية وحملات</h3><p>خطة واضحة وفكرة تقدر تنفذها، بدل ما تجرب وتصرف على الفاضي.</p>
+          <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="1"/></svg></span></div><div class="sv-row rv"><span class="n">٠٦</span>
+          <h3>ظهور على جوجل</h3><p>موقعك يظهر لمن بيدور على اللي بتقدمه، بأساس تقني سليم.</p>
+          <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></span></div></div>
+  </div>
+</section>
+
+<section class="sec" id="process">
+  <div class="wrap">
+    <div class="sec-hd rv">
+      <div><span class="eyebrow">إزاي بنشتغل <span class="dot">●</span></span><h2>أربع خطوات، مفيش لف ودوران.</h2></div>
+    </div>
+    <div class="pr"><div class="st rv"><span class="n">٠١</span><div><h3>نفهم</h3><p>بنسمع، بنسأل، وبنفهم الجمهور والمنافسين قبل أي حاجة.</p></div></div><div class="st rv"><span class="n">٠٢</span><div><h3>نفكر</h3><p>فكرة واستراتيجية قبل أول تصميم.</p></div></div><div class="st rv"><span class="n">٠٣</span><div><h3>نصمم</h3><p>تنفيذ بصري كامل، ومراجعة لحد ما يبقى صح.</p></div></div><div class="st rv"><span class="n">٠٤</span><div><h3>نطلق</h3><p>بنرفع، بنختبر على أجهزة حقيقية، وبنظبط بعد الإطلاق.</p></div></div></div>
+  </div>
+</section>
+
+<section class="ct" id="contact">
+  <div class="glow" aria-hidden="true"></div>
+  <div class="wrap">
+    <span class="eyebrow">كلمنا <span class="dot">●</span></span>
+    <h2 style="margin-top:18px">عندك مشروع؟<br><em>يلا نبدأ.</em></h2>
+    <div class="acts">
+      <a class="big-link" href="https://wa.me/201023981766" target="_blank" rel="noopener">كلّمنا على واتساب <span aria-hidden="true">↗</span></a>
+      <a class="btn ghost" href="mailto:seentrx@gmail.com">seentrx@gmail.com</a>
+    </div>
+    <div class="grid">
+      <div><h4>واتساب</h4><a class="ltr" href="https://wa.me/201023981766" target="_blank" rel="noopener">+20 102 398 1766</a></div>
+      <div><h4>إيميل</h4><a class="ltr" href="mailto:seentrx@gmail.com">seentrx@gmail.com</a></div>
+      <div><h4>فيسبوك</h4><a class="ltr" href="https://www.facebook.com/seentrx" target="_blank" rel="noopener">facebook.com/seentrx</a></div>
+      <div><h4>إنستجرام</h4><a class="ltr" href="https://www.instagram.com/seentrx/" target="_blank" rel="noopener">instagram.com/seentrx</a></div>
+    </div>
+  </div>
+</section>
 </main>
 
-<footer class="site-footer">
-  <div class="wrap footer-inner">
-    <span class="footer-brand"><svg class="mark" viewBox="0 0 100 100" role="img" aria-label="سينتريكس">
-  <path class="mark-path" d="M74 26c-6-7.5-15-11.5-24-11.5-13 0-23 7.5-23 18.5 0 12 11.5 16.5 24 20.5 13.5 4 24 9 24 21.5 0 11.5-11 19-24.5 19-10.5 0-20.5-4.5-26-12"
-        fill="none" stroke="currentColor" stroke-width="8.5" stroke-linecap="round"/>
-  <circle class="mark-dot" cx="74" cy="26" r="7.5" fill="#E32B2D"/>
-</svg><span class="brand-name">SEENTRX</span></span>
-    <span class="footer-note">سينتريكس — وكالة إبداعية.</span>
-    <span class="footer-social">
-      <a href="https://www.facebook.com/seentrx" target="_blank" rel="noopener">فيسبوك</a>
-      <a href="https://www.instagram.com/seentrx/" target="_blank" rel="noopener">إنستجرام</a>
-      <a href="https://wa.me/201023981766" target="_blank" rel="noopener">واتساب</a>
-      <a href="#top">لفوق</a>
-    </span>
+<footer class="ft">
+  <div class="wrap">
+    <div class="ft-top">
+      <div class="ft-lock">
+        <span class="m"><svg viewBox="0 0 549.86 613.99" aria-hidden="true" focusable="false" fill="currentColor" fill-rule="evenodd"><path d="M529.43,603.36C519.53,597.54 496.36,584.00 477.93,573.29C459.50,562.57 438.13,550.09 430.43,545.56C422.73,541.03 410.76,533.99 403.82,529.91C396.89,525.84 380.37,516.20 367.12,508.50C353.86,500.80 343.00,494.16 342.98,493.75C342.95,493.34 363.29,493.01 388.18,493.02L433.43,493.04L456.93,507.93C469.86,516.12 484.76,525.56 490.05,528.91C495.35,532.26 499.99,535.00 500.37,535.00C500.75,535.00 500.89,507.21 500.68,473.25C500.29,411.50 500.29,411.50 497.57,402.00C494.15,390.11 486.98,375.18 479.11,363.57L473.05,354.63L488.65,339.57C497.23,331.28 504.72,324.50 505.30,324.50C507.77,324.50 526.80,352.52 533.86,366.54C540.00,378.75 543.37,388.30 546.19,401.50C548.29,411.28 548.34,413.73 548.68,512.75C548.87,568.44 548.67,613.99 548.23,613.97C547.79,613.96 539.33,609.18 529.43,603.36Z"/>
+  <path d="M0.19,509.75C0.54,409.23 0.60,406.26 2.64,397.50C9.06,369.84 25.65,337.34 48.32,308.00C110.52,227.52 167.94,189.51 241.93,179.83C256.35,177.95 293.95,178.26 307.93,180.38C349.99,186.75 385.49,202.07 421.39,229.34C436.11,240.52 462.93,265.40 462.93,267.88C462.93,268.39 456.52,275.39 448.68,283.43L434.43,298.05L420.93,285.37C394.98,261.00 375.82,246.84 355.46,236.95C312.60,216.15 261.68,212.51 217.78,227.11C187.28,237.25 152.56,261.17 117.91,295.93C90.92,322.99 72.93,348.19 60.73,376.00C49.10,402.54 48.93,403.95 48.93,475.70C48.93,535.17 48.93,535.17 53.18,532.75C55.52,531.42 71.28,521.93 88.21,511.67L119.00,493.00L164.46,493.00C189.47,493.00 209.92,493.34 209.91,493.75C209.90,494.16 204.16,497.71 197.16,501.64C190.16,505.56 176.33,513.37 166.43,518.99C156.53,524.61 134.05,537.32 116.48,547.22C98.91,557.13 72.36,572.24 57.48,580.80C8.30,609.11 1.44,612.99 0.63,613.00C0.19,613.00 0.00,566.54 0.19,509.75Z"/>
+  <path d="M250.93,425.49C209.47,420.36 170.46,404.67 131.93,377.60C116.62,366.84 93.11,347.40 92.99,345.40C92.88,343.41 120.20,313.00 122.09,313.00C122.49,313.00 125.43,315.40 128.62,318.33C150.59,338.50 186.52,362.23 210.01,372.09C261.34,393.61 299.99,392.06 351.66,366.41C384.61,350.06 427.71,319.22 454.77,292.66C478.69,269.17 491.85,249.10 498.69,225.67C501.36,216.50 501.36,216.50 501.68,144.21C502.00,71.93 502.00,71.93 498.02,74.45C495.82,75.83 476.67,87.10 455.45,99.48L416.87,122.00L375.46,122.00C348.93,122.00 333.83,121.64 333.43,121.00C333.09,120.45 333.28,120.00 333.85,120.00C334.43,120.00 341.99,116.00 350.66,111.11C359.34,106.22 385.55,91.53 408.93,78.47C432.31,65.42 473.36,42.42 500.17,27.37C526.97,12.31 549.14,0.00 549.44,0.00C549.74,0.00 549.86,48.94 549.71,108.75C549.43,217.50 549.43,217.50 547.08,227.94C540.77,255.98 529.76,277.79 510.15,301.12C479.23,337.89 407.06,390.89 362.65,409.45C326.49,424.55 288.03,430.07 250.93,425.49Z"/>
+  <path d="M33.99,290.75C17.50,270.80 5.45,241.45 2.94,215.17C1.76,202.88 1.56,1.00 2.72,1.00C3.13,1.00 10.65,5.10 19.45,10.11C40.63,22.19 57.94,31.88 129.93,71.97C215.48,119.62 216.89,120.42 216.91,121.25C216.92,121.66 198.22,122.00 175.35,122.00L133.76,122.00L108.60,107.33C94.76,99.26 76.03,88.20 66.99,82.76C57.95,77.32 50.16,72.79 49.70,72.69C48.16,72.35 48.79,214.12 50.37,222.33C52.78,234.88 58.40,247.60 66.63,259.12C68.45,261.66 69.93,264.06 69.93,264.44C69.93,264.83 65.98,269.50 61.15,274.82C56.32,280.15 49.94,287.54 46.97,291.25C44.00,294.96 41.21,298.00 40.77,298.00C40.34,298.00 37.28,294.74 33.99,290.75Z"/></svg><svg class="pupil" viewBox="0 0 72.48 176.22" aria-hidden="true" focusable="false" fill="#F9090A" fill-rule="evenodd"><path d="M34.30,171.48C24.69,160.61 18.11,148.77 12.86,132.90C-0.00,94.02 6.18,56.38 31.74,17.78C35.36,12.31 38.33,7.47 38.33,7.03C38.33,-0.00 58.53,33.10 65.00,50.73C69.80,63.80 71.57,73.73 72.06,90.25C72.49,104.58 72.26,108.22 70.34,117.75C67.89,129.94 63.08,143.35 57.63,153.23C52.49,162.53 42.12,176.17 40.16,176.20C39.25,176.22 36.61,174.09 34.30,171.48Z"/></svg></span><svg class="w" viewBox="0 0 1317.27 256.94" aria-hidden="true" focusable="false" fill="currentColor" fill-rule="evenodd"><path d="M12.14,200.86C12.14,162.94 12.47,144.88 13.17,145.12C13.73,145.30 26.53,155.35 41.61,167.45L69.03,189.44L69.34,202.44L69.64,215.44L88.14,215.44L106.64,215.44L106.91,194.38L107.18,173.32L90.07,159.38C80.66,151.71 69.67,142.74 65.64,139.44C61.62,136.14 47.97,125.12 35.30,114.94L12.27,96.44L12.20,57.03C12.14,17.62 12.14,17.62 8.34,12.53C6.25,9.73 3.52,5.98 2.27,4.19C-0.00,0.94 -0.00,0.94 82.07,0.94L164.14,0.94L164.14,52.50C164.14,111.64 167.16,107.29 140.81,86.08C133.02,79.81 122.25,71.35 116.89,67.27C107.14,59.87 107.14,59.87 107.14,51.88L107.14,43.90L88.39,44.17L69.64,44.44L69.39,62.94C69.26,73.11 69.48,81.90 69.89,82.47C70.30,83.03 83.46,94.04 99.14,106.92C114.82,119.81 135.85,137.11 145.89,145.38L164.14,160.41L164.14,200.56C164.14,240.71 164.14,240.71 161.65,242.34C160.28,243.24 155.57,246.89 151.19,250.46L143.23,256.94L77.68,256.94L12.14,256.94L12.14,200.86Z"/>
+  <path d="M192.14,137.28C192.14,17.62 192.14,17.62 186.83,10.53C183.91,6.63 181.18,2.88 180.77,2.19C180.17,1.19 196.40,0.94 260.58,0.94L341.14,0.94L341.14,51.94C341.14,79.99 340.87,102.94 340.53,102.94C340.20,102.94 336.08,99.90 331.37,96.19C326.67,92.48 320.75,87.83 318.23,85.87C281.45,57.25 284.69,60.47 284.14,52.08L283.64,44.44L265.89,44.17L248.14,43.89L248.14,73.92L248.14,103.94L264.52,103.94C277.63,103.94 281.14,104.23 282.10,105.40C282.77,106.20 289.59,111.67 297.26,117.56C304.93,123.46 310.85,128.62 310.42,129.03C309.99,129.44 303.12,134.53 295.14,140.33C280.64,150.89 280.64,150.89 264.39,150.91L248.14,150.94L248.14,183.46L248.14,215.99L265.89,215.71L283.64,215.44L283.93,206.23C284.21,197.02 284.21,197.02 304.43,182.15C315.54,173.97 328.35,164.69 332.89,161.53L341.14,155.77L341.14,206.36L341.14,256.94L266.64,256.94L192.14,256.94L192.14,137.28Z"/>
+  <path d="M369.14,137.41L369.14,17.89L363.14,10.02C359.84,5.69 357.14,1.88 357.14,1.55C357.14,1.21 394.04,0.94 439.14,0.94L521.14,0.94L521.14,51.94C521.14,79.99 520.79,102.94 520.36,102.94C519.93,102.94 514.58,99.00 508.47,94.19C502.36,89.38 489.90,79.67 480.79,72.63C464.22,59.81 464.22,59.81 463.93,52.13L463.64,44.44L445.88,44.17L428.11,43.89L428.38,73.67L428.64,103.44L444.43,103.72C460.22,103.99 460.22,103.99 467.43,109.79C471.40,112.99 478.35,118.41 482.89,121.85C487.43,125.29 491.14,128.41 491.14,128.78C491.14,129.15 490.13,130.09 488.89,130.85C487.65,131.62 480.95,136.45 474.01,141.59C461.37,150.94 461.37,150.94 444.15,150.94C428.85,150.94 426.99,151.12 427.53,152.52C427.87,153.39 428.14,168.02 428.14,185.02L428.14,215.94L446.14,215.94L464.14,215.94L464.14,206.56C464.14,197.42 464.21,197.12 466.89,195.39C470.01,193.36 481.47,184.93 504.43,167.75C513.11,161.25 520.42,155.94 520.68,155.94C520.93,155.94 521.14,178.66 521.14,206.44L521.14,256.94L445.14,256.94L369.14,256.94L369.14,137.41Z"/>
+  <path d="M548.14,137.33C548.14,17.73 548.14,17.73 545.31,14.08C534.37,0.00 532.85,0.94 566.50,0.94C596.95,0.94 596.95,0.94 599.66,5.69C601.16,8.30 604.06,13.14 606.11,16.44C615.40,31.37 648.73,87.75 656.21,101.18L661.64,110.93L661.90,55.93L662.16,0.94L689.65,0.94L717.14,0.94L717.14,128.94L717.14,256.94L689.64,256.94L662.14,256.94L662.14,238.81C662.14,220.69 662.14,220.69 648.97,195.06C641.73,180.97 630.75,160.18 624.58,148.87C618.40,137.56 611.39,124.51 608.99,119.87C604.64,111.44 604.64,111.44 604.38,184.19L604.13,256.94L576.13,256.94L548.14,256.94L548.14,137.33Z"/>
+  <path d="M790.15,151.19L790.18,45.44L767.66,45.17L745.14,44.90L745.14,30.92C745.14,16.95 745.14,16.95 740.34,10.19C737.70,6.48 735.20,2.88 734.78,2.19C734.18,1.19 750.80,0.94 816.58,0.94L899.14,0.94L899.14,22.44L899.14,43.94L886.39,44.10C879.38,44.19 867.79,44.38 860.64,44.51L847.64,44.76L847.39,150.85L847.13,256.94L818.63,256.94L790.12,256.94L790.15,151.19Z"/>
+  <path d="M929.14,137.83C929.14,18.73 929.14,18.73 926.33,15.08C924.79,13.08 921.83,9.08 919.75,6.19L915.97,0.94L986.44,0.94L1056.92,0.94L1068.28,10.71L1079.64,20.49L1079.64,58.96L1079.64,97.44L1055.14,115.74C1041.67,125.81 1030.64,134.57 1030.64,135.21C1030.64,135.85 1040.31,144.86 1052.14,155.23C1063.97,165.61 1075.10,175.42 1076.89,177.04C1080.14,179.99 1080.14,179.99 1080.14,218.46L1080.14,256.94L1050.89,256.94L1021.64,256.94L1021.95,222.54L1022.26,188.13L1010.58,178.29C1004.15,172.87 996.14,166.09 992.77,163.21C989.40,160.34 986.30,157.98 985.89,157.96C985.48,157.95 985.14,180.21 985.14,207.44L985.14,256.94L957.14,256.94L929.14,256.94L929.14,137.83Z"/>
+  <path d="M1099.14,256.03C1099.14,255.53 1101.20,249.64 1103.72,242.95C1110.36,225.28 1117.50,212.31 1153.41,152.59L1174.97,116.75L1163.92,99.59C1151.06,79.64 1139.39,60.88 1125.88,38.44C1115.10,20.53 1114.21,19.22 1105.33,8.54L1099.01,0.94L1136.83,1.00L1174.64,1.06L1190.64,33.49C1199.44,51.32 1206.89,65.92 1207.19,65.93C1208.04,65.95 1229.45,24.65 1234.65,12.94C1237.21,7.16 1239.64,2.10 1240.04,1.68C1240.44,1.26 1257.70,1.03 1278.40,1.18L1316.04,1.44L1308.09,10.87C1303.72,16.06 1294.20,29.78 1286.93,41.37C1279.66,52.96 1266.09,74.14 1256.77,88.44C1247.45,102.74 1239.63,115.20 1239.38,116.14C1239.14,117.07 1240.63,120.67 1242.71,124.14C1244.79,127.60 1251.53,138.76 1257.69,148.94C1263.85,159.12 1275.53,178.69 1283.64,192.44C1291.75,206.19 1300.37,220.68 1302.80,224.65C1306.63,230.88 1314.38,247.81 1316.56,254.69C1317.27,256.94 1317.27,256.94 1278.21,256.94L1239.14,256.94L1239.14,242.27C1239.14,227.60 1239.14,227.60 1228.01,205.52C1215.47,180.66 1208.24,166.86 1207.07,165.56C1206.63,165.07 1199.27,178.68 1190.71,195.80C1175.14,226.93 1175.14,226.93 1175.14,241.93L1175.14,256.94L1137.14,256.94C1114.98,256.94 1099.14,256.56 1099.14,256.03Z"/>
+  <path d="M1007.39,96.11L1022.14,86.49L1022.14,65.19L1022.14,43.89L1003.89,44.17L985.64,44.44L985.38,77.30C985.11,110.15 985.11,110.15 988.88,107.94C990.95,106.72 999.28,101.40 1007.39,96.11Z"/></svg><svg class="t" viewBox="0 0 1339.48 212.99" aria-hidden="true" focusable="false" fill="#F9090A" fill-rule="evenodd"><path d="M952.26,209.26C947.44,206.62 946.48,201.09 949.22,191.84C953.75,176.61 979.76,134.48 996.72,114.91C1008.59,101.22 1012.16,96.20 1022.01,79.41C1039.11,50.23 1046.38,35.01 1045.28,30.65C1044.53,27.64 1042.10,28.05 1029.02,33.39C1011.16,40.68 989.91,56.11 969.20,76.84C957.78,88.27 945.76,102.80 945.76,105.18C945.76,107.18 942.65,109.41 939.84,109.41C936.25,109.41 933.71,106.53 933.10,101.74C932.48,96.87 937.19,89.95 951.79,74.28C975.52,48.81 1007.80,26.27 1031.26,18.79C1040.67,15.80 1046.35,16.10 1051.28,19.86C1064.03,29.58 1058.22,51.11 1030.14,98.19C1028.62,100.75 1028.69,100.73 1031.39,97.81C1032.97,96.11 1041.23,86.67 1049.76,76.84C1083.77,37.62 1099.85,25.28 1110.08,30.53C1117.86,34.53 1120.93,42.59 1118.85,53.59C1115.31,72.34 1107.02,94.45 1087.98,135.91C1078.80,155.91 1075.05,164.55 1070.61,175.91C1068.46,181.41 1065.76,186.70 1064.62,187.66C1060.16,191.41 1053.77,189.01 1051.73,182.82C1050.13,177.97 1050.94,174.74 1056.71,162.96C1066.06,143.88 1078.11,117.65 1089.11,92.40C1098.64,70.52 1107.35,41.41 1104.37,41.41C1100.79,41.41 1088.57,49.52 1080.43,57.30C1070.36,66.91 1048.78,92.55 1025.23,122.88C1018.36,131.73 1001.06,155.91 985.06,179.05C965.98,206.64 959.09,212.99 952.26,209.26Z"/>
+  <path d="M1124.37,205.83C1122.93,202.08 1124.06,199.41 1130.19,192.03C1143.87,175.57 1165.87,151.23 1180.90,135.91C1196.60,119.91 1196.60,119.91 1194.35,114.41C1189.29,102.01 1186.37,90.55 1187.59,87.89C1189.89,82.83 1198.14,82.29 1201.23,87.00C1202.11,88.35 1203.96,93.39 1205.33,98.19C1206.70,102.98 1208.03,107.51 1208.29,108.24C1208.61,109.16 1210.11,108.38 1213.13,105.74C1250.66,72.91 1252.74,71.56 1257.72,76.87C1259.83,79.11 1259.92,79.61 1258.74,82.45C1258.03,84.16 1256.28,86.31 1254.86,87.21C1250.98,89.67 1215.11,117.28 1213.90,118.74C1211.03,122.20 1229.16,153.41 1234.05,153.41C1236.07,153.41 1237.76,155.56 1237.76,158.13C1237.76,161.68 1233.83,163.07 1228.51,161.39C1219.87,158.66 1212.92,151.79 1204.99,138.16C1202.52,133.90 1200.21,130.41 1199.86,130.41C1199.52,130.41 1191.53,138.17 1182.11,147.66C1157.54,172.41 1133.76,199.44 1133.76,202.62C1133.76,206.48 1125.68,209.25 1124.37,205.83Z"/>
+  <path d="M454.14,196.50C448.33,192.96 447.45,185.67 450.85,169.10C456.32,142.43 480.04,81.75 500.55,41.97C503.20,36.84 505.07,31.90 504.95,30.38C504.72,27.28 513.20,13.90 517.91,9.93C522.44,6.13 528.40,7.13 530.65,12.07C532.90,17.00 531.93,19.89 522.87,35.15C515.19,48.07 498.39,82.95 488.30,106.91C479.70,127.32 466.54,165.48 465.32,173.51C464.65,177.91 464.65,177.91 467.47,174.91C470.42,171.77 477.04,161.32 500.77,122.41C517.12,95.58 530.05,76.32 534.85,71.63C538.72,67.85 542.31,67.48 546.13,70.48C550.10,73.61 549.58,77.17 541.82,100.26C533.70,124.44 528.82,143.11 528.06,152.91C527.58,159.09 527.69,159.73 528.99,158.41C530.35,157.03 539.05,142.80 549.77,124.41C582.00,69.13 616.82,16.22 627.59,6.16C633.13,0.98 633.90,0.67 635.75,2.90C637.66,5.19 636.40,8.14 629.12,18.42C616.01,36.92 598.15,65.31 582.24,92.91C579.39,97.86 574.60,106.19 571.59,111.41C568.58,116.63 560.38,131.04 553.36,143.43C546.35,155.82 539.03,168.12 537.11,170.77C530.65,179.67 520.23,181.63 514.96,174.94C510.16,168.84 509.67,152.43 513.81,136.22C516.62,125.18 520.58,111.53 521.40,110.08C521.85,109.28 521.71,109.23 520.96,109.91C520.36,110.46 514.01,121.15 506.85,133.67C476.66,186.47 472.96,192.08 465.62,196.31C461.12,198.91 458.17,198.96 454.14,196.50Z"/>
+  <path d="M31.57,193.01C19.40,189.47 10.26,182.12 7.53,173.67C0.00,150.34 33.14,123.35 95.76,101.84C107.48,97.81 108.08,97.48 105.44,96.48C103.89,95.89 102.45,95.41 102.23,95.41C100.06,95.41 77.67,83.37 73.45,79.93C58.64,67.87 60.54,51.80 78.49,37.35C92.03,26.46 109.51,19.42 124.91,18.66C144.51,17.69 155.68,26.04 155.74,41.69C155.80,58.79 142.49,76.40 135.41,68.58C133.05,65.97 133.36,62.77 136.65,55.81C140.46,47.76 141.16,44.15 139.76,39.90C138.25,35.34 134.46,33.41 127.02,33.41C111.51,33.41 87.53,45.22 82.23,55.47C77.16,65.28 82.91,70.42 113.76,83.61C120.08,86.32 126.79,89.43 128.65,90.52C130.52,91.62 132.76,92.24 133.63,91.91C135.68,91.12 161.01,88.43 166.51,88.42C170.37,88.41 170.76,88.64 170.76,90.89C170.76,93.71 170.51,93.80 157.76,95.38C153.08,95.95 147.52,96.91 145.40,97.50C141.54,98.57 141.54,98.57 147.09,103.51C170.74,124.60 156.28,154.92 112.26,176.49C99.45,182.77 83.59,188.37 69.76,191.49C58.54,194.03 37.88,194.85 31.57,193.01Z"/>
+  <path d="M67.26,171.79C82.49,168.46 92.25,165.12 106.35,158.43C126.11,149.06 137.88,139.92 141.91,130.81C143.80,126.53 143.81,126.12 142.23,121.98C140.20,116.66 135.30,111.79 126.84,106.67C120.43,102.79 120.43,102.79 110.41,105.60C87.87,111.93 65.84,121.80 48.50,133.34C26.74,147.82 15.14,162.17 19.57,169.13C21.74,172.55 38.33,175.53 50.26,174.64C53.56,174.40 61.21,173.11 67.26,171.79Z"/>
+  <path d="M824.59,166.88C823.09,166.07 821.43,163.93 820.79,162.01C818.10,153.85 826.09,145.31 845.26,135.86C852.41,132.34 857.77,129.44 857.17,129.43C854.17,129.37 843.72,121.26 841.81,117.50C839.10,112.20 839.20,110.84 842.87,103.51C847.57,94.10 861.08,84.44 869.59,84.42C874.22,84.41 878.76,89.00 878.76,93.70C878.76,100.38 871.59,105.57 870.17,99.91C869.83,98.53 868.98,97.41 868.30,97.41C866.48,97.41 858.38,103.81 856.43,106.79C853.15,111.80 854.11,114.01 861.68,118.86C865.48,121.30 868.97,123.95 869.43,124.77C870.29,126.30 873.85,125.53 895.07,119.23C898.82,118.11 902.18,117.50 902.54,117.86C904.69,120.01 896.31,125.65 882.26,131.51C873.26,135.27 873.26,135.27 872.71,139.59C872.40,141.97 871.43,145.27 870.55,146.92C868.64,150.53 859.70,159.10 854.61,162.22C845.35,167.88 830.64,170.17 824.59,166.88Z"/>
+  <path d="M567.76,162.41C564.09,158.74 565.12,154.53 573.95,137.08C578.45,128.19 584.02,117.76 586.33,113.91C588.64,110.06 591.28,105.11 592.20,102.91C595.40,95.21 611.66,67.71 620.48,55.05C639.32,28.03 647.96,16.76 658.04,6.08C663.77,-0.00 669.76,1.45 669.76,8.91C669.76,12.43 668.80,14.07 659.49,26.37C645.98,44.25 619.16,85.47 599.95,117.91C599.62,118.46 604.28,114.33 610.31,108.73C631.26,89.26 638.45,85.36 645.19,89.77C650.97,93.56 649.92,100.02 641.17,114.63C633.09,128.13 629.30,136.35 630.58,137.63C632.87,139.92 662.77,121.20 664.86,116.17C668.11,108.32 687.08,92.71 698.14,88.79C705.88,86.04 716.05,88.34 718.79,93.47C719.87,95.49 719.92,95.48 721.90,92.96C724.40,89.78 726.77,89.72 729.65,92.79C732.72,96.06 732.63,100.40 729.41,104.62C724.48,111.09 714.76,131.17 714.76,134.90C714.76,137.26 715.22,138.41 716.18,138.41C719.09,138.41 726.78,134.39 737.85,127.10C750.28,118.90 753.76,116.04 753.76,114.01C753.76,111.15 769.60,81.03 778.96,66.09L783.95,58.14L775.60,58.85C771.01,59.25 765.06,59.99 762.37,60.49C759.69,61.00 754.68,61.41 751.24,61.41C745.56,61.41 744.83,61.17 743.23,58.72C740.82,55.04 742.82,51.31 747.78,50.22C753.82,48.91 777.68,46.41 784.26,46.41C790.57,46.41 790.57,46.41 796.91,38.25C805.54,27.16 806.34,26.41 809.59,26.41C812.95,26.41 816.76,30.06 816.76,33.28C816.76,34.52 815.60,37.59 814.19,40.12C811.63,44.72 811.63,44.72 837.94,44.04C858.47,43.51 866.84,43.68 875.98,44.83C888.38,46.39 890.13,46.96 893.20,50.35C894.95,52.27 894.98,52.62 893.56,54.04C892.17,55.43 890.77,55.45 880.63,54.25C863.34,52.21 811.22,53.38 804.50,55.96C802.67,56.66 790.19,75.73 780.77,92.21C771.17,109.01 764.69,123.25 762.34,132.70C760.48,140.16 760.91,143.41 763.75,143.41C768.54,143.41 783.69,133.52 802.35,118.22C810.00,111.95 810.76,111.57 810.76,114.02C810.76,116.25 805.89,122.31 795.30,133.26C779.73,149.37 770.51,155.36 761.26,155.37C754.56,155.38 751.69,153.76 749.01,148.44C746.62,143.71 746.21,138.47 747.73,131.94C748.24,129.75 748.50,127.82 748.32,127.64C748.14,127.46 745.35,129.62 742.13,132.46C733.19,140.29 722.76,147.33 718.30,148.53C706.88,151.61 698.39,144.41 700.18,133.18C700.82,129.16 700.82,129.16 693.72,135.74C683.24,145.45 678.35,148.41 672.84,148.41C664.66,148.40 659.07,143.38 658.62,135.66C658.48,133.32 658.09,131.41 657.75,131.41C657.41,131.41 655.81,132.81 654.20,134.51C650.23,138.70 640.04,145.93 634.66,148.37C620.89,154.62 610.39,145.75 615.20,131.93C616.16,129.17 620.26,121.40 624.32,114.66C628.37,107.92 631.29,102.41 630.81,102.41C629.25,102.41 613.80,117.53 606.32,126.36C602.33,131.06 594.46,140.98 588.83,148.41C583.20,155.84 577.61,162.46 576.42,163.12C573.21,164.93 570.01,164.66 567.76,162.41Z"/>
+  <path d="M845.39,152.29C850.90,149.71 859.66,141.97 858.44,140.76C857.15,139.47 832.76,153.41 832.76,155.43C832.76,156.90 838.70,155.42 845.39,152.29Z"/>
+  <path d="M1119.44,154.39C1111.99,152.16 1106.14,144.45 1105.08,135.45C1103.79,124.59 1111.93,108.10 1124.41,96.26C1130.19,90.78 1139.07,85.53 1144.80,84.21C1157.09,81.38 1167.33,89.22 1165.32,99.93C1163.22,111.13 1140.69,126.18 1127.41,125.24C1122.86,124.92 1120.85,127.48 1120.80,133.71C1120.76,137.89 1124.23,142.42 1127.46,142.40C1137.00,142.34 1159.77,130.88 1178.59,116.69C1186.65,110.61 1188.76,109.85 1188.76,113.04C1188.76,115.26 1164.21,139.41 1157.53,143.76C1142.00,153.87 1129.42,157.39 1119.44,154.39Z"/>
+  <path d="M1317.68,153.55C1315.82,152.04 1315.38,150.70 1315.38,146.59C1315.38,138.48 1320.70,134.10 1327.23,136.83C1331.57,138.65 1333.13,141.63 1332.43,146.80C1331.43,154.30 1323.23,158.04 1317.68,153.55Z"/>
+  <path d="M1254.02,152.77C1245.52,148.58 1243.73,135.40 1249.49,119.41C1254.43,105.68 1264.69,83.84 1272.88,69.63C1276.18,63.89 1278.62,58.93 1278.29,58.61C1277.96,58.28 1270.86,58.53 1262.51,59.17C1245.69,60.45 1243.72,59.96 1243.79,54.51C1243.85,49.93 1246.20,48.02 1252.02,47.82C1254.90,47.72 1263.88,47.29 1271.97,46.87C1288.17,46.02 1286.66,46.97 1296.73,31.31C1301.32,24.18 1308.80,23.88 1311.20,30.73C1312.02,33.04 1311.65,34.46 1308.92,39.42C1305.13,46.31 1304.56,45.83 1317.76,46.88C1335.67,48.31 1339.48,49.38 1338.23,52.62C1337.62,54.21 1335.29,54.49 1309.26,56.01C1298.26,56.65 1298.26,56.65 1292.57,65.78C1284.12,79.35 1270.35,106.56 1265.91,118.45C1260.26,133.60 1259.40,142.44 1263.58,142.39C1268.44,142.32 1286.08,130.67 1301.26,117.49C1305.11,114.15 1308.60,111.42 1309.01,111.41C1311.10,111.40 1309.21,115.65 1304.51,121.50C1293.78,134.86 1291.09,137.73 1283.76,143.66C1271.17,153.84 1261.94,156.67 1254.02,152.77Z"/>
+  <path d="M366.87,151.01C358.80,146.54 359.85,137.07 371.04,113.41C372.99,109.29 374.41,105.73 374.20,105.52C373.73,105.04 366.92,110.61 360.70,116.55C353.51,123.43 347.29,130.87 342.20,138.69C335.57,148.88 333.00,151.41 329.30,151.41C322.06,151.41 319.49,145.72 322.85,137.14C328.37,123.08 346.37,90.29 351.86,84.32C355.91,79.91 360.27,79.10 363.11,82.24C365.67,85.08 365.10,89.43 361.43,94.92C359.59,97.67 355.90,103.96 353.23,108.91L348.36,117.91L357.50,109.34C368.68,98.86 373.40,95.50 378.07,94.75C383.79,93.82 386.70,95.03 388.37,99.03C390.25,103.53 388.80,109.10 381.70,124.66C376.09,136.96 375.00,140.41 376.72,140.41C379.89,140.41 400.51,126.33 411.41,116.71C415.34,113.25 419.28,110.41 420.16,110.41C423.79,110.41 421.33,114.78 412.51,124.04C390.05,147.58 375.84,155.99 366.87,151.01Z"/>
+  <path d="M173.26,147.96C167.52,144.46 164.69,139.71 164.03,132.48C162.05,110.62 191.18,81.71 210.33,86.53C218.42,88.57 222.63,96.68 219.26,103.76C214.81,113.16 197.62,123.69 186.32,123.96C180.80,124.09 180.14,124.34 178.94,126.79C177.26,130.22 178.25,134.94 181.06,136.91C186.76,140.90 202.42,136.01 220.09,124.72C230.10,118.31 232.42,116.21 237.79,108.59C252.68,87.48 276.78,78.97 285.51,91.74C288.58,96.24 288.40,101.02 284.94,106.46C279.56,114.94 265.18,122.98 253.45,124.07C246.75,124.70 246.75,124.70 245.59,128.59C244.56,132.02 244.66,132.80 246.44,135.20C251.69,142.26 270.22,136.63 293.94,120.76C299.27,117.20 304.16,113.64 304.81,112.85C306.50,110.81 307.76,111.07 307.76,113.44C307.76,117.53 284.02,138.71 273.41,144.09C259.64,151.06 247.02,152.50 239.75,147.90C233.23,143.79 230.52,138.71 230.64,130.83L230.74,124.19L223.82,130.71C209.59,144.14 197.08,150.42 184.59,150.40C178.60,150.39 176.53,149.95 173.26,147.96Z"/>
+  <path d="M680.06,133.77C686.85,130.30 700.74,117.74 711.76,105.11C713.83,102.74 713.98,102.16 712.73,101.37C705.80,96.99 685.32,110.74 676.93,125.41C671.81,134.35 672.95,137.41 680.06,133.77Z"/>
+  <path d="M195.26,111.21C201.85,107.95 209.32,99.49 206.92,98.01C204.62,96.59 192.01,105.44 187.69,111.50C185.56,114.50 185.56,114.50 188.41,113.85C189.98,113.49 193.06,112.30 195.26,111.21Z"/>
+  <path d="M261.33,111.90C267.74,109.31 277.36,98.41 273.25,98.41C269.09,98.41 258.87,105.64 254.65,111.57C252.56,114.50 252.56,114.50 255.41,113.82C256.98,113.45 259.64,112.58 261.33,111.90Z"/>
+  <path d="M1142.78,109.02C1149.80,104.37 1154.28,96.41 1149.87,96.41C1146.14,96.41 1129.76,110.41 1129.76,113.59C1129.76,114.83 1138.77,111.67 1142.78,109.02Z"/>
+  <path d="M821.36,86.82C821.03,85.95 821.03,84.78 821.37,84.24C821.70,83.69 822.64,80.05 823.45,76.13C826.28,62.49 831.65,55.67 837.50,58.34C844.70,61.62 841.69,74.41 831.25,84.85C827.38,88.73 822.47,89.70 821.36,86.82Z"/>
+  <path d="M317.08,81.80C316.74,80.92 317.43,78.21 318.61,75.78C319.79,73.35 320.76,69.86 320.76,68.04C320.76,63.84 324.03,54.24 326.79,50.37C330.50,45.15 339.13,47.50 339.79,53.91C340.26,58.58 339.46,60.65 333.84,69.21C326.40,80.54 318.79,86.26 317.08,81.80Z"/></svg>
+      </div>
+      <nav class="ft-nav" aria-label="تذييل"><a href="#work">الشغل</a><a href="#services">الخدمات</a><a href="#process">إزاي بنشتغل</a><a href="#contact">كلمنا</a></nav>
+    </div>
+    <div class="ft-bot">
+      <span>© <span data-year>2027</span> Seentrx — سينتريكس — وكالة إبداعية.</span>
+      <span class="tm">جميع الحقوق محفوظة</span>
+    </div>
   </div>
 </footer>
 
-<script>
-(function(){
-  var d=document, root=d.documentElement;
-  var reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+<div class="case" aria-hidden="true" role="dialog" aria-modal="true" aria-label="تفاصيل المشروع">
+  <div class="case-box"><div class="case-close"><button aria-label="إغلاق">✕</button></div>
+  <div class="case-body"></div></div>
+</div>
 
-  // loader
-  var loader=d.getElementById('loader');
-  function hideLoader(){ if(loader) loader.classList.add('is-done'); }
-  window.addEventListener('load', function(){ setTimeout(hideLoader, reduced?0:1250); });
-  setTimeout(hideLoader, 3200);
-
-  // sticky header
-  var header=d.getElementById('header');
-  function onScroll(){ header.classList.toggle('is-stuck', window.scrollY>24); }
-  onScroll(); window.addEventListener('scroll', onScroll, {passive:true});
-
-  // mobile nav
-  var burger=d.getElementById('burger'), mnav=d.getElementById('mobileNav');
-  function toggleNav(force){
-    var open = force!==undefined ? force : !mnav.classList.contains('is-open');
-    mnav.classList.toggle('is-open', open);
-    burger.classList.toggle('is-open', open);
-    burger.setAttribute('aria-expanded', open?'true':'false');
-    d.body.style.overflow = open?'hidden':'';
-  }
-  burger.addEventListener('click', function(){ toggleNav(); });
-  mnav.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', function(){ toggleNav(false); }); });
-  d.addEventListener('keydown', function(e){ if(e.key==='Escape') toggleNav(false); });
-
-  // reveal on scroll
-  var items=[].slice.call(d.querySelectorAll('.reveal'));
-  if('IntersectionObserver' in window && !reduced){
-    var io=new IntersectionObserver(function(entries){
-      entries.forEach(function(en){
-        if(en.isIntersecting){
-          var el=en.target, i=[].indexOf.call(el.parentNode.children, el);
-          el.style.transitionDelay=Math.min(i,5)*70+'ms';
-          el.classList.add('is-in'); io.unobserve(el);
-        }
-      });
-    },{rootMargin:'0px 0px -8% 0px', threshold:.12});
-    items.forEach(function(el){ io.observe(el); });
-  } else {
-    items.forEach(function(el){ el.classList.add('is-in'); });
-  }
-
-  // work filters
-  var chips=[].slice.call(d.querySelectorAll('.chip'));
-  var cards=[].slice.call(d.querySelectorAll('.work-card'));
-  chips.forEach(function(chip){
-    chip.addEventListener('click', function(){
-      chips.forEach(function(c){ c.classList.toggle('is-active', c===chip); });
-      var f=chip.getAttribute('data-filter');
-      cards.forEach(function(card){
-        var show = f==='all' || card.getAttribute('data-tag')===f;
-        card.classList.toggle('is-hidden', !show);
-      });
-    });
-  });
-
-  // soft cursor glow (pointer devices only)
-  var glow=d.getElementById('glow');
-  if(!reduced && window.matchMedia('(hover:hover) and (pointer:fine)').matches){
-    var gx=0, gy=0, cx=0, cy=0, raf=null;
-    d.addEventListener('mousemove', function(e){
-      gx=e.clientX; gy=e.clientY;
-      if(!raf){
-        glow.style.opacity='1';
-        raf=requestAnimationFrame(loop);
-      }
-    });
-    function loop(){
-      cx+=(gx-cx)*.14; cy+=(gy-cy)*.14;
-      glow.style.transform='translate('+cx+'px,'+cy+'px) translate(-50%,-50%)';
-      raf = (Math.abs(gx-cx)>.5 || Math.abs(gy-cy)>.5) ? requestAnimationFrame(loop) : null;
-    }
-    d.addEventListener('mouseleave', function(){ glow.style.opacity='0'; });
-  }
-})();
-</script>
+<script src="app.js?v=3" defer></script>
 </body>
 </html>
